@@ -1,0 +1,6 @@
+Does the TEXT state the FACT (explicitly, or so directly that no inference beyond paraphrase is needed)? Answer yes or no only.
+
+FACT: {fact}
+
+TEXT:
+{text}

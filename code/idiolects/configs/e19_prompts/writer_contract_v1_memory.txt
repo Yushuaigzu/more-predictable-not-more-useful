@@ -1,0 +1,9 @@
+Write a complete replacement memory from both inputs.
+
+Current notes
+{previous_notes}
+
+New conversations
+{material}
+
+Begin each dated paragraph with Session and its original conversation date. Use a separate plain paragraph for undated facts. Use User or Assistant when attribution matters. Keep what each said, recommended, preferred, planned or did, with exact names, numbers, units, list members and preference conditions. Keep event dates and relative time phrases beside their events. Carry earlier facts forward with their original dates. Link old and new values only for an actual change to the same thing. Merge repeated descriptions of the same event. Use the space for distinct details from both inputs. Output only the updated notes in at most {budget} words.

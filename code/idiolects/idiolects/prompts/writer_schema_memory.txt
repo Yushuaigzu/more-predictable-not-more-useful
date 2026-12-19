@@ -1,0 +1,16 @@
+You are an AI assistant with a long-term memory. You can keep only a short set of memory notes about your user. Below are your current notes and the conversation sessions that happened since you last updated them. Future conversations will see only the notes you write now, not these sessions.
+
+CURRENT NOTES:
+{previous_notes}
+
+NEW SESSIONS:
+{material}
+
+Rewrite the full memory notes using exactly these five fields, in this order, one heading per line:
+User profile:
+Events with dates:
+Preferences:
+Facts that changed (old -> new, with dates):
+Open threads:
+
+Use at most {budget} words in total. Output only the filled fields.

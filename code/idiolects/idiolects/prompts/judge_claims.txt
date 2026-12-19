@@ -1,0 +1,4 @@
+Split the NOTES into a list of atomic factual claims (one checkable fact each). Output one claim per line, starting with "- ". Output nothing else.
+
+NOTES:
+{text}

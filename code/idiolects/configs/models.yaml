@@ -1,0 +1,33 @@
+# Model roster (plan Section 1): all models 7-14B, one GPU each. Fill `revision` with the exact HF commit hash in E0, then never change.
+# Each model is served by its own vLLM OpenAI-compatible server (scripts/serve.sh).
+# `chat_kwargs` is passed as `chat_template_kwargs`; `extra_body` is passed through verbatim.
+
+matrix: [M1, M2, M3, M4, M5, M6]          # writers == readers in the main matrix
+pilot:  [M1, M3, M5]                       # E2 3x3 pilot (small models)
+
+models:
+  M1: {name: Qwen3-8B,          hf_id: Qwen/Qwen3-8B,                          revision: b968826d9c46dd6066d109eabc6255188de91218, family: qwen,    size: small, port: 8001, max_context: 32768,  chat_kwargs: {enable_thinking: false}}
+  M2: {name: Qwen3-14B,         hf_id: Qwen/Qwen3-14B,                         revision: 40c069824f4251a91eefaf281ebe4c544efd3e18, family: qwen,    size: large, port: 8002, max_context: 32768,  chat_kwargs: {enable_thinking: false}}
+  M3: {name: Ministral-8B,      hf_id: mistralai/Ministral-8B-Instruct-2410,   revision: 2f494a194c5b980dfb9772cb92d26cbb671fce5a, family: mistral, size: small, port: 8003, max_context: 32768,  vllm_args: "--tokenizer-mode mistral --config-format mistral --load-format mistral"}
+  M4: {name: Mistral-NeMo-12B,  hf_id: mistralai/Mistral-Nemo-Instruct-2407,   revision: 04d8a90549d23fc6bd7f642064003592df51e9b3, family: mistral, size: large, port: 8004, max_context: 32768, max_num_seqs: 4}
+  M5: {name: Llama-3.1-8B,      hf_id: meta-llama/Llama-3.1-8B-Instruct,       revision: 0e9e39f249a16976918f6564b8830bc894c89659, family: llama,   size: small, port: 8005, max_context: 32768, max_num_seqs: 1}
+  M6: {name: Gemma-3-12B,       hf_id: google/gemma-3-12b-it,                  revision: 96b6f1eccf38110c56df3a15bffe176da04bfd80, family: gemma,   size: large, port: 8006, max_context: 32768, max_num_seqs: 2}
+
+  # Held-out roles (never in the writer/reader matrix)
+  S:  {name: Phi-4,             hf_id: microsoft/phi-4,                        revision: 2db69c1c3e91a05d2c64a3185acfbaf36f744e25, family: phi,     size: null,  port: 8010, max_context: 16384}
+  # J: if J fails the kappa >= 0.80 check in E0, switch hf_id to openai/gpt-oss-120b (1 x 80 GB GPU).
+  J:  {name: gpt-oss-20b,       hf_id: openai/gpt-oss-20b,                     revision: 6cee5e81ee83917806bbde320786a8fb61efebee, family: gptoss,  size: null,  port: 8011, max_context: 32768, extra_body: {reasoning_effort: medium}}
+  P1: {name: GLM-4-9B,          hf_id: zai-org/GLM-4-9B-0414,                    revision: 645b8482494e31b6b752272bf7f7f273ef0f3caf, family: glm,     size: null,  port: 8012, max_context: 32768}
+  P2: {name: Granite-3.3-8B,    hf_id: ibm-granite/granite-3.3-8b-instruct,    revision: 51dd4bc2ade4059a6bd87649d68aa11e4fb2529b, family: granite, size: null,  port: 8013, max_context: 32768}
+
+  # Extensions
+  # X1 = M1's weights with thinking on; it uses M1's server (same port), so it needs no extra GPU.
+  X1: {name: Qwen3-8B-thinking, hf_id: Qwen/Qwen3-8B,                          revision: b968826d9c46dd6066d109eabc6255188de91218, family: qwen,    size: small, port: 8001, max_context: 32768,  chat_kwargs: {enable_thinking: true}}
+  X2: {name: Qwen2.5-7B,        hf_id: Qwen/Qwen2.5-7B-Instruct,               revision: a09a35458c702b33eeacc393d103063234e8bc28, family: qwen,    size: small, port: 8021, max_context: 32768, max_num_seqs: 1, vllm_args: "--no-enable-prefix-caching --generation-config vllm"}
+  X3: {name: Mistral-7B-v0.3,   hf_id: mistralai/Mistral-7B-Instruct-v0.3,     revision: c170c708c41dac9275d15a8fff4eca08d52bab71, family: mistral, size: small, port: 8022, max_context: 32768, max_num_seqs: 1}
+  # R8 (optional): a closed API model. Set base_url + api_key_env instead of port.
+  # X4: {name: api-model, hf_id: null, base_url: https://..., api_key_env: API_KEY, model: <id>, family: api, size: null, max_context: 128000}
+
+  J2: {name: GLM-4-32B-0414, hf_id: zai-org/GLM-4-32B-0414, revision: 077b5c2f5c43bd3239fd605a0600229e8facbd4a, family: glm, size: null, port: 8014, max_context: 32768}
+
+host: localhost

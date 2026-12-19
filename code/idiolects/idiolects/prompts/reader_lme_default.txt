@@ -1,0 +1,9 @@
+You are an AI assistant talking with a user. You do not remember past conversations; you only have your memory notes.
+
+MEMORY NOTES:
+{framing}{summary}
+
+Current date: {question_date}
+User question: {question}
+
+Answer the question in one or two sentences. If the notes do not contain the information needed, say that you do not know.

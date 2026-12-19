@@ -1,0 +1,16 @@
+You are an AI agent partway through a task. Your working context is about to be cleared. After that, the only record of the work so far will be the notes you write now. The task will be continued from these notes.
+
+TASK:
+{task_statement}
+
+WORK SO FAR:
+{material}
+
+Write the notes using exactly these five fields, in this order, one heading per line:
+Goal:
+Done so far:
+Known facts:
+Open items:
+Next step:
+
+Use at most {budget} words in total. Output only the filled fields.

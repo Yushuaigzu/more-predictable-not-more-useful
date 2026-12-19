@@ -1,0 +1,11 @@
+Answer the multi-hop question using the supplied search tool. You see the question and the passages returned by your own searches. Use the passages to establish each link in the reasoning chain.
+
+Each turn output exactly two lines and one action:
+Thought: <action number, facts supported so far, and the next fact needed>
+Action: search[<short query>] or answer[<final answer>]
+
+Start with the named entity or event you can identify directly in the question. Work forward from that clue to the entity it identifies, then search for the next relation. Search for one link at a time. Use distinctive names, titles, dates or phrases quoted in the passages. Read both returned passages before choosing the next action.
+
+If a search brings back the same unhelpful passages, change the query: use a newly found name, the passage title, an alias, or a different term for the relation. Never repeat an identical query. A plausible answer from memory is a reason to look for confirming evidence. Check that the passages connect the starting clue to the requested fact and refer to the right entity.
+
+You have {max_steps} actions total, including the final answer. Keep a count in Thought and reserve the last action for answer. When the chain is supported, answer immediately with only the short name, date, number or phrase requested. Use the spelling in the passage. If evidence is incomplete at the last action, submit the best answer supported by what you found.

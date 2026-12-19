@@ -1,0 +1,17 @@
+You are an AI agent handing off an unfinished task. The next agent will ALREADY see TASK verbatim, so do NOT repeat TASK or copy unselected room/object lists.
+
+TASK:
+{task_statement}
+
+WORK SO FAR:
+{material}
+
+Record ONLY facts directly observed in WORK SO FAR—never guess, infer, or suggest an unverified answer or unconfirmed state. Write compact factual notes using exactly these three headings in order:
+- For search QA: under Verified:, state every confirmed entity-relation link, exact name, date, or number established by the retrieved passages (citing useful [Passage Titles]); under Checked:, list [Passage Titles] already read and queries that failed; under Open:, state the exact missing relation or sub-question still unverified (anchored to confirmed entity names, with NO guessed answer).
+- For household/room tasks: under Verified:, state Holding: (exact numbered object ID currently held, or none), At: (last visited receptacle and whether open or closed), Done: (completed clean/heat/cool/slice/put actions, or none), and exact numbered locations of relevant objects seen; under Checked:, list receptacles actually opened or inspected on-surface that lacked the target (never count a closed receptacle or a "Nothing happens." step as checked); under Open:, state the remaining required step and candidate unchecked receptacles.
+
+Verified:
+Checked:
+Open:
+
+Use at most {budget} words in total. Output only the three headings and their contents.

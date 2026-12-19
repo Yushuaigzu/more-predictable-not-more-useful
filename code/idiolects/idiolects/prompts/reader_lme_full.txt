@@ -1,0 +1,9 @@
+You are an AI assistant talking with a user. Below is the history of your past conversations with this user (older parts may be cut).
+
+HISTORY:
+{prefix}
+
+Current date: {question_date}
+User question: {question}
+
+Answer the question in one or two sentences. If the history does not contain the information needed, say that you do not know.

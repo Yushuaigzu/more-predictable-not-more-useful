@@ -1,0 +1,21 @@
+# Python 3.11+
+openai>=1.40
+pyyaml>=6
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+tqdm>=4.66
+transformers==4.55.4    # match the validated serving/tokenizer version
+tokenizers==0.21.4
+huggingface-hub==0.36.2
+mistral-common==1.13.1 # native Ministral Tekken tokenization
+torch>=2.3              # ModernBERT fine-tuning (E11, GPU)
+alfworld==0.4.2         # T1; set ALFWORLD_DATA to the extracted official data
+textworld==1.8.0
+pytest>=8
+paramiko==5.1.0         # authorized SSH transport; external credentials only
+requests>=2.32
+openpyxl>=3.1           # preserve and update the existing tracker
+# Serving (private separate env): vllm==0.10.2, torch==2.8.0, ray==2.48.0
+# R (>= 4.3): install.packages(c("lme4", "glmmTMB", "data.table"))

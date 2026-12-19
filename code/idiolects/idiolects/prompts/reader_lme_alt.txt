@@ -1,0 +1,6 @@
+Below is the memory file you have about this user.{framing}
+---
+{summary}
+---
+Today is {question_date}. The user asks: {question}
+Reply briefly (at most two sentences). If the memory file does not let you answer, say you don't know.

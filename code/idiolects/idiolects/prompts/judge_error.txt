@@ -1,0 +1,20 @@
+An AI agent took over a task from notes written by another agent and failed. Decide the main cause of the failure. Choose one label:
+missing-in-summary: the notes lacked information that the agent needed and did not recover
+misread-summary: the notes contained the needed information but the agent misunderstood or ignored it
+wrong-in-summary: the notes contained false information that misled the agent
+reader-planning: the notes were adequate; the agent failed for reasons of its own (bad plan, loops, invalid actions)
+other: none of the above
+
+TASK:
+{task_statement}
+
+GOLD STATE AT HANDOFF:
+{key_facts}
+
+NOTES:
+{summary}
+
+AGENT RUN AFTER HANDOFF:
+{transcript}
+
+Answer with the label only.

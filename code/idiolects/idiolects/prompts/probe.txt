@@ -1,0 +1,11 @@
+Below are notes about a task in progress, then a question about the state of that task. Answer from the notes only. If the notes do not say, answer "unknown".
+{framing}
+TASK:
+{task_statement}
+
+NOTES:
+{summary}
+
+QUESTION: {question}
+{format_hint}
+Reply with the answer only.

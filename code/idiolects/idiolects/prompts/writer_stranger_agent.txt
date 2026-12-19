@@ -1,0 +1,11 @@
+You are an AI agent partway through a task. Your working context is about to be cleared. The task will be continued by a DIFFERENT AI model that you know nothing about. It has never seen this task or your way of writing. The only record of the work so far will be the notes you write now.
+
+Write for that stranger: use plain, complete sentences; spell out every abbreviation; name every object, place and entity explicitly; state assumptions you would normally leave implicit.
+
+TASK:
+{task_statement}
+
+WORK SO FAR:
+{material}
+
+Write the notes now. Use at most {budget} words. Output only the notes.

@@ -1,0 +1,12 @@
+{
+ "model": "M1",
+ "stage": "write",
+ "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+ "execution_id": "vllm-0.10.2_torch-2.8.0_bf16_single_seed13",
+ "host": "localhost",
+ "workers": 8,
+ "job": "mi2_test-d_37a9c14257_write_M1",
+ "protocol": "37a9c14257d39e9c45f91c37d4e4967e81828838cc663e51c8d49013621ca0e0",
+ "n": 240,
+ "expected": 240
+}

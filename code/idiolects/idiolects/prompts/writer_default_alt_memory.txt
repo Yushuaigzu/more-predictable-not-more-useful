@@ -1,0 +1,9 @@
+You keep a compact memory file about the user you talk to. Update it using the new conversations below. Anything not in the memory file will be forgotten.
+
+Memory file so far:
+{previous_notes}
+
+New conversations:
+{material}
+
+Reply with the complete updated memory file (maximum {budget} words) and nothing else.

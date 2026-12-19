@@ -1,0 +1,1980 @@
+{
+  "checkpoint": "final",
+  "start": "2026-12-16T11:39:41Z",
+  "end": "2026-12-17T10:07:31+00:00",
+  "times": "UTC",
+  "job_times": [
+    {
+      "job": "001",
+      "stage": "0",
+      "model": "M1-M6",
+      "gpu_indices": "-",
+      "start": "2026-12-16T11:39:41Z",
+      "kind": "offline",
+      "end": "2026-12-16T11:42:25Z",
+      "exit_code": 0
+    },
+    {
+      "job": "002",
+      "stage": "1",
+      "model": "M1",
+      "gpu_indices": "3",
+      "start": "2026-12-16T12:04:16Z",
+      "kind": "smoke",
+      "end": "2026-12-16T12:05:45Z",
+      "exit_code": 1
+    },
+    {
+      "job": "003",
+      "stage": "preflight",
+      "model": "R-H2",
+      "gpu_indices": "-",
+      "start": "2026-12-16T12:01:38Z",
+      "kind": "handoff_scores.cache_check",
+      "end": "2026-12-16T12:01:55Z",
+      "exit_code": 0
+    },
+    {
+      "job": "004",
+      "stage": "preflight",
+      "model": "M1-M6",
+      "gpu_indices": "-",
+      "start": "2026-12-16T12:05:41Z",
+      "kind": "handoff_scores.preflight",
+      "end": "2026-12-16T12:07:41Z",
+      "exit_code": 0
+    },
+    {
+      "job": "005",
+      "stage": "1",
+      "model": "M1",
+      "gpu_indices": "0",
+      "start": "2026-12-16T12:06:01Z",
+      "kind": "smoke",
+      "end": "2026-12-16T12:09:50Z",
+      "exit_code": 1
+    },
+    {
+      "job": "006",
+      "stage": "1",
+      "model": "M1",
+      "gpu_indices": "3",
+      "start": "2026-12-17T02:21:31Z",
+      "kind": "smoke",
+      "end": "2026-12-17T02:22:49Z",
+      "exit_code": 1
+    },
+    {
+      "job": "007",
+      "stage": "1",
+      "model": "M1",
+      "gpu_indices": "3",
+      "start": "2026-12-17T02:36:12Z",
+      "kind": "smoke",
+      "end": "2026-12-17T02:39:23Z",
+      "exit_code": 0
+    },
+    {
+      "job": "008",
+      "stage": "1",
+      "model": "M6",
+      "gpu_indices": "0",
+      "start": "2026-12-17T02:54:43Z",
+      "kind": "smoke",
+      "end": "2026-12-17T02:56:30Z",
+      "exit_code": 1
+    },
+    {
+      "job": "009",
+      "stage": "3-prep",
+      "model": "J2",
+      "gpu_indices": "-",
+      "start": "2026-12-17T02:49:00Z",
+      "kind": "public-model-transfer",
+      "end": "2026-12-17T05:07:17Z",
+      "exit_code": 143
+    },
+    {
+      "job": "010",
+      "stage": "preflight",
+      "model": "M1",
+      "gpu_indices": "-",
+      "start": "2026-12-17T02:51:48Z",
+      "kind": "handoff_scores.preflight",
+      "end": "2026-12-17T02:53:54Z",
+      "exit_code": 0
+    },
+    {
+      "job": "011",
+      "stage": "preflight",
+      "model": "J2",
+      "gpu_indices": "-",
+      "start": "2026-12-17T02:53:07Z",
+      "kind": "second_judge.artifacts",
+      "end": "2026-12-17T02:53:20Z",
+      "exit_code": 0
+    },
+    {
+      "job": "012",
+      "stage": "1",
+      "model": "M6",
+      "gpu_indices": "0",
+      "start": "2026-12-17T03:50:53Z",
+      "kind": "smoke",
+      "end": "2026-12-17T03:53:23Z",
+      "exit_code": 1
+    },
+    {
+      "job": "013",
+      "stage": "3-prep",
+      "model": "J2",
+      "gpu_indices": "-",
+      "start": "2026-12-17T03:17:17Z",
+      "kind": "public-model-transfer",
+      "end": "2026-12-17T03:28:36Z",
+      "exit_code": 143
+    },
+    {
+      "job": "014",
+      "stage": "3-prep",
+      "model": "J2",
+      "gpu_indices": "-",
+      "start": "2026-12-17T03:31:39Z",
+      "kind": "public-model-transfer",
+      "end": "2026-12-17T04:35:33Z",
+      "exit_code": 127
+    },
+    {
+      "job": "015",
+      "stage": "2",
+      "model": "M1",
+      "gpu_indices": "0",
+      "start": "2026-12-17T03:53:27Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T04:03:34Z",
+      "exit_code": 0,
+      "deployment": {
+        "model": "M1",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 8,
+        "port": 8001,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 2048,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "016",
+      "stage": "2",
+      "model": "M2",
+      "gpu_indices": "0",
+      "start": "2026-12-17T04:19:09Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T04:35:56Z",
+      "exit_code": 0,
+      "deployment": {
+        "model": "M2",
+        "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 8,
+        "port": 8002,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 2048,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "017",
+      "stage": "2",
+      "model": "M3",
+      "gpu_indices": "0",
+      "start": "2026-12-17T04:35:59Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T04:54:21Z",
+      "exit_code": 0,
+      "deployment": {
+        "model": "M3",
+        "revision": "2f494a194c5b980dfb9772cb92d26cbb671fce5a",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 1,
+        "port": 8003,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 2048,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "018",
+      "stage": "2",
+      "model": "M4",
+      "gpu_indices": "0",
+      "start": "2026-12-17T04:54:25Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T05:00:40Z",
+      "exit_code": 1,
+      "deployment": {
+        "model": "M4",
+        "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 4,
+        "port": 8004,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 2048,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "019",
+      "stage": "2",
+      "model": "M5",
+      "gpu_indices": "0",
+      "start": "2026-12-17T05:00:41Z",
+      "kind": "scoring_run",
+      "end": null,
+      "exit_code": null,
+      "interruption": {
+        "job": "019",
+        "reader": "M5",
+        "observed_utc": "2026-12-17T05:18:26+00:00",
+        "first_free_lock_observation": "2026-12-17T05:17:14Z",
+        "output_lock_free": true,
+        "run_lock_free": true,
+        "prefix_verified": true,
+        "source": "reports/A1_M5_io_check_019.json",
+        "reason": "Compute node unavailable while scoring. Both locks released. No exit marker returned.",
+        "last_write_utc": "2026-12-17T05:13:44.849742+00:00",
+        "committed": 8828,
+        "remaining": 8452,
+        "sha256": "766a0bcffd8d2b35f4978eb8dd745ad53a7f29eaa84ba6b8ad2db495beb3a2b0"
+      },
+      "deployment": {
+        "model": "M5",
+        "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 1,
+        "port": 8005,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 2048,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "020",
+      "stage": "2",
+      "model": "M6",
+      "gpu_indices": "0",
+      "start": "2026-12-17T05:59:37Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T06:25:41Z",
+      "exit_code": 0,
+      "deployment": {
+        "model": "M6",
+        "revision": "96b6f1eccf38110c56df3a15bffe176da04bfd80",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 2,
+        "port": 8006,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 2048,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "021",
+      "stage": "1",
+      "model": "M2",
+      "gpu_indices": "0",
+      "start": "2026-12-17T04:03:38Z",
+      "kind": "smoke",
+      "end": "2026-12-17T04:06:21Z",
+      "exit_code": 0
+    },
+    {
+      "job": "022",
+      "stage": "1",
+      "model": "M3",
+      "gpu_indices": "0",
+      "start": "2026-12-17T04:06:23Z",
+      "kind": "smoke",
+      "end": "2026-12-17T04:08:34Z",
+      "exit_code": 0
+    },
+    {
+      "job": "023",
+      "stage": "1",
+      "model": "M4",
+      "gpu_indices": "0",
+      "start": "2026-12-17T04:08:34Z",
+      "kind": "smoke",
+      "end": "2026-12-17T04:11:19Z",
+      "exit_code": 0
+    },
+    {
+      "job": "024",
+      "stage": "1",
+      "model": "M5",
+      "gpu_indices": "0",
+      "start": "2026-12-17T04:13:26Z",
+      "kind": "smoke",
+      "end": "2026-12-17T04:15:55Z",
+      "exit_code": 0
+    },
+    {
+      "job": "025",
+      "stage": "1",
+      "model": "M6",
+      "gpu_indices": "0",
+      "start": "2026-12-17T04:15:55Z",
+      "kind": "smoke",
+      "end": "2026-12-17T04:19:08Z",
+      "exit_code": 0
+    },
+    {
+      "job": "026",
+      "stage": "preflight",
+      "model": "M2",
+      "gpu_indices": "-",
+      "start": "2026-12-17T04:06:36Z",
+      "kind": "handoff_scores.preflight",
+      "end": "2026-12-17T04:07:55Z",
+      "exit_code": 0
+    },
+    {
+      "job": "027",
+      "stage": "preflight",
+      "model": "M3",
+      "gpu_indices": "-",
+      "start": "2026-12-17T04:08:43Z",
+      "kind": "handoff_scores.preflight",
+      "end": "2026-12-17T04:09:22Z",
+      "exit_code": 0
+    },
+    {
+      "job": "028",
+      "stage": "preflight",
+      "model": "M4",
+      "gpu_indices": "-",
+      "start": "2026-12-17T04:11:27Z",
+      "kind": "handoff_scores.preflight",
+      "end": "2026-12-17T04:12:29Z",
+      "exit_code": 0
+    },
+    {
+      "job": "029",
+      "stage": "preflight",
+      "model": "M5",
+      "gpu_indices": "-",
+      "start": "2026-12-17T04:16:03Z",
+      "kind": "handoff_scores.preflight",
+      "end": "2026-12-17T04:16:48Z",
+      "exit_code": 0
+    },
+    {
+      "job": "030",
+      "stage": "preflight",
+      "model": "M6",
+      "gpu_indices": "-",
+      "start": "2026-12-17T04:19:19Z",
+      "kind": "handoff_scores.preflight",
+      "end": "2026-12-17T04:20:49Z",
+      "exit_code": 0
+    },
+    {
+      "job": "031",
+      "stage": "3-prep",
+      "model": "J2",
+      "gpu_indices": "-",
+      "start": "2026-12-17T04:37:17Z",
+      "kind": "public-model-transfer",
+      "end": "2026-12-17T04:37:27Z",
+      "exit_code": 0
+    },
+    {
+      "job": "032",
+      "stage": "2",
+      "model": "M4",
+      "gpu_indices": "0",
+      "start": "2026-12-17T05:59:23Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T06:03:47Z",
+      "exit_code": 1,
+      "deployment": {
+        "model": "M4",
+        "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 4,
+        "port": 8004,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 2048,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "033",
+      "stage": "preflight",
+      "model": "M1-M6",
+      "gpu_indices": "-",
+      "start": "2026-12-17T05:03:52Z",
+      "kind": "unittest",
+      "end": "2026-12-17T05:04:55Z",
+      "exit_code": 0
+    },
+    {
+      "job": "034",
+      "stage": "3-prep",
+      "model": "J2",
+      "gpu_indices": "-",
+      "start": "2026-12-17T05:10:44Z",
+      "kind": "public-model-transfer",
+      "end": "2026-12-17T05:55:28Z",
+      "exit_code": 143
+    },
+    {
+      "job": "035",
+      "stage": "2",
+      "model": "M5",
+      "gpu_indices": "0",
+      "start": "2026-12-17T05:59:37Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T06:12:17Z",
+      "exit_code": 0,
+      "deployment": {
+        "model": "M5",
+        "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 1,
+        "port": 8005,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 2048,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "036",
+      "stage": "3-prep",
+      "model": "J2",
+      "gpu_indices": "-",
+      "start": "2026-12-17T05:57:37Z",
+      "kind": "second_judge.artifacts",
+      "end": "2026-12-17T06:04:04Z",
+      "exit_code": 0
+    },
+    {
+      "job": "037",
+      "stage": "3",
+      "model": "J2",
+      "gpu_indices": "0,1",
+      "start": "2026-12-17T06:04:07Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T06:24:16Z",
+      "exit_code": 0,
+      "deployment": {
+        "model": "J2",
+        "revision": "077b5c2f5c43bd3239fd605a0600229e8facbd4a",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 8,
+        "port": 8014,
+        "gpu_indices": [
+          "0",
+          "1"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000",
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 2048,
+        "tensor_parallel_size": 2
+      }
+    },
+    {
+      "job": "038",
+      "stage": "2",
+      "model": "M4",
+      "gpu_indices": "0",
+      "start": "2026-12-17T06:04:06Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T06:05:18Z",
+      "exit_code": 1,
+      "deployment": {
+        "model": "M4",
+        "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 2,
+        "port": 8004,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 1024,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "039",
+      "stage": "4",
+      "model": "M1",
+      "gpu_indices": "0",
+      "start": "2026-12-17T06:04:54Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T06:06:28Z",
+      "exit_code": 1,
+      "deployment": {
+        "model": "M1",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 8,
+        "port": 8001,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 2048,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "040",
+      "stage": "4",
+      "model": "M2",
+      "gpu_indices": "2",
+      "start": "2026-12-17T06:04:54Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T06:07:04Z",
+      "exit_code": 1,
+      "deployment": {
+        "model": "M2",
+        "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 8,
+        "port": 8002,
+        "gpu_indices": [
+          "2"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 2048,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "041",
+      "stage": "4",
+      "model": "M3",
+      "gpu_indices": "3",
+      "start": "2026-12-17T06:04:54Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T07:12:02Z",
+      "exit_code": 0,
+      "deployment": {
+        "model": "M3",
+        "revision": "2f494a194c5b980dfb9772cb92d26cbb671fce5a",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 1,
+        "port": 8003,
+        "gpu_indices": [
+          "3"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 2048,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "042",
+      "stage": "2",
+      "model": "M4",
+      "gpu_indices": "2",
+      "start": "2026-12-17T06:07:25Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T06:21:48Z",
+      "exit_code": 0,
+      "deployment": {
+        "model": "M4",
+        "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 2,
+        "port": 8004,
+        "gpu_indices": [
+          "2"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 1024,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "043",
+      "stage": "4",
+      "model": "M1",
+      "gpu_indices": "1",
+      "start": "2026-12-17T06:10:51Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T07:08:12Z",
+      "exit_code": 0,
+      "deployment": {
+        "model": "M1",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 4,
+        "port": 8001,
+        "gpu_indices": [
+          "1"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 1024,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "044",
+      "stage": "4",
+      "model": "M2",
+      "gpu_indices": "1",
+      "start": "2026-12-17T06:10:31Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T06:10:33Z",
+      "exit_code": 1
+    },
+    {
+      "job": "045",
+      "stage": "4",
+      "model": "M5",
+      "gpu_indices": "0",
+      "start": "2026-12-17T06:12:21Z",
+      "kind": "scoring_run",
+      "end": null,
+      "exit_code": null,
+      "interruption": {
+        "reader": "M5",
+        "job": "045",
+        "observed_utc": "2026-12-17T06:49:32+00:00",
+        "first_free_lock_observation": "2026-12-17T06:48:52Z",
+        "output_lock_free": true,
+        "run_lock_free": true,
+        "prefix_verified": true,
+        "source": "reports/A2_M5_io_check_045.json",
+        "reason": "No further updates from the compute node, absent in GPU inventory. Both locks were released without an exit marker.",
+        "last_write_utc": "2026-12-17T06:44:38.552951+00:00",
+        "committed": 8564,
+        "remaining": 4372,
+        "sha256": "dee8c5ed64316f83636bc45005c5e997a7fcf907c0cfd535ece01c6a0d83c576",
+        "phase": "A2-control"
+      },
+      "deployment": {
+        "model": "M5",
+        "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 1,
+        "port": 8005,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 2048,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "046",
+      "stage": "4",
+      "model": "M6",
+      "gpu_indices": "0",
+      "start": "2026-12-17T06:25:42Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T06:39:51Z",
+      "exit_code": 1,
+      "deployment": {
+        "model": "M6",
+        "revision": "96b6f1eccf38110c56df3a15bffe176da04bfd80",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 2,
+        "port": 8006,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 2048,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "047",
+      "stage": "4",
+      "model": "M4",
+      "gpu_indices": "2",
+      "start": "2026-12-17T06:21:52Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T07:42:26Z",
+      "exit_code": 0,
+      "deployment": {
+        "model": "M4",
+        "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 2,
+        "port": 8004,
+        "gpu_indices": [
+          "2"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 1024,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "048",
+      "stage": "4",
+      "model": "M2",
+      "gpu_indices": "0",
+      "start": "2026-12-17T06:19:21Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T07:46:52Z",
+      "exit_code": 0,
+      "deployment": {
+        "model": "M2",
+        "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 4,
+        "port": 8002,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 1024,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "049",
+      "stage": "audit",
+      "model": "M1-M6",
+      "gpu_indices": "-",
+      "start": "2026-12-17T06:31:33Z",
+      "kind": "scoring_token_audit",
+      "end": "2026-12-17T06:37:27Z",
+      "exit_code": 0
+    },
+    {
+      "job": "050",
+      "stage": "4",
+      "model": "M6",
+      "gpu_indices": "0",
+      "start": "2026-12-17T06:40:21Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T08:05:10Z",
+      "exit_code": 0,
+      "deployment": {
+        "model": "M6",
+        "revision": "96b6f1eccf38110c56df3a15bffe176da04bfd80",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 1,
+        "port": 8006,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 1024,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "051",
+      "stage": "4",
+      "model": "M5",
+      "gpu_indices": "0",
+      "start": "2026-12-17T06:53:00Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T07:32:36Z",
+      "exit_code": 0,
+      "deployment": {
+        "model": "M5",
+        "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 1,
+        "port": 8005,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 2048,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "052",
+      "stage": "4",
+      "model": "M1-M6",
+      "gpu_indices": "-",
+      "start": "2026-12-17T08:05:16Z",
+      "kind": "handoff_scores.h2_control",
+      "end": "2026-12-17T08:05:38Z",
+      "exit_code": 0
+    },
+    {
+      "job": "061",
+      "stage": "4",
+      "model": "M1",
+      "gpu_indices": "0",
+      "start": "2026-12-17T09:02:14Z",
+      "kind": "scoring_run",
+      "end": null,
+      "exit_code": null,
+      "interruption": {
+        "reader": "M1",
+        "job": "061",
+        "observed_utc": "2026-12-17T09:15:41+00:00",
+        "first_free_lock_observation": "2026-12-17T09:15:27Z",
+        "output_lock_free": true,
+        "run_lock_free": true,
+        "prefix_verified": true,
+        "source": "reports/A2_M1_io_check_061.json",
+        "reason": "No further updates from the compute node, absent in GPU inventory. Both locks were released without an exit marker.",
+        "last_write_utc": "2026-12-17T09:13:27.254854+00:00",
+        "committed": 13533,
+        "remaining": 4047,
+        "sha256": "1d3b4b1fad0402e3e69e6485b935b992c7ef68224a5aef105afd64775de48429",
+        "phase": "H2-rest"
+      },
+      "deployment": {
+        "model": "M1",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 4,
+        "port": 8001,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 1024,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "062",
+      "stage": "4",
+      "model": "M2",
+      "gpu_indices": "2",
+      "start": "2026-12-17T08:09:52Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T09:05:47Z",
+      "exit_code": 0,
+      "deployment": {
+        "model": "M2",
+        "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 4,
+        "port": 8002,
+        "gpu_indices": [
+          "2"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 1024,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "063",
+      "stage": "4",
+      "model": "M3",
+      "gpu_indices": "0",
+      "start": "2026-12-17T09:02:11Z",
+      "kind": "scoring_run",
+      "end": null,
+      "exit_code": null,
+      "interruption": {
+        "reader": "M3",
+        "job": "063",
+        "observed_utc": "2026-12-17T09:15:41+00:00",
+        "first_free_lock_observation": "2026-12-17T09:15:27Z",
+        "output_lock_free": true,
+        "run_lock_free": true,
+        "prefix_verified": true,
+        "source": "reports/A2_M3_io_check_063.json",
+        "reason": "No further updates from the compute node, absent in GPU inventory. Both locks were released without an exit marker.",
+        "last_write_utc": "2026-12-17T09:13:29.214850+00:00",
+        "committed": 13912,
+        "remaining": 3668,
+        "sha256": "adea8f277821ed00cb94a810e8b6c19d0ee894ffaffde320f6e3c2479152f1c8",
+        "phase": "H2-rest"
+      },
+      "deployment": {
+        "model": "M3",
+        "revision": "2f494a194c5b980dfb9772cb92d26cbb671fce5a",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 1,
+        "port": 8003,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 2048,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "064",
+      "stage": "4",
+      "model": "M4",
+      "gpu_indices": "0",
+      "start": "2026-12-17T08:25:41Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T09:13:09Z",
+      "exit_code": 0,
+      "deployment": {
+        "model": "M4",
+        "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 2,
+        "port": 8004,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 1024,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "065",
+      "stage": "4",
+      "model": "M5",
+      "gpu_indices": "0",
+      "start": "2026-12-17T09:02:14Z",
+      "kind": "scoring_run",
+      "end": null,
+      "exit_code": null,
+      "interruption": {
+        "reader": "M5",
+        "job": "065",
+        "observed_utc": "2026-12-17T09:15:41+00:00",
+        "first_free_lock_observation": "2026-12-17T09:15:27Z",
+        "output_lock_free": true,
+        "run_lock_free": true,
+        "prefix_verified": true,
+        "source": "reports/A2_M5_io_check_065.json",
+        "reason": "No further updates from the compute node, absent in GPU inventory. Both locks were released without an exit marker.",
+        "last_write_utc": "2026-12-17T09:13:29.590850+00:00",
+        "committed": 13968,
+        "remaining": 3612,
+        "sha256": "a3524f32563b0b41b534e643786fa45b424fc53fd1e1d44ffb1ef49829b656b5",
+        "phase": "H2-rest"
+      },
+      "deployment": {
+        "model": "M5",
+        "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 1,
+        "port": 8005,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 2048,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "066",
+      "stage": "4",
+      "model": "M6",
+      "gpu_indices": "0",
+      "start": "2026-12-17T08:06:53Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T09:55:55Z",
+      "exit_code": 0,
+      "deployment": {
+        "model": "M6",
+        "revision": "96b6f1eccf38110c56df3a15bffe176da04bfd80",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 1,
+        "port": 8006,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 1024,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "071",
+      "stage": "4",
+      "model": "M1",
+      "gpu_indices": "0",
+      "start": "2026-12-17T09:28:52Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T10:04:50Z",
+      "exit_code": 0,
+      "deployment": {
+        "model": "M1",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 4,
+        "port": 8001,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 1024,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "073",
+      "stage": "4",
+      "model": "M3",
+      "gpu_indices": "0",
+      "start": "2026-12-17T09:28:56Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T09:33:32Z",
+      "exit_code": 1,
+      "deployment": {
+        "model": "M3",
+        "revision": "2f494a194c5b980dfb9772cb92d26cbb671fce5a",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 1,
+        "port": 8003,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 2048,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "075",
+      "stage": "4",
+      "model": "M5",
+      "gpu_indices": "0",
+      "start": "2026-12-17T09:29:24Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T10:01:58Z",
+      "exit_code": 0,
+      "deployment": {
+        "model": "M5",
+        "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 1,
+        "port": 8005,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 2048,
+        "tensor_parallel_size": 1
+      }
+    },
+    {
+      "job": "076",
+      "stage": "4",
+      "model": "M3",
+      "gpu_indices": "0",
+      "start": "2026-12-17T09:33:59Z",
+      "kind": "scoring_run",
+      "end": "2026-12-17T10:05:21Z",
+      "exit_code": 0,
+      "deployment": {
+        "model": "M3",
+        "revision": "2f494a194c5b980dfb9772cb92d26cbb671fce5a",
+        "vllm": "0.10.2",
+        "gpu": "NVIDIA RTX A6000",
+        "dtype": "bfloat16",
+        "seed": 13,
+        "max_num_seqs": 1,
+        "port": 8003,
+        "gpu_indices": [
+          "0"
+        ],
+        "gpu_types": [
+          "NVIDIA RTX A6000"
+        ],
+        "context": 32768,
+        "max_num_batched_tokens": 1024,
+        "tensor_parallel_size": 1
+      }
+    }
+  ],
+  "models": {
+    "M1": {
+      "hf_id": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    },
+    "M2": {
+      "hf_id": "Qwen/Qwen3-14B",
+      "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18"
+    },
+    "M3": {
+      "hf_id": "mistralai/Ministral-8B-Instruct-2410",
+      "revision": "2f494a194c5b980dfb9772cb92d26cbb671fce5a"
+    },
+    "M4": {
+      "hf_id": "mistralai/Mistral-Nemo-Instruct-2407",
+      "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3"
+    },
+    "M5": {
+      "hf_id": "meta-llama/Llama-3.1-8B-Instruct",
+      "revision": "0e9e39f249a16976918f6564b8830bc894c89659"
+    },
+    "M6": {
+      "hf_id": "google/gemma-3-12b-it",
+      "revision": "96b6f1eccf38110c56df3a15bffe176da04bfd80"
+    },
+    "J2": {
+      "hf_id": "zai-org/GLM-4-32B-0414",
+      "revision": "077b5c2f5c43bd3239fd605a0600229e8facbd4a"
+    }
+  },
+  "plan_sha256": "3c422811931ef4edbf7579579842b11872a46014952ed93602b2797b5881f1d0",
+  "inputs_sha256": {
+    "alfworld": "33b45f945ad8519c56775a627be2c97f8ced69c08fe27ff8c3b023fd6ec88a14",
+    "musique": "b406e574d2e4b11ecef80ac5fc39ba1845c2b6018a4b13faed74dfa878674ff7",
+    "longmemeval": "36c814a1b52191e3d1aee29768f76d6b393f97132a2f7efccfcabb87d13f6088"
+  },
+  "model_roster_sha256": "4f4bb1b7fd583679fd3ec67929debbc2ce23fbf1c404ab8de7fbd4398c709a3f",
+  "source_manifest_sha256": "2fa1fc0fcfd8a5c693c94b5817e71617b96a8f64bfec7638f27cf7729d0fbcc1",
+  "gpu_types": [
+    "NVIDIA RTX A6000"
+  ],
+  "vllm": "0.10.2",
+  "dtype": "bfloat16",
+  "seed": 13,
+  "temperature": 0.0,
+  "qwen_thinking": false,
+  "m3_tokenizer": "native Tekken",
+  "max_sequences": {
+    "M1": 8,
+    "M2": 8,
+    "M3": 1,
+    "M4": 4,
+    "M5": 1,
+    "M6": 2
+  },
+  "a1_estimate": {
+    "readers": {
+      "M1": {
+        "folder": "smoke/checks-dc5fv3a8/M1",
+        "e12_mae": 0.0,
+        "matching_ids": 20,
+        "identical": 20,
+        "question_mae": 0.0,
+        "largest_token_difference": 0.0,
+        "timed": 500,
+        "seconds": 14.641704444016796,
+        "full_reader_seconds": 506.01730558522047,
+        "estimated_gpu_hours": 0.14056036266256125
+      },
+      "M2": {
+        "folder": "smoke/checks-55k9uf97/M2",
+        "e12_mae": 0.0033465703355203048,
+        "matching_ids": 20,
+        "identical": 20,
+        "question_mae": 0.0,
+        "largest_token_difference": 0.0,
+        "timed": 500,
+        "seconds": 25.230823740013875,
+        "full_reader_seconds": 871.9772684548795,
+        "estimated_gpu_hours": 0.24221590790413322
+      },
+      "M3": {
+        "folder": "smoke/checks-_0hpu1c7/M3",
+        "e12_mae": 0.0,
+        "matching_ids": 20,
+        "identical": 20,
+        "question_mae": 0.0,
+        "largest_token_difference": 0.0,
+        "timed": 500,
+        "seconds": 31.54720981803257,
+        "full_reader_seconds": 1090.2715713112057,
+        "estimated_gpu_hours": 0.3028532142531127
+      },
+      "M4": {
+        "folder": "smoke/checks-5suscajl/M4",
+        "e12_mae": 0.003136997663684049,
+        "matching_ids": 20,
+        "identical": 20,
+        "question_mae": 0.0,
+        "largest_token_difference": 0.0,
+        "timed": 500,
+        "seconds": 35.51590316899819,
+        "full_reader_seconds": 1227.4296135205775,
+        "estimated_gpu_hours": 0.34095267042238264
+      },
+      "M5": {
+        "folder": "smoke/checks-8vlrmtoz/M5",
+        "e12_mae": 0.0,
+        "matching_ids": 20,
+        "identical": 20,
+        "question_mae": 0.0,
+        "largest_token_difference": 0.0,
+        "timed": 500,
+        "seconds": 31.362381648970768,
+        "full_reader_seconds": 1083.8839097884297,
+        "estimated_gpu_hours": 0.3010788638301194
+      },
+      "M6": {
+        "folder": "smoke/checks-pi23lhoq/M6",
+        "e12_mae": 0.005154486834628535,
+        "matching_ids": 20,
+        "identical": 20,
+        "question_mae": 0.0,
+        "largest_token_difference": 0.0,
+        "timed": 500,
+        "seconds": 36.38983628101414,
+        "full_reader_seconds": 1257.6327418718488,
+        "estimated_gpu_hours": 0.34934242829773576
+      }
+    },
+    "projected_rows": 103680,
+    "excludes_startup": true,
+    "estimated_sequential_hours": 1.677003447370045
+  },
+  "gates": {
+    "stage0": {
+      "tests": 25,
+      "skipped": 0,
+      "pinned": 6,
+      "passed": true
+    },
+    "stage1": [
+      {
+        "start": "2026-12-16T12:05:42.757236+00:00",
+        "reader": "M1",
+        "plan_sha256": "3c422811931ef4edbf7579579842b11872a46014952ed93602b2797b5881f1d0",
+        "passed": false,
+        "repeat_check": "No generated answers used",
+        "end": "2026-12-16T12:05:44.762935+00:00",
+        "folder": "smoke/checks-xu48frtj/M1"
+      },
+      {
+        "start": "2026-12-16T12:07:40.163234+00:00",
+        "reader": "M1",
+        "plan_sha256": "3c422811931ef4edbf7579579842b11872a46014952ed93602b2797b5881f1d0",
+        "passed": false,
+        "repeat_check": "No generated answers used",
+        "end": "2026-12-16T12:09:50.234399+00:00",
+        "folder": "smoke/checks-8j_wf3vo/M1"
+      },
+      {
+        "start": "2026-12-17T02:21:34.270069+00:00",
+        "reader": "M1",
+        "plan_sha256": "3c422811931ef4edbf7579579842b11872a46014952ed93602b2797b5881f1d0",
+        "passed": false,
+        "repeat_check": "No generated answers used",
+        "job": "006",
+        "server_pid": 1961222,
+        "server_stopped": true,
+        "end": "2026-12-17T02:22:48.929148+00:00",
+        "folder": "smoke/checks-9uboarz8/M1"
+      },
+      {
+        "start": "2026-12-17T02:36:20.134898+00:00",
+        "reader": "M1",
+        "plan_sha256": "3c422811931ef4edbf7579579842b11872a46014952ed93602b2797b5881f1d0",
+        "passed": true,
+        "repeat_check": "No generated answers used",
+        "job": "007",
+        "server_pid": 1970268,
+        "deployment": {
+          "model": "M1",
+          "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+          "vllm": "0.10.2",
+          "gpu": "NVIDIA RTX A6000",
+          "dtype": "bfloat16",
+          "seed": 13,
+          "max_num_seqs": 8,
+          "port": 8001,
+          "gpu_indices": [
+            "3"
+          ],
+          "gpu_types": [
+            "NVIDIA RTX A6000"
+          ],
+          "context": 32768,
+          "max_num_batched_tokens": 2048,
+          "tensor_parallel_size": 1
+        },
+        "e12_mae": 0.0,
+        "matching_ids": 20,
+        "identical": 20,
+        "question_mae": 0.0,
+        "largest_token_difference": 0.0,
+        "timed": 500,
+        "seconds": 30.001948545046616,
+        "full_reader_seconds": 1036.867341716811,
+        "server_stopped": true,
+        "end": "2026-12-17T02:39:21.216833+00:00",
+        "folder": "smoke/checks-04m_6c98/M1"
+      },
+      {
+        "start": "2026-12-17T02:54:44.710963+00:00",
+        "reader": "M1",
+        "plan_sha256": "3c422811931ef4edbf7579579842b11872a46014952ed93602b2797b5881f1d0",
+        "passed": false,
+        "repeat_check": "No generated answers used",
+        "job": "008",
+        "server_pid": 1765429,
+        "server_stopped": true,
+        "end": "2026-12-17T02:56:29.317561+00:00",
+        "folder": "smoke/checks-pb33u728/M1"
+      },
+      {
+        "start": "2026-12-17T03:50:56.968619+00:00",
+        "reader": "M1",
+        "plan_sha256": "3c422811931ef4edbf7579579842b11872a46014952ed93602b2797b5881f1d0",
+        "passed": true,
+        "repeat_check": "No generated answers used",
+        "job": "012",
+        "server_pid": 2103419,
+        "deployment": {
+          "model": "M1",
+          "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+          "vllm": "0.10.2",
+          "gpu": "NVIDIA RTX A6000",
+          "dtype": "bfloat16",
+          "seed": 13,
+          "max_num_seqs": 8,
+          "port": 8001,
+          "gpu_indices": [
+            "0"
+          ],
+          "gpu_types": [
+            "NVIDIA RTX A6000"
+          ],
+          "context": 32768,
+          "max_num_batched_tokens": 2048,
+          "tensor_parallel_size": 1
+        },
+        "e12_mae": 0.0,
+        "matching_ids": 20,
+        "identical": 20,
+        "question_mae": 0.0,
+        "largest_token_difference": 0.0,
+        "timed": 500,
+        "seconds": 14.641704444016796,
+        "full_reader_seconds": 506.01730558522047,
+        "server_stopped": true,
+        "end": "2026-12-17T03:53:20.183496+00:00",
+        "folder": "smoke/checks-dc5fv3a8/M1"
+      },
+      {
+        "start": "2026-12-17T03:53:20.262060+00:00",
+        "reader": "M2",
+        "plan_sha256": "3c422811931ef4edbf7579579842b11872a46014952ed93602b2797b5881f1d0",
+        "passed": false,
+        "repeat_check": "No generated answers used",
+        "job": "012",
+        "server_pid": 2103914,
+        "server_stopped": true,
+        "end": "2026-12-17T03:53:22.264860+00:00",
+        "folder": "smoke/checks-dc5fv3a8/M2"
+      },
+      {
+        "start": "2026-12-17T04:03:38.856138+00:00",
+        "reader": "M2",
+        "plan_sha256": "3c422811931ef4edbf7579579842b11872a46014952ed93602b2797b5881f1d0",
+        "passed": true,
+        "repeat_check": "No generated answers used",
+        "job": "021",
+        "server_pid": 2105074,
+        "deployment": {
+          "model": "M2",
+          "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+          "vllm": "0.10.2",
+          "gpu": "NVIDIA RTX A6000",
+          "dtype": "bfloat16",
+          "seed": 13,
+          "max_num_seqs": 8,
+          "port": 8002,
+          "gpu_indices": [
+            "0"
+          ],
+          "gpu_types": [
+            "NVIDIA RTX A6000"
+          ],
+          "context": 32768,
+          "max_num_batched_tokens": 2048,
+          "tensor_parallel_size": 1
+        },
+        "e12_mae": 0.0033465703355203048,
+        "matching_ids": 20,
+        "identical": 20,
+        "question_mae": 0.0,
+        "largest_token_difference": 0.0,
+        "timed": 500,
+        "seconds": 25.230823740013875,
+        "full_reader_seconds": 871.9772684548795,
+        "server_stopped": true,
+        "end": "2026-12-17T04:06:20.763529+00:00",
+        "folder": "smoke/checks-55k9uf97/M2"
+      },
+      {
+        "start": "2026-12-17T04:06:24.109428+00:00",
+        "reader": "M3",
+        "plan_sha256": "3c422811931ef4edbf7579579842b11872a46014952ed93602b2797b5881f1d0",
+        "passed": true,
+        "repeat_check": "No generated answers used",
+        "job": "022",
+        "server_pid": 2105525,
+        "deployment": {
+          "model": "M3",
+          "revision": "2f494a194c5b980dfb9772cb92d26cbb671fce5a",
+          "vllm": "0.10.2",
+          "gpu": "NVIDIA RTX A6000",
+          "dtype": "bfloat16",
+          "seed": 13,
+          "max_num_seqs": 1,
+          "port": 8003,
+          "gpu_indices": [
+            "0"
+          ],
+          "gpu_types": [
+            "NVIDIA RTX A6000"
+          ],
+          "context": 32768,
+          "max_num_batched_tokens": 2048,
+          "tensor_parallel_size": 1
+        },
+        "e12_mae": 0.0,
+        "matching_ids": 20,
+        "identical": 20,
+        "question_mae": 0.0,
+        "largest_token_difference": 0.0,
+        "timed": 500,
+        "seconds": 31.54720981803257,
+        "full_reader_seconds": 1090.2715713112057,
+        "server_stopped": true,
+        "end": "2026-12-17T04:08:33.395608+00:00",
+        "folder": "smoke/checks-_0hpu1c7/M3"
+      },
+      {
+        "start": "2026-12-17T04:08:35.757289+00:00",
+        "reader": "M4",
+        "plan_sha256": "3c422811931ef4edbf7579579842b11872a46014952ed93602b2797b5881f1d0",
+        "passed": true,
+        "repeat_check": "No generated answers used",
+        "job": "023",
+        "server_pid": 2105869,
+        "deployment": {
+          "model": "M4",
+          "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3",
+          "vllm": "0.10.2",
+          "gpu": "NVIDIA RTX A6000",
+          "dtype": "bfloat16",
+          "seed": 13,
+          "max_num_seqs": 4,
+          "port": 8004,
+          "gpu_indices": [
+            "0"
+          ],
+          "gpu_types": [
+            "NVIDIA RTX A6000"
+          ],
+          "context": 32768,
+          "max_num_batched_tokens": 2048,
+          "tensor_parallel_size": 1
+        },
+        "e12_mae": 0.003136997663684049,
+        "matching_ids": 20,
+        "identical": 20,
+        "question_mae": 0.0,
+        "largest_token_difference": 0.0,
+        "timed": 500,
+        "seconds": 35.51590316899819,
+        "full_reader_seconds": 1227.4296135205775,
+        "server_stopped": true,
+        "end": "2026-12-17T04:11:18.322546+00:00",
+        "folder": "smoke/checks-5suscajl/M4"
+      },
+      {
+        "start": "2026-12-17T04:13:27.430794+00:00",
+        "reader": "M5",
+        "plan_sha256": "3c422811931ef4edbf7579579842b11872a46014952ed93602b2797b5881f1d0",
+        "passed": true,
+        "repeat_check": "No generated answers used",
+        "job": "024",
+        "server_pid": 2106629,
+        "deployment": {
+          "model": "M5",
+          "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+          "vllm": "0.10.2",
+          "gpu": "NVIDIA RTX A6000",
+          "dtype": "bfloat16",
+          "seed": 13,
+          "max_num_seqs": 1,
+          "port": 8005,
+          "gpu_indices": [
+            "0"
+          ],
+          "gpu_types": [
+            "NVIDIA RTX A6000"
+          ],
+          "context": 32768,
+          "max_num_batched_tokens": 2048,
+          "tensor_parallel_size": 1
+        },
+        "e12_mae": 0.0,
+        "matching_ids": 20,
+        "identical": 20,
+        "question_mae": 0.0,
+        "largest_token_difference": 0.0,
+        "timed": 500,
+        "seconds": 31.362381648970768,
+        "full_reader_seconds": 1083.8839097884297,
+        "server_stopped": true,
+        "end": "2026-12-17T04:15:54.114596+00:00",
+        "folder": "smoke/checks-8vlrmtoz/M5"
+      },
+      {
+        "start": "2026-12-17T04:15:56.025052+00:00",
+        "reader": "M6",
+        "plan_sha256": "3c422811931ef4edbf7579579842b11872a46014952ed93602b2797b5881f1d0",
+        "passed": true,
+        "repeat_check": "No generated answers used",
+        "job": "025",
+        "server_pid": 2107020,
+        "deployment": {
+          "model": "M6",
+          "revision": "96b6f1eccf38110c56df3a15bffe176da04bfd80",
+          "vllm": "0.10.2",
+          "gpu": "NVIDIA RTX A6000",
+          "dtype": "bfloat16",
+          "seed": 13,
+          "max_num_seqs": 2,
+          "port": 8006,
+          "gpu_indices": [
+            "0"
+          ],
+          "gpu_types": [
+            "NVIDIA RTX A6000"
+          ],
+          "context": 32768,
+          "max_num_batched_tokens": 2048,
+          "tensor_parallel_size": 1
+        },
+        "e12_mae": 0.005154486834628535,
+        "matching_ids": 20,
+        "identical": 20,
+        "question_mae": 0.0,
+        "largest_token_difference": 0.0,
+        "timed": 500,
+        "seconds": 36.38983628101414,
+        "full_reader_seconds": 1257.6327418718488,
+        "server_stopped": true,
+        "end": "2026-12-17T04:18:58.150106+00:00",
+        "folder": "smoke/checks-pi23lhoq/M6"
+      }
+    ],
+    "A3": {
+      "model": "zai-org/GLM-4-32B-0414",
+      "revision": "077b5c2f5c43bd3239fd605a0600229e8facbd4a",
+      "seed": 20261216,
+      "temperature": 0,
+      "max_tokens": 16,
+      "start": "2026-12-17T06:08:05+00:00",
+      "end": "2026-12-17T06:08:59+00:00",
+      "attempt": 1,
+      "sample_sha256": "1f01461a51273e9dae8f262e26f86844f64c1a61e0c24f31aaa062e191be3c17",
+      "thresholds": {
+        "gold_yes": 95,
+        "swapped_no": 95,
+        "repeat_matches": 196,
+        "valid": 600
+      },
+      "gold_yes": 100,
+      "gold_n": 100,
+      "swapped_no": 99,
+      "swapped_n": 100,
+      "repeat_matches": 200,
+      "repeat_n": 200,
+      "valid": 600,
+      "total": 600,
+      "retries": 0,
+      "missing": 0,
+      "first_50_same_labels": 50,
+      "first_50_same_strings": 50,
+      "passed": true
+    },
+    "A2_boundaries": {
+      "tests": 11,
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0,
+      "passed": true,
+      "end": "2026-12-16T12:07:39+00:00"
+    },
+    "a2_preflight": {
+      "readers": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "schedule_sha256": "ea18d02df5a305e519df42bed745179c36b8b543b522097d1a470decbeb32eb4",
+      "seed": 20261216,
+      "cache_checks": true,
+      "boundary_tests": 11,
+      "length_checks": {
+        "M1": "a31e08e5faac328454fb990200a35e0e1af2566c8ae3e2f8f3a9bfc94cbd1366",
+        "M2": "ba74122564bcd4c3f05a070abb610029d418edfd6fec86f288eb7aba17dfa579",
+        "M3": "10b4bbd5405cf2584528f639d8ece6213c397054abf0b18c540871e39ec2b92a",
+        "M4": "c219f4a403616c50c9eb5a2cb2ffc546f117316f030800dff9237d1b1a01dd2b",
+        "M5": "457593639551ba3d525629e64e5f35e9b85beb445874eaed9204f994ff40eed3",
+        "M6": "7ea5b8274aabc084fab5aa69b93cefacccfa6bf0a0ae5dd33160081ad4f37f1e"
+      },
+      "overlength": 0,
+      "passed": true,
+      "end": "2026-12-17T04:21:04+00:00"
+    },
+    "H2_gate": {
+      "checked": "2026-12-17T08:05:37+00:00",
+      "readers": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "writer_checks": {
+        "M1": {
+          "n": 200,
+          "context_free_nll": 2.158779470765631,
+          "own_h2_nll": 0.10567817644510186,
+          "lowest_h2_nll": 0.10567817644510186,
+          "lowest_readers": [
+            "M1"
+          ],
+          "below_context_free": true,
+          "lowest": true,
+          "passed": true
+        },
+        "M2": {
+          "n": 200,
+          "context_free_nll": 2.3550613370044857,
+          "own_h2_nll": 0.12037937690691315,
+          "lowest_h2_nll": 0.12037937690691315,
+          "lowest_readers": [
+            "M2"
+          ],
+          "below_context_free": true,
+          "lowest": true,
+          "passed": true
+        },
+        "M3": {
+          "n": 200,
+          "context_free_nll": 2.2010674615442163,
+          "own_h2_nll": 0.2758056724704069,
+          "lowest_h2_nll": 0.2758056724704069,
+          "lowest_readers": [
+            "M3"
+          ],
+          "below_context_free": true,
+          "lowest": true,
+          "passed": true
+        },
+        "M4": {
+          "n": 200,
+          "context_free_nll": 2.7716883868601543,
+          "own_h2_nll": 0.22913105750126458,
+          "lowest_h2_nll": 0.22913105750126458,
+          "lowest_readers": [
+            "M4"
+          ],
+          "below_context_free": true,
+          "lowest": true,
+          "passed": true
+        },
+        "M5": {
+          "n": 200,
+          "context_free_nll": 1.9688400804735549,
+          "own_h2_nll": 0.2645487668169216,
+          "lowest_h2_nll": 0.2645487668169216,
+          "lowest_readers": [
+            "M5"
+          ],
+          "below_context_free": true,
+          "lowest": true,
+          "passed": true
+        },
+        "M6": {
+          "n": 200,
+          "context_free_nll": 2.9534620481864526,
+          "own_h2_nll": 0.18360431892480658,
+          "lowest_h2_nll": 0.18360431892480658,
+          "lowest_readers": [
+            "M6"
+          ],
+          "below_context_free": true,
+          "lowest": true,
+          "passed": true
+        }
+      },
+      "unavailable_writers": [],
+      "schedule_sha256": "ea18d02df5a305e519df42bed745179c36b8b543b522097d1a470decbeb32eb4",
+      "aggregation": "Equal-weight mean of 200 per-note mean negative log probabilities",
+      "passed": true,
+      "attempt": 1
+    },
+    "A3_prompt_lengths": {
+      "unique_real": 10688,
+      "added_controls": 200,
+      "longest_prompt": 378,
+      "new_tokens": 16,
+      "required_context": 394,
+      "max_context": 32768,
+      "passed": true
+    },
+    "A2_cache": {
+      "R": {
+        "total": 50,
+        "matched": 50,
+        "exact_keys": 50
+      },
+      "H2": {
+        "total": 50,
+        "matched": 50,
+        "exact_keys": 50
+      }
+    }
+  },
+  "rows": {
+    "A1": {
+      "expected": 103680,
+      "observed": 103680,
+      "missing": 0,
+      "files": {
+        "A1_scores_M1.jsonl": 17280,
+        "A1_scores_M2.jsonl": 17280,
+        "A1_scores_M3.jsonl": 17280,
+        "A1_scores_M4.jsonl": 17280,
+        "A1_scores_M5.jsonl": 17280,
+        "A1_scores_M6.jsonl": 17280
+      }
+    },
+    "A3": {
+      "expected": 13536,
+      "observed": 13536,
+      "missing": 0,
+      "files": {
+        "A3_labels.jsonl": 13536
+      }
+    },
+    "A2": {
+      "expected": 105480,
+      "observed": 105480,
+      "missing": 0,
+      "files": {
+        "A2_scores_M1.jsonl": 17580,
+        "A2_scores_M2.jsonl": 17580,
+        "A2_scores_M3.jsonl": 17580,
+        "A2_scores_M4.jsonl": 17580,
+        "A2_scores_M5.jsonl": 17580,
+        "A2_scores_M6.jsonl": 17580
+      }
+    }
+  },
+  "missing_entries": 0
+}

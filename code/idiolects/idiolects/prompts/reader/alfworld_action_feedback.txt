@@ -1,0 +1,5 @@
+Continue from the current observation and the earlier actions. In your Thought, name the goal that is still unfinished and the next change you expect to observe. Use the last observation to check whether the previous action actually made that change.
+
+If a command gives "Nothing happens." or keeps giving the same observation, choose a different action. Try the failed command again only after you have changed a relevant condition. Check which receptacle you are facing, what you are holding, and the exact object name last seen there. If a search location was already checked and did not contain the object, go to a different named location. If you are already facing a receptacle, interact with it directly.
+
+For placement, go to the destination while holding the object, open the destination if it is closed, then issue "move <object> to <receptacle>". To obtain an object, go to its observed location and issue "take <object> from <receptacle>". Use the numbers in the observations. For a task requiring two objects, track which distinct object has already been placed and find the other one. Keep using the two-line Thought and Action format.

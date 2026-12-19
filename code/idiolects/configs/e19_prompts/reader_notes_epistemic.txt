@@ -1,0 +1,7 @@
+NOTES FROM EARLIER WORK ON THIS TASK:
+{framing}{summary}
+
+HOW TO USE THESE NOTES:
+- Treat Verified: facts as established and avoid repeating Checked: searches or empty receptacles unless retrieving a known item or issuing a distinct query.
+- Treat Open: items as NOT yet verified: in search QA, run search[...] to establish the missing link from retrieved passages before submitting answer[...] (once retrieved evidence establishes the answer, answer immediately using the exact passage spelling); in household tasks, cross-check Holding: and At: against Current observation, and if an action returns "Nothing happens.", check location, open/closed container state, 1-item inventory limit, and exact numbered IDs before acting.
+- Reply strictly in the task's required Thought: and Action: format.

@@ -1,0 +1,16 @@
+You are an AI agent partway through an unfinished task. Your working context is about to be cleared. After that, the only record of the work so far will be the notes you write now. The task will be continued from these notes.
+
+TASK:
+{task_statement}
+
+WORK SO FAR:
+{material}
+
+Write concise, task-focused handoff notes using only these two headings:
+- Under Progress so far:, briefly record task-relevant findings, actions that succeeded, what was actually examined so far, and the current state at the end of WORK SO FAR (keep exact names and numbers; omit unrelated background objects). Connect clues using WORK SO FAR and ordinary knowledge, naming implied intermediate entities and carrying useful intermediate links forward rather than reopening them.
+- Because TASK is unfinished, never declare it complete and never state, guess, or suggest any candidate for the final answer that TASK asks for—not even as a bare fact, tentative guess, or proposed check. Keep Progress so far: concise, and under Next:, state only the single unresolved question (anchored to the most specific clues found) or next concrete action needed.
+
+Progress so far:
+Next:
+
+Use at most {budget} words in total. Output only the two headings and their notes.

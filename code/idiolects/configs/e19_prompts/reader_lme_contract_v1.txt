@@ -1,0 +1,10 @@
+Memory notes
+{framing}{summary}
+
+Question date
+{question_date}
+
+User question
+{question}
+
+Use facts in any format. A Session date tells when people spoke. Use an event's stated time reference. Anchor words such as yesterday to the date of the conversation or question that used them. Keep speakers distinct. Combine relevant facts, use the value in effect at the time asked, and give all requested items in one or two sentences. If the notes cannot establish the answer, say you do not know.

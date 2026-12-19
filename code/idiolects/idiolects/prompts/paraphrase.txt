@@ -1,0 +1,4 @@
+Rewrite the notes below in plain, neutral English. Keep every fact, name, number and date exactly. Do not add, drop or interpret anything. Keep about the same length ({n_words} words, never more than {budget}). Output only the rewritten notes.
+
+NOTES:
+{text}

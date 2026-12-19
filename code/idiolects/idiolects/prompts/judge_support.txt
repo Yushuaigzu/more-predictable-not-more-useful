@@ -1,0 +1,6 @@
+Is the CLAIM supported by the SOURCE (stated in it or directly entailed by it)? Answer yes or no only.
+
+CLAIM: {claim}
+
+SOURCE:
+{source}

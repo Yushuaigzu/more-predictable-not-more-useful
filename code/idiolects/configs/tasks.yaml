@@ -1,0 +1,52 @@
+# Task construction (plan Section 2). Budgets are placeholders until E2 calibrates them (T03);
+# after E2 copy the chosen values here and do not change them again.
+seed: 13
+
+tasks:
+  alfworld:
+    short: T1 ALF
+    data_dir: ${ALFWORLD_DATA}          # env var set by `alfworld-download`
+    splits: [valid_seen, valid_unseen, train]
+    n_test: 300                         # 150 episodes x 2 cuts
+    n_dev: 60
+    min_episode_steps: 12
+    cut_fractions: [0.3333, 0.6667]
+    source_max_steps: 50
+    reader_max_steps: 30
+    budgets: {tight: 50, medium: 120, loose: 300}
+
+  musique:
+    short: T2 MSQ
+    path: data/raw/musique/musique_ans_v1.0_dev.jsonl
+    hops: [3, 4]
+    n_test: 400                         # C13: 92 dev-eligible + first 308 train-eligible (seed-13 order)
+    n_dev: 60
+    top_k: 2
+    source_max_steps: 12
+    reader_max_steps: 12
+    budgets: {tight: 40, medium: 100, loose: 250}
+
+  longmemeval:
+    short: T3 LME
+    path: data/raw/longmemeval/longmemeval_s.json
+    n_test: 300
+    n_dev: 60
+    mode: oracle                        # C16: official LongMemEval_Oracle (evidence union for QA; 2 distractors for _abs)
+    abs_sessions: 2                     # deterministic seeded distractor sessions for secondary _abs items
+    haystack_seed: 13                   # fixed recorded seed for per-item _abs distractor sampling
+    max_full_tokens: 32640              # 0% Full clipping ceiling across M1-M6 (32768 - 128)
+    sessions_per_chunk: 6               # 1-pass for 1-6 evidence sessions
+    max_chunk_tokens: 16000             # common six-tokenizer cap; reserve room for notes and retry
+    budgets: {tight: 100, medium: 300, loose: 800}
+
+writer:
+  version: c3_v4                        # C3+A5: 2-retry + 10% tolerance + prefix-safe LME no-op guard + cache bump
+  max_retries_over_budget: 2            # regenerate up to 2x with length feedback, then hard-truncate
+  over_budget_tolerance: 1.1            # accept <= 1.10 * budget; >1.10 triggers retry / hard truncation
+  max_tokens_factor: 3                  # generation cap = factor * budget words (tokens)
+
+decoding:
+  temperature: 0.0
+  top_p: 1.0
+  max_tokens_step: 256                  # per agent step
+  max_tokens_answer: 128

@@ -1,0 +1,115 @@
+# One entry per matrix-style experiment (plan Sections 7-9).
+# A "condition" fixes everything about how a summary is produced and read.
+# Fields (all optional, defaults shown in idiolects/conditions.py):
+#   writer_prompt: default | stranger | schema | default_alt
+#   transform:     null | P1 | P2           (neutral rewrite of the finished summary)
+#   reader_prompt: default | alt
+#   framing:       null | self | other      (stated author, E17)
+#   source:        S | M2                   (who produced the trajectories, E16-R2)
+#   budget_unit:   words | tokens
+#   temperature:   0.0
+#   n_samples:     1
+#   bound:         null | none | full       (reader-only reference runs, E3)
+#   probe:         false                    (true = state-probe calls instead of task runs, E5)
+
+E2:
+  split: dev
+  writers: pilot
+  readers: pilot
+  budgets: [tight, medium, loose]
+  conditions: {default: {}, none: {bound: none}, full: {bound: full}}
+
+E3:
+  split: test
+  writers: []
+  readers: matrix
+  budgets: [medium]
+  conditions: {none: {bound: none}, full: {bound: full}}
+
+# E2 decision rule 2. Evaluate the pinned larger Mistral checkpoint on development
+# episodes if the paired 50-step M3 calibration remains below the floor.
+pilot_alfworld_m4_full:
+  split: dev
+  tasks: [alfworld]
+  writers: []
+  readers: [M4]
+  budgets: [medium]
+  conditions: {full: {bound: full}}
+
+pilot_alfworld_reader_prompt:
+  split: dev
+  tasks: [alfworld]
+  writers: []
+  readers: matrix
+  budgets: [medium]
+  conditions:
+    baseline: {bound: full}
+    revised: {bound: full, reader_prompt: action_feedback}
+
+E4:
+  split: test
+  writers: matrix
+  readers: matrix
+  budgets: [medium]
+  conditions: {default: {}}
+
+E5:
+  split: test
+  tasks: [alfworld, musique]
+  writers: matrix
+  readers: matrix
+  budgets: [tight, medium, loose]
+  conditions: {probe: {probe: true}}
+
+E7:
+  split: test
+  writers: matrix
+  readers: matrix
+  budgets: [tight, loose]
+  conditions: {default: {}}
+
+E10:
+  split: test
+  writers: matrix
+  readers: matrix
+  budgets: [medium]
+  conditions: {para_P1: {transform: P1}, para_P2: {transform: P2}}
+
+E14:
+  split: test
+  writers: matrix
+  readers: matrix
+  budgets: [medium]
+  conditions: {stranger: {writer_prompt: stranger}, schema: {writer_prompt: schema}}
+  # "Neutral rewrite (P1)" rows of T25 reuse E10/para_P1.
+
+E15:
+  split: test
+  n_per_task: 150
+  writers: [X2, M1, X3, M3]
+  readers: [X2, M1, X3, M3]
+  budgets: [medium]
+  conditions: {default: {}}
+
+E16:
+  split: test
+  n_per_task: 150
+  writers: matrix
+  readers: matrix
+  budgets: [medium]
+  variants:
+    R2: {conditions: {src_M2: {source: M2}}}
+    R3: {conditions: {sampled: {temperature: 0.7, n_samples: 3}}}
+    R4: {conditions: {writer_alt: {writer_prompt: default_alt}}}
+    R5: {conditions: {reader_alt: {reader_prompt: alt}}}
+    R6: {writers: [M1, M2, M3, M4, M5, M6, X1], readers: [M1, M2, M3, M4, M5, M6, X1], conditions: {default: {}}}
+    R7: {conditions: {tok_budget: {budget_unit: tokens}}}
+    R8: {writers: [M1, M2, M3, M4, M5, M6, X4], readers: [M1, M2, M3, M4, M5, M6, X4], conditions: {default: {}}}
+
+E17:
+  split: test
+  n_per_task: 150
+  writers: matrix
+  readers: matrix
+  budgets: [medium]
+  conditions: {frame_self: {framing: self}, frame_other: {framing: other}}

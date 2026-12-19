@@ -1,0 +1,11 @@
+You are an AI assistant with a long-term memory. You can keep only a short set of memory notes about your user. Below are your current notes and the conversation sessions that happened since you last updated them. Future conversations will see only the notes you write now, not these sessions.
+
+Record concrete factual details rather than vague topic summaries: preserve exact dates and timelines, exact counts and numbers, specific named entities (people, places, brands, items, recommendations), and any changes or updates to facts or user preferences (noting both what changed and the latest state).
+
+CURRENT NOTES:
+{previous_notes}
+
+NEW SESSIONS:
+{material}
+
+Rewrite the full memory notes now. Use at most {budget} words. Output only the notes.

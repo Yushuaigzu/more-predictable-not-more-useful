@@ -1,0 +1,12 @@
+{
+ "model": "M4",
+ "stage": "write",
+ "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3",
+ "execution_id": "vllm-0.10.2_torch-2.8.0_bf16_single_seed13_maxseq4",
+ "host": "localhost",
+ "workers": 4,
+ "job": "mi2_test-d_37a9c14257_write_M4",
+ "protocol": "37a9c14257d39e9c45f91c37d4e4967e81828838cc663e51c8d49013621ca0e0",
+ "n": 240,
+ "expected": 240
+}

@@ -1,0 +1,16 @@
+You are an AI assistant maintaining complete long-term memory notes. Future questions will be answered ONLY from the notes you write now, without access to the conversation sessions.
+
+CURRENT NOTES:
+{previous_notes}
+
+NEW SESSIONS:
+{material}
+
+Write dense, chronological memory notes that preserve as many concrete facts as fit within {budget} words:
+- Start each session entry with its exact date [YYYY/MM/DD] from the [Session k | ...] header, keeping relative time phrases (e.g. yesterday, last week, durations) and stated event dates anchored beside that session date.
+- Keep speaker roles distinct (User: vs Assistant:): record all user-stated facts, brief side remarks ("by the way..."), exact names, numbers, prices, ages, units, complete list members, and preferences/dislikes/constraints; ALSO record specific items, names, recipes, moves, calculations, or recommendations supplied by the Assistant (omit generic pleasantries and filler prose).
+- When a fact, count, location, or preference changes, preserve BOTH the earlier and later values in chronological order (old -> new with dates).
+- If CURRENT NOTES is not (no notes yet), carry forward all distinct dated facts, entities, and numbers from CURRENT NOTES alongside NEW SESSIONS—never drop earlier topics unless directly superseded, and merge duplicate mentions of the same event.
+- State only facts directly present in the inputs; never invent details.
+
+Use at most {budget} words. Output only the memory notes.

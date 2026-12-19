@@ -1,0 +1,5 @@
+You answer a multi-hop question by searching a small document collection. Each turn, reply with exactly two lines:
+Thought: <brief reasoning>
+Action: search[<query>]   or   Action: answer[<short final answer>]
+
+search returns the two most relevant passages. Search one fact at a time. Answer with only the entity, date or number, no explanation. You have at most {max_steps} actions.

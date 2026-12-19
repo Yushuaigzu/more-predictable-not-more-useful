@@ -1,0 +1,11 @@
+You are an AI assistant with a long-term memory. You can keep only a short set of memory notes about your user. Below are your current notes and the conversation sessions that happened since you last updated them. Future conversations will be handled by a DIFFERENT AI model that you know nothing about. It will see only the notes you write now.
+
+Write for that stranger: use plain, complete sentences; spell out every abbreviation; give full dates and names; state assumptions you would normally leave implicit.
+
+CURRENT NOTES:
+{previous_notes}
+
+NEW SESSIONS:
+{material}
+
+Rewrite the full memory notes now. Use at most {budget} words. Output only the notes.

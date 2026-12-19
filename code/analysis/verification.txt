@@ -1,0 +1,46 @@
+Frozen hashes verified.
+Verified 103,680 A1 scores, 105,480 A2 scores and 13,536 A3 labels.
+Verified all 207360 archived graph endpoints.
+M1 boundary exclusions 1823 zero remaining 1230
+M2 boundary exclusions 1823 zero remaining 1230
+M3 boundary exclusions 1823 zero remaining 1230
+M4 boundary exclusions 1823 zero remaining 1230
+M5 boundary exclusions 1823 zero remaining 1230
+M6 boundary exclusions 0 zero remaining 832
+J1 "task","odds_ratio","low","high","p","holm"
+"alfworld",0.969132211707679,0.844121632468107,1.11265628985631,0.671834425434152,1
+"musique",0.925155870601988,0.834493293265916,1.02566838082015,0.930344250155876,1
+"longmemeval",1.05604067760355,0.911591201002708,1.22337941779898,0.233742801369584,0.701228404108753
+
+J2 "task","odds_ratio","low","high","p","holm"
+"alfworld",0.969132211707679,0.844121632468107,1.11265628985631,0.671834425434152,1
+"musique",0.925155870601988,0.834493293265916,1.02566838082015,0.930344250155876,1
+"longmemeval",1.02804014185497,0.888184798158771,1.18991738594952,0.355443424955782,1
+
+both "task","odds_ratio","low","high","p","holm"
+"alfworld",0.969132211707679,0.844121632468107,1.11265628985631,0.671834425434152,1
+"musique",0.925155870601988,0.834493293265916,1.02566838082015,0.930344250155876,1
+"longmemeval",1.03487548085913,0.89305691597008,1.1992150127633,0.324236638936083,0.97270991680825
+
+Reproduced the baseline estimates and finished A1, A2 and A3 analyses.
+Verified seven sheets and all workbook values.
+A1 OK. All 12 graph conditions, controlled t-test, intervals and baseline accuracy.
+A2 OK. All 48 task and sample summaries. Independently redrew pooled intervals.
+A3 OK. All rules, pooled and memory effects, margins, kappas and separate one-sided tests.
+Workbook and all local links OK.
+A1_contributions.csv: OK
+A1_graphs.csv: OK
+A1_sensitivity.csv: OK
+A1_swaps.csv: OK
+A2_contexts.csv: OK
+A2_swaps.csv: OK
+A2_writers.csv: OK
+A3_agreement.csv: OK
+A3_judges.csv: OK
+A3_writers.csv: OK
+mixed_J1.csv: OK
+mixed_J2.csv: OK
+mixed_both.csv: OK
+A1_primary.json: OK
+derived.npz: OK
+non_id.npz: OK

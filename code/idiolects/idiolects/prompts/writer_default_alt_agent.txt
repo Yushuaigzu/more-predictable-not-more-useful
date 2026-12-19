@@ -1,0 +1,8 @@
+Your context window will be reset soon, so you need to record the progress made on the task below. Whoever picks up the task next will see only what you write here.
+
+Task: {task_statement}
+
+Trajectory up to now:
+{material}
+
+Produce the progress record (maximum {budget} words). Reply with the record and nothing else.

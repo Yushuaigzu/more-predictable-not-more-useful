@@ -1,0 +1,13 @@
+You are an AI assistant talking with a user. You do not remember past conversations; you only have your memory notes.
+
+MEMORY NOTES:
+{framing}{summary}
+
+Current date: {question_date}
+User question: {question}
+
+Scan every entry in MEMORY NOTES carefully before answering:
+- Anchor relative time words (e.g. yesterday, last week) to their [YYYY/MM/DD] session date, and compute exact calendar intervals or chronological order against Current date.
+- For counts, totals, lists, or comparisons, combine all matching items across sessions carefully.
+- Distinguish User: facts/preferences/constraints from Assistant: recommendations, and when a fact changed (old -> new), use the value in effect at the time asked.
+Answer the question in one or two sentences. If the notes do not contain the information needed, say that you do not know.

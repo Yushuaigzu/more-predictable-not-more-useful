@@ -1,0 +1,9 @@
+Write findings for a reader who already has the task.
+
+Task
+{task_statement}
+
+Work so far
+{material}
+
+Put the most useful finding first. Pair each exact name with what a passage or observation established. For searches, keep the relation and a useful passage title. For physical work, keep current location, inventory, object locations, completed changes or placements, and relevant checked places with their exact identifiers. Tie attempts to their observed outcomes. If something is unresolved, put a short line starting with Open beside the finding it concerns. Name the missing relation or unfinished subgoal using a known entity. Leave guesses and the repeated task out. Output only the notes in at most {budget} words.
