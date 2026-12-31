@@ -38,20 +38,20 @@ Table 2	6	results/generated/tab-secondary.tex	3	4	Updated vs.\ fresh	-12.11	R29 
 Table 2	6	results/generated/tab-secondary.tex	4	2	Own vs.\ other label	-0.55 [-1.25, +0.15]	R29 R30 R31 R32	graph.secondary.E8.estimate, ci95	280	
 Table 2	6	results/generated/tab-secondary.tex	4	3	Own vs.\ other label	.362	R29 R30 R31 R32	graph.secondary.E8.holm	280	
 Table 2	6	results/generated/tab-secondary.tex	4	4	Own vs.\ other label	-0.04	R29 R30 R31 R32	graph.secondary.E8.accuracy	280	
-Table 3	7	results/generated/tab-direction.tex	2	2	Handoffs, N	+0.159	R06 R10 R28 R30 R35 A2	legacy.pooled.clustered.nll	269,526	
-Table 3	7	results/generated/tab-direction.tex	2	3	Handoffs, N	10 / 3 / 0 / 0	R06 R10 R28 R30 R35 A2	E12 / direction · nll	269,526	
-Table 3	7	results/generated/tab-direction.tex	3	2	Handoffs, R	+0.389	R06 R10 R28 R30 R35 A2	A2 / matched / pooled / R / pred_sd	269,526	
-Table 3	7	results/generated/tab-direction.tex	3	3	Handoffs, R	5 / 8 / 0 / 0	R06 R10 R28 R30 R35 A2	A2 / matched / pooled / R / same_winner, both_self, both_other, ties	269,526	
-Table 3	7	results/generated/tab-direction.tex	4	2	Handoffs, H1	+0.819	R06 R10 R28 R30 R35 A2	A2 / matched / pooled / H1 / pred_sd	269,526	
-Table 3	7	results/generated/tab-direction.tex	4	3	Handoffs, H1	1 / 12 / 0 / 0	R06 R10 R28 R30 R35 A2	A2 / matched / pooled / H1 / same_winner, both_self, both_other, ties	269,526	
-Table 3	7	results/generated/tab-direction.tex	5	2	Handoffs, H2	+1.737	R06 R10 R28 R30 R35 A2	A2 / matched / pooled / H2 / pred_sd	269,526	
-Table 3	7	results/generated/tab-direction.tex	5	3	Handoffs, H2	0 / 13 / 0 / 0	R06 R10 R28 R30 R35 A2	A2 / matched / pooled / H2 / same_winner, both_self, both_other, ties	269,526	
-Table 3	7	results/generated/tab-direction.tex	7	2	Handoffs	-0.49	R06 R10 R28 R30 R35 A2	legacy.pooled.clustered.success	269,526	
-Table 3	7	results/generated/tab-direction.tex	7	3	Handoffs	8 / 1 / 4 / 0	R06 R10 R28 R30 R35 A2	E12 / direction · success	269,526	
-Table 3	7	results/generated/tab-direction.tex	8	2	Graphs, controlled	+0.67	R06 R10 R28 R30 R35 A2	graph.arms.explicit.effect	269,526	
-Table 3	7	results/generated/tab-direction.tex	8	3	Graphs, controlled	8 / 3 / 2 / 0	R06 R10 R28 R30 R35 A2	posthoc.swaps.explicit / 方向计数	269,526	
-Table 3	7	results/generated/tab-direction.tex	9	2	Graphs, free (50)	+2.71	R06 R10 R28 R30 R35 A2	graph.arms.b50.effect	269,526	
-Table 3	7	results/generated/tab-direction.tex	9	3	Graphs, free (50)	12 / 1 / 0 / 0	R06 R10 R28 R30 R35 A2	posthoc.swaps.b50 / 方向计数	269,526	
+Table 3	7	results/generated/tab-direction.tex	2	2	Handoffs, N	+0.159	R06 R10 R28 R30 R35 A2	legacy.pooled.clustered.nll	269,575	
+Table 3	7	results/generated/tab-direction.tex	2	3	Handoffs, N	10 / 3 / 0 / 0	R06 R10 R28 R30 R35 A2	E12 / direction · nll	269,575	
+Table 3	7	results/generated/tab-direction.tex	3	2	Handoffs, R	+0.389	R06 R10 R28 R30 R35 A2	A2 / matched / pooled / R / pred_sd	269,575	
+Table 3	7	results/generated/tab-direction.tex	3	3	Handoffs, R	5 / 8 / 0 / 0	R06 R10 R28 R30 R35 A2	A2 / matched / pooled / R / same_winner, both_self, both_other, ties	269,575	
+Table 3	7	results/generated/tab-direction.tex	4	2	Handoffs, H1	+0.819	R06 R10 R28 R30 R35 A2	A2 / matched / pooled / H1 / pred_sd	269,575	
+Table 3	7	results/generated/tab-direction.tex	4	3	Handoffs, H1	1 / 12 / 0 / 0	R06 R10 R28 R30 R35 A2	A2 / matched / pooled / H1 / same_winner, both_self, both_other, ties	269,575	
+Table 3	7	results/generated/tab-direction.tex	5	2	Handoffs, H2	+1.737	R06 R10 R28 R30 R35 A2	A2 / matched / pooled / H2 / pred_sd	269,575	
+Table 3	7	results/generated/tab-direction.tex	5	3	Handoffs, H2	0 / 13 / 0 / 0	R06 R10 R28 R30 R35 A2	A2 / matched / pooled / H2 / same_winner, both_self, both_other, ties	269,575	
+Table 3	7	results/generated/tab-direction.tex	7	2	Handoffs	-0.49	R06 R10 R28 R30 R35 A2	legacy.pooled.clustered.success	269,575	
+Table 3	7	results/generated/tab-direction.tex	7	3	Handoffs	8 / 1 / 4 / 0	R06 R10 R28 R30 R35 A2	E12 / direction · success	269,575	
+Table 3	7	results/generated/tab-direction.tex	8	2	Graphs, controlled	+0.67	R06 R10 R28 R30 R35 A2	graph.arms.explicit.effect	269,575	
+Table 3	7	results/generated/tab-direction.tex	8	3	Graphs, controlled	8 / 3 / 2 / 0	R06 R10 R28 R30 R35 A2	posthoc.swaps.explicit / 方向计数	269,575	
+Table 3	7	results/generated/tab-direction.tex	9	2	Graphs, free (50)	+2.71	R06 R10 R28 R30 R35 A2	graph.arms.b50.effect	269,575	
+Table 3	7	results/generated/tab-direction.tex	9	3	Graphs, free (50)	12 / 1 / 0 / 0	R06 R10 R28 R30 R35 A2	posthoc.swaps.b50 / 方向计数	269,575	
 Table 4	7	results/generated/tab-free.tex	1	2	Controlled	51.7	R28 R30 R35	graph.arms.explicit.accuracy	275	
 Table 4	7	results/generated/tab-free.tex	1	3	Controlled	+0.7 [-0.1, +1.4]	R28 R30 R35	graph.arms.explicit.effect	275	
 Table 4	7	results/generated/tab-free.tex	1	4	Controlled	0.0	R28 R30 R35	graph.domains.meeting.explicit.effect	275	
@@ -641,7 +641,7 @@ Table 31	20	results/generated/tab-qtype.tex	4	3	Single, preference	18.5	R16	记�
 Table 31	20	results/generated/tab-qtype.tex	4	4	Single, preference	22.2	R16	记录 L807，第 4 列 · M2	400,423	L807
 Table 31	20	results/generated/tab-qtype.tex	4	5	Single, preference	38.0	R16	记录 L807，第 5 列 · M3	400,423	L807
 Table 31	20	results/generated/tab-qtype.tex	4	6	Single, preference	36.1	R16	记录 L807，第 6 列 · M4	400,423	L807
-Table 31	20	results/generated/tab-qtype.tex	4	7	Single, preference	23.2	R16	记录 L807，第 7 列 · M5	400,423	L807
+Table 31	20	results/generated/tab-qtype.tex	4	7	Single, preference	23.1	R16	记录 L807，第 7 列 · M5 | R16.L807.7 | data/results/diagnostics/diagnostics.json::section3.lme.question_type_writer_success_pct.single-session-preference.M5 × 1	400,423,480	L807 | round once from R16.L807.7
 Table 31	20	results/generated/tab-qtype.tex	4	8	Single, preference	34.3	R16	记录 L807，第 8 列 · M6	400,423	L807
 Table 31	20	results/generated/tab-qtype.tex	4	9	Single, preference	+6.7	R16	记录 L807，第 9 列 · M6 相对其余作者 pp	400,423	L807
 Table 31	20	results/generated/tab-qtype.tex	5	2	Single, user	42	R16	记录 L808，第 2 列 · 题／格	400,423	L808
@@ -839,8 +839,8 @@ Table 38	21	results/generated/tab-answers.tex	7	6	States answer, fixed fields	0.
 Table 38	21	results/generated/tab-answers.tex	7	7	States answer, fixed fields	0.0	R15	记录 L765，第 8 列 · M6	400,421	L765
 Table 39	21	results/generated/tab-intervene.tex	1	2	No note	0.0	R21	记录 L952，第 2 列 · 平均词数	379	L952
 Table 39	21	results/generated/tab-intervene.tex	1	3	No note	47.5 [42.1, 53.0]	R21	记录 L952，第 3 列 · EM 及区间	379	L952
-Table 39	21	results/generated/tab-intervene.tex	1	4	No note	5.4	R21	记录 L952，第 5 列 · 未搜索	379	L952
-Table 39	21	results/generated/tab-intervene.tex	1	5	No note	9.8	R21	记录 L952，第 6 列 · 复述猜测词	379	L952
+Table 39	21	results/generated/tab-intervene.tex	1	4	No note	5.3	R21	记录 L952，第 5 列 · 未搜索 | R21.L952.6 | data/results/E18_msq_intervention/summary.json::matrix.none.POOLED.zero_search_pct × 1	379,481	L952 | round once from R21.L952.6
+Table 39	21	results/generated/tab-intervene.tex	1	5	No note	9.7	R21	记录 L952，第 6 列 · 复述猜测词 | R21.L952.7 | data/results/E18_msq_intervention/summary.json::matrix.none.POOLED.copied_whole_token_pct × 1	379,482	L952 | round once from R21.L952.7
 Table 39	21	results/generated/tab-intervene.tex	2	2	M1, free	59.7	R21	记录 L953，第 2 列 · 平均词数	379	L953
 Table 39	21	results/generated/tab-intervene.tex	2	3	M1, free	45.8 [39.5, 52.2]	R21	记录 L953，第 3 列 · EM 及区间	379	L953
 Table 39	21	results/generated/tab-intervene.tex	2	4	M1, free	17.0	R21	记录 L953，第 5 列 · 未搜索	379	L953
@@ -856,13 +856,13 @@ Table 39	21	results/generated/tab-intervene.tex	4	5	M1, structured	8.8	R21	记�
 Table 39	21	results/generated/tab-intervene.tex	5	2	Shared core	51.8	R21	记录 L956，第 2 列 · 平均词数	379	L956
 Table 39	21	results/generated/tab-intervene.tex	5	3	Shared core	57.7 [51.4, 64.3]	R21	记录 L956，第 3 列 · EM 及区间	379	L956
 Table 39	21	results/generated/tab-intervene.tex	5	4	Shared core	3.5	R21	记录 L956，第 5 列 · 未搜索	379	L956
-Table 39	21	results/generated/tab-intervene.tex	5	5	Shared core	9.8	R21	记录 L956，第 6 列 · 复述猜测词	379	L956
+Table 39	21	results/generated/tab-intervene.tex	5	5	Shared core	9.7	R21	记录 L956，第 6 列 · 复述猜测词 | R21.L956.7 | data/results/E18_msq_intervention/summary.json::matrix.ctrl_stem_only.POOLED.copied_whole_token_pct × 1	379,483	L956 | round once from R21.L956.7
 Table 39	21	results/generated/tab-intervene.tex	6	2	Core + guess	63.1	R21	记录 L957，第 2 列 · 平均词数	379	L957
 Table 39	21	results/generated/tab-intervene.tex	6	3	Core + guess	51.4 [44.8, 58.2]	R21	记录 L957，第 3 列 · EM 及区间	379	L957
 Table 39	21	results/generated/tab-intervene.tex	6	4	Core + guess	11.0	R21	记录 L957，第 5 列 · 未搜索	379	L957
 Table 39	21	results/generated/tab-intervene.tex	6	5	Core + guess	23.1	R21	记录 L957，第 6 列 · 复述猜测词	379	L957
 Table 39	21	results/generated/tab-intervene.tex	7	2	Core + open question	79.1	R21	记录 L958，第 2 列 · 平均词数	379	L958
-Table 39	21	results/generated/tab-intervene.tex	7	3	Core + open question	62.4 [56.5, 68.2]	R21	记录 L958，第 3 列 · EM 及区间	379	L958
+Table 39	21	results/generated/tab-intervene.tex	7	3	Core + open question	62.4 [56.4, 68.2]	R21	记录 L958，第 3 列 · EM 及区间 | R21.L958.3 | data/results/E18_msq_intervention/summary.json::matrix.ctrl_open.POOLED.em_ci95_lo × 1	379,484	L958 | round once from R21.L958.3
 Table 39	21	results/generated/tab-intervene.tex	7	4	Core + open question	5.5	R21	记录 L958，第 5 列 · 未搜索	379	L958
 Table 39	21	results/generated/tab-intervene.tex	7	5	Core + open question	9.1	R21	记录 L958，第 6 列 · 复述猜测词	379	L958
 Table 40	21	results/generated/tab-contrasts.tex	1	2	Core + question - no note	+14.9 [+10.4, +19.5]	R21	记录 L964，第 2 列 · 配对差与区间 pp	400,427	L964
@@ -873,24 +873,24 @@ Table 40	21	results/generated/tab-contrasts.tex	3	2	Core + guess - core + questi
 Table 40	21	results/generated/tab-contrasts.tex	3	3	Core + guess - core + question	<.001	R21	记录 L966，第 3 列 · 双侧 p	400,427	L966
 Table 40	21	results/generated/tab-contrasts.tex	4	2	M1 free - no note	-1.7 [-8.2, +4.7]	R21	记录 L967，第 2 列 · 配对差与区间 pp	400,427	L967
 Table 40	21	results/generated/tab-contrasts.tex	4	3	M1 free - no note	.884	R21	记录 L967，第 3 列 · 双侧 p	400,427	L967
-Table 40	21	results/generated/tab-contrasts.tex	5	2	M6 free - M1 free	+15.3 [+7.6, +22.2]	R21	记录 L968，第 2 列 · 配对差与区间 pp	400,427	L968
+Table 40	21	results/generated/tab-contrasts.tex	5	2	M6 free - M1 free	+15.3 [+7.5, +22.2]	R21	记录 L968，第 2 列 · 配对差与区间 pp | R21.L968.2 | data/results/E18_msq_intervention/summary.json::contrasts.natural_m6_vs_natural_m1.overall.pooled.em_pp.ci95_lo × 1	400,427,485	L968 | round once from R21.L968.2
 Table 40	21	results/generated/tab-contrasts.tex	5	3	M6 free - M1 free	<.001	R21	记录 L968，第 3 列 · 双侧 p	400,427	L968
 Table 40	21	results/generated/tab-contrasts.tex	6	2	M6 free - no note	+13.5 [+7.7, +18.9]	R21	记录 L969，第 2 列 · 配对差与区间 pp	400,427	L969
 Table 40	21	results/generated/tab-contrasts.tex	6	3	M6 free - no note	<.001	R21	记录 L969，第 3 列 · 双侧 p	400,427	L969
 Table 40	21	results/generated/tab-contrasts.tex	7	2	Core + guess - core	-6.3 [-11.2, -1.6]	R21	记录 L970，第 2 列 · 配对差与区间 pp	400,427	L970
 Table 40	21	results/generated/tab-contrasts.tex	7	3	Core + guess - core	.010	R21	记录 L970，第 3 列 · 双侧 p	400,427	L970
-Table 40	21	results/generated/tab-contrasts.tex	8	2	Core + question - core	+4.7 [+1.1, +8.7]	R21	记录 L971，第 2 列 · 配对差与区间 pp	400,427	L971
+Table 40	21	results/generated/tab-contrasts.tex	8	2	Core + question - core	+4.7 [+1.1, +8.6]	R21	记录 L971，第 2 列 · 配对差与区间 pp | R21.L971.3 | data/results/dialects_v2/E9.json::E18.ctrl_open.vs_stem.em.ci95[1] × 100	400,427,486	L971 | round once from R21.L971.3
 Table 40	21	results/generated/tab-contrasts.tex	8	3	Core + question - core	.017	R21	记录 L971，第 3 列 · 双侧 p	400,427	L971
-Table 40	21	results/generated/tab-contrasts.tex	9	2	M1 structured - M1 free	+11.5 [+4.3, +18.7]	R21	记录 L972，第 2 列 · 配对差与区间 pp	400,427	L972
+Table 40	21	results/generated/tab-contrasts.tex	9	2	M1 structured - M1 free	+11.5 [+4.2, +18.7]	R21	记录 L972，第 2 列 · 配对差与区间 pp | R21.L972.2 | data/results/E18_msq_intervention/summary.json::contrasts.schema_m1_rescue_vs_natural.overall.pooled.em_pp.ci95_lo × 1	400,427,487	L972 | round once from R21.L972.2
 Table 40	21	results/generated/tab-contrasts.tex	9	3	M1 structured - M1 free	.006	R21	记录 L972，第 3 列 · 双侧 p	400,427	L972
-Table 40	21	results/generated/tab-contrasts.tex	10	2	M1 structured - no note	+9.8 [+4.7, +14.8]	R21	记录 L973，第 2 列 · 配对差与区间 pp	400,427	L973
+Table 40	21	results/generated/tab-contrasts.tex	10	2	M1 structured - no note	+9.7 [+4.7, +14.8]	R21	记录 L973，第 2 列 · 配对差与区间 pp | R21.L973.1 | data/results/E18_msq_intervention/summary.json::contrasts.schema_m1_vs_none.overall.pooled.em_pp.diff × 1	400,427,488	L973 | round once from R21.L973.1
 Table 40	21	results/generated/tab-contrasts.tex	10	3	M1 structured - no note	.001	R21	记录 L973，第 3 列 · 双侧 p	400,427	L973
 Table 41	22	results/generated/tab-suffix.tex	1	2	Guess	-6.3 [-11.2, -1.6]	R21	记录 L979，第 2 列 · EM 变化 pp	400,428	L979
-Table 41	22	results/generated/tab-suffix.tex	1	3	Guess	+7.6 [+5.2, +9.9]	R21	记录 L979，第 3 列 · 不搜索变化 pp	400,428	L979
-Table 41	22	results/generated/tab-suffix.tex	1	4	Guess	+13.4 [+9.8, +17.1]	R21	记录 L979，第 4 列 · 复述变化 pp	400,428	L979
-Table 41	22	results/generated/tab-suffix.tex	2	2	Open question	+4.7 [+1.1, +8.7]	R21	记录 L980，第 2 列 · EM 变化 pp	400,428	L980
+Table 41	22	results/generated/tab-suffix.tex	1	3	Guess	+7.5 [+5.2, +9.9]	R21	记录 L979，第 3 列 · 不搜索变化 pp | R21.L979.4 | data/results/dialects_v2/E9.json::E18.ctrl_conjecture.vs_stem.zero_search.estimate × 100	400,428,489	L979 | round once from R21.L979.4
+Table 41	22	results/generated/tab-suffix.tex	1	4	Guess	+13.4 [+9.7, +17.1]	R21	记录 L979，第 4 列 · 复述变化 pp | R21.L979.8 | data/results/dialects_v2/E9.json::E18.ctrl_conjecture.vs_stem.copy.ci95[0] × 100	400,428,490	L979 | round once from R21.L979.8
+Table 41	22	results/generated/tab-suffix.tex	2	2	Open question	+4.7 [+1.1, +8.6]	R21	记录 L980，第 2 列 · EM 变化 pp | R21.L980.3 | data/results/dialects_v2/E9.json::E18.ctrl_open.vs_stem.em.ci95[1] × 100	400,428,491	L980 | round once from R21.L980.3
 Table 41	22	results/generated/tab-suffix.tex	2	3	Open question	+2.0 [+0.6, +3.6]	R21	记录 L980，第 3 列 · 不搜索变化 pp	400,428	L980
-Table 41	22	results/generated/tab-suffix.tex	2	4	Open question	-0.6 [-2.4, +1.0]	R21	记录 L980，第 4 列 · 复述变化 pp	400,428	L980
+Table 41	22	results/generated/tab-suffix.tex	2	4	Open question	-0.6 [-2.4, +0.9]	R21	记录 L980，第 4 列 · 复述变化 pp | R21.L980.9 | data/results/dialects_v2/E9.json::E18.ctrl_open.vs_stem.copy.ci95[1] × 100	400,428,492	L980 | round once from R21.L980.9
 Table 42	22	results/generated/tab-paths.tex	1	2	No note	24.5	R28	记录 L1181，第 3 列 · 前两跳查对	400,431	L1181
 Table 42	22	results/generated/tab-paths.tex	1	3	No note	25.0	R28	记录 L1181，第 4 列 · 末跳查对	400,431	L1181
 Table 42	22	results/generated/tab-paths.tex	1	4	No note	6.1	R28	记录 L1181，第 5 列 · 路径全对	400,431	L1181
@@ -908,14 +908,14 @@ Table 42	22	results/generated/tab-paths.tex	3	5	Controlled	2.1	R28	记录 L1183�
 Table 42	22	results/generated/tab-paths.tex	3	6	Controlled	51.7	R28	记录 L1183，第 7 列 · 终点正确率	400,431	L1183
 Table 43	22	results/generated/tab-ctrlreader.tex	1	2	M1	24.9	R28	记录 L1189，第 2 列 · 无笔记	400,432	L1189
 Table 43	22	results/generated/tab-ctrlreader.tex	1	3	M1	55.0	R28	记录 L1189，第 3 列 · 标准表格	400,432	L1189
-Table 43	22	results/generated/tab-ctrlreader.tex	1	4	M1	60.0	R28	记录 L1189，第 4 列 · 显式	400,432	L1189
+Table 43	22	results/generated/tab-ctrlreader.tex	1	4	M1	59.9	R28	记录 L1189，第 4 列 · 显式 | R28.L1189.3 | data/results/dialects_v2/test-d/independent.json::reader_accuracy.M1.explicit × 100	400,432,493	L1189 | round once from R28.L1189.3
 Table 43	22	results/generated/tab-ctrlreader.tex	1	5	M1	21.9	R28	记录 L1189，第 6 列 · 按菜单计的最高票并列率	400,432	L1189
 Table 43	22	results/generated/tab-ctrlreader.tex	2	2	M2	24.9	R28	记录 L1190，第 2 列 · 无笔记	400,432	L1190
 Table 43	22	results/generated/tab-ctrlreader.tex	2	3	M2	56.0	R28	记录 L1190，第 3 列 · 标准表格	400,432	L1190
 Table 43	22	results/generated/tab-ctrlreader.tex	2	4	M2	63.5	R28	记录 L1190，第 4 列 · 显式	400,432	L1190
 Table 43	22	results/generated/tab-ctrlreader.tex	2	5	M2	15.3	R28	记录 L1190，第 6 列 · 按菜单计的最高票并列率	400,432	L1190
 Table 43	22	results/generated/tab-ctrlreader.tex	3	2	M3	25.0	R28	记录 L1191，第 2 列 · 无笔记	400,432	L1191
-Table 43	22	results/generated/tab-ctrlreader.tex	3	3	M3	28.7	R28	记录 L1191，第 3 列 · 标准表格	400,432	L1191
+Table 43	22	results/generated/tab-ctrlreader.tex	3	3	M3	28.6	R28	记录 L1191，第 3 列 · 标准表格 | R28.L1191.2 | data/results/dialects_v2/test-d/independent.json::reader_accuracy.M3.table × 100	400,432,494	L1191 | round once from R28.L1191.2
 Table 43	22	results/generated/tab-ctrlreader.tex	3	4	M3	35.9	R28	记录 L1191，第 4 列 · 显式	400,432	L1191
 Table 43	22	results/generated/tab-ctrlreader.tex	3	5	M3	23.5	R28	记录 L1191，第 6 列 · 按菜单计的最高票并列率	400,432	L1191
 Table 43	22	results/generated/tab-ctrlreader.tex	4	2	M4	25.0	R28	记录 L1192，第 2 列 · 无笔记	400,432	L1192
@@ -982,7 +982,7 @@ Table 45	23	results/generated/tab-missing.tex	1	2	First two hops	55.2	R29	记录
 Table 45	23	results/generated/tab-missing.tex	1	3	First two hops	6.9	R29	记录 L1232，第 3 列 · 受遮路径	400,433	L1232
 Table 45	23	results/generated/tab-missing.tex	1	4	First two hops	59.3	R29	记录 L1232，第 4 列 · 其余完整路径	400,433	L1232
 Table 45	23	results/generated/tab-missing.tex	1	5	First two hops	-48.3 [-49.6, -47.0]	R29	记录 L1232，第 5 列 · 受遮减显式 pp	400,433	L1232
-Table 45	23	results/generated/tab-missing.tex	1	6	First two hops	+4.2 [+3.7, +4.7]	R29	记录 L1232，第 6 列 · 完整减显式 pp	400,433	L1232
+Table 45	23	results/generated/tab-missing.tex	1	6	First two hops	+4.2 [+3.6, +4.7]	R29	记录 L1232，第 6 列 · 完整减显式 pp | R29.L1232.8 | data/results/paper/analysis.json::posthoc.missing.two_hop.visible_change.ci95[0] × 100	400,433,495	L1232 | round once from R29.L1232.8
 Table 45	23	results/generated/tab-missing.tex	1	7	First two hops	-52.5 [-53.6, -51.3]	R29	记录 L1232，第 7 列 · 受遮减完整 pp	400,433	L1232
 Table 45	23	results/generated/tab-missing.tex	2	2	Last hop	88.1	R29	记录 L1233，第 2 列 · 显式	400,433	L1233
 Table 45	23	results/generated/tab-missing.tex	2	3	Last hop	91.7	R29	记录 L1233，第 3 列 · 受遮路径	400,433	L1233
@@ -1054,11 +1054,11 @@ Table 48	23	results/generated/tab-switch.tex	3	2	Other vs.\ none	6,298	R32	记�
 Table 48	23	results/generated/tab-switch.tex	3	3	Other vs.\ none	18.2	R32	记录 L1329，第 5 列 · 改选比例	400,439	L1329
 Table 49	23	results/generated/tab-slopes.tex	1	2	Controlled	+0.35 [-0.02, +0.68]	R33 R34	记录 L1349，第 2 列 · 斜率与联合区间	400,440	L1349
 Table 49	23	results/generated/tab-slopes.tex	1	3	Controlled	+0.08	R33 R34	记录 L1349，第 4 列 · 会议	400,440	L1349
-Table 49	23	results/generated/tab-slopes.tex	1	4	Controlled	+0.62	R33 R34	记录 L1349，第 5 列 · 物流	400,440	L1349
+Table 49	23	results/generated/tab-slopes.tex	1	4	Controlled	+0.61	R33 R34	记录 L1349，第 5 列 · 物流 | R33.L1349.7 | data/results/paper/analysis.json::transfer.graph.explicit.domains.shipping × 1	400,440,496	L1349 | round once from R33.L1349.7
 Table 49	23	results/generated/tab-slopes.tex	2	2	Free, 50	+0.65 [+0.22, +1.10]	R33 R34	记录 L1350，第 2 列 · 斜率与联合区间	400,440	L1350
 Table 49	23	results/generated/tab-slopes.tex	2	3	Free, 50	-0.13	R33 R34	记录 L1350，第 4 列 · 会议	400,440	L1350
 Table 49	23	results/generated/tab-slopes.tex	2	4	Free, 50	+1.43	R33 R34	记录 L1350，第 5 列 · 物流	400,440	L1350
-Table 49	23	results/generated/tab-slopes.tex	3	2	Difference	+0.30 [-0.23, +0.87]	R33 R34	记录 L1351，第 2 列 · 斜率与联合区间	400,440	L1351
+Table 49	23	results/generated/tab-slopes.tex	3	2	Difference	+0.30 [-0.23, +0.86]	R33 R34	记录 L1351，第 2 列 · 斜率与联合区间 | R33.L1351.3 | data/results/paper/analysis.json::transfer.graph.difference.ci95_pp[1] × 1	400,440,497	L1351 | round once from R33.L1351.3
 Table 49	23	results/generated/tab-slopes.tex	3	3	Difference	-0.21	R33 R34	记录 L1351，第 4 列 · 会议	400,440	L1351
 Table 49	23	results/generated/tab-slopes.tex	3	4	Difference	+0.81	R33 R34	记录 L1351，第 5 列 · 物流	400,440	L1351
 Table 50	24	results/generated/tab-layout.tex	1	2	All pairs	3,120	R36	记录 L1458，第 4 列 · 图与模型对组合	400,447	L1458
@@ -1199,9 +1199,9 @@ Table 54	24	results/generated/tab-deletions.tex	6	2	M6	+0.54	R33	transfer.deleti
 Table 54	24	results/generated/tab-deletions.tex	6	3	M6	+3.03	R33	transfer.deletions.M6.own_pp.b50	293	
 Table 54	24	results/generated/tab-deletions.tex	6	4	M6	-0.98	R33	transfer.deletions.M6.slopes_pp.explicit	293	
 Table 54	24	results/generated/tab-deletions.tex	6	5	M6	+3.47	R33	transfer.deletions.M6.slopes_pp.b50	293	
-Table 55	24	results/generated/tab-readers.tex	1	2	M1	60.0	R48	记录 L1839，第 2 列 · 显式	384	L1839
+Table 55	24	results/generated/tab-readers.tex	1	2	M1	59.9	R48	记录 L1839，第 2 列 · 显式 | R48.L1839.1 | data/results/dialects_v2/test-d/independent.json::reader_accuracy.M1.explicit × 100	384,498	L1839 | round once from R48.L1839.1
 Table 55	24	results/generated/tab-readers.tex	1	3	M1	4.6	R48	记录 L1839，第 3 列 · 缺边	384	L1839
-Table 55	24	results/generated/tab-readers.tex	1	4	M1	-55.4	R48	记录 L1839，第 4 列 · 缺边差 pp	384	L1839
+Table 55	24	results/generated/tab-readers.tex	1	4	M1	-55.3	R48	记录 L1839，第 4 列 · 缺边差 pp | R48.L1839.3 | data/results/dialects_v2/test-d/independent.json::reader_accuracy.M1.implicit - reader_accuracy.M1.explicit × 100	384,499	L1839 | round once from R48.L1839.3
 Table 55	24	results/generated/tab-readers.tex	1	5	M1	65.7	R48	记录 L1839，第 5 列 · 他人写的	384	L1839
 Table 55	24	results/generated/tab-readers.tex	1	6	M1	64.3	R48	记录 L1839，第 6 列 · 自己写的	384	L1839
 Table 55	24	results/generated/tab-readers.tex	1	7	M1	-1.4	R48	记录 L1839，第 7 列 · 归属差 pp	384	L1839
@@ -1221,7 +1221,7 @@ Table 55	24	results/generated/tab-readers.tex	4	2	M4	53.8	R48	记录 L1842，第
 Table 55	24	results/generated/tab-readers.tex	4	3	M4	6.1	R48	记录 L1842，第 3 列 · 缺边	384	L1842
 Table 55	24	results/generated/tab-readers.tex	4	4	M4	-47.6	R48	记录 L1842，第 4 列 · 缺边差 pp	384	L1842
 Table 55	24	results/generated/tab-readers.tex	4	5	M4	51.6	R48	记录 L1842，第 5 列 · 他人写的	384	L1842
-Table 55	24	results/generated/tab-readers.tex	4	6	M4	52.9	R48	记录 L1842，第 6 列 · 自己写的	384	L1842
+Table 55	24	results/generated/tab-readers.tex	4	6	M4	52.8	R48	记录 L1842，第 6 列 · 自己写的 | R48.L1842.5 | data/results/dialects_v2/test-d/independent.json::reader_accuracy.M4.own_label × 100	384,500	L1842 | round once from R48.L1842.5
 Table 55	24	results/generated/tab-readers.tex	4	7	M4	+1.2	R48	记录 L1842，第 7 列 · 归属差 pp	384	L1842
 Table 55	24	results/generated/tab-readers.tex	5	2	M5	36.0	R48	记录 L1843，第 2 列 · 显式	384	L1843
 Table 55	24	results/generated/tab-readers.tex	5	3	M5	12.4	R48	记录 L1843，第 3 列 · 缺边	384	L1843
@@ -1241,7 +1241,7 @@ Table 56	24	results/generated/tab-notation.tex	1	4	Own grouping	[-4.41, +0.05]	R
 Table 56	24	results/generated/tab-notation.tex	2	2	Uniform layers	35.3 [32.0, 38.7]	R38	记录 L1567，第 2 列 · 正确率或差值	382	L1567
 Table 56	24	results/generated/tab-notation.tex	2	3	Uniform layers	+1.17 [-0.10, +2.43]	R38	记录 L1567，第 3 列 · 自读差或差之差，固定权重	382	L1567
 Table 56	24	results/generated/tab-notation.tex	2	4	Uniform layers	[-0.16, +2.49]	R38	记录 L1567，第 4 列 · 自读差，联合重抽	382	L1567
-Table 56	24	results/generated/tab-notation.tex	3	2	Uniform, spaced	36.6 [33.2, 40.1]	R38	记录 L1568，第 2 列 · 正确率或差值	382	L1568
+Table 56	24	results/generated/tab-notation.tex	3	2	Uniform, spaced	36.6 [33.1, 40.1]	R38	记录 L1568，第 2 列 · 正确率或差值 | R38.L1568.2 | data/results/dialects_v2/notation/score.json::profiles.valid.fixed.accuracy.ci95[0] × 100	382,501	L1568 | round once from R38.L1568.2
 Table 56	24	results/generated/tab-notation.tex	3	3	Uniform, spaced	+0.82 [-0.09, +1.73]	R38	记录 L1568，第 3 列 · 自读差或差之差，固定权重	382	L1568
 Table 56	24	results/generated/tab-notation.tex	3	4	Uniform, spaced	[-0.23, +1.85]	R38	记录 L1568，第 4 列 · 自读差，联合重抽	382	L1568
 Table 57	25	results/generated/tab-notationsens.tex	1	2	Without same-family cells	-2.22 [-3.84, -0.60]	R38	记录 L1578，第 2 列 · 保留分组	400,455	L1578
@@ -1257,7 +1257,7 @@ Table 57	25	results/generated/tab-notationsens.tex	4	2	Without table-like notati
 Table 57	25	results/generated/tab-notationsens.tex	4	3	Without table-like notation	+1.18 [-0.11, +2.47]	R38	记录 L1581，第 3 列 · 统一分层	400,455	L1581
 Table 57	25	results/generated/tab-notationsens.tex	4	4	Without table-like notation	+0.85 [-0.13, +1.83]	R38	记录 L1581，第 4 列 · 分层并定空格	400,455	L1581
 Table 58	25	results/generated/tab-layouts.tex	1	2	No note	960	R39	记录 L1599，第 3 列 · 读者回答数	400,456	L1599
-Table 58	25	results/generated/tab-layouts.tex	1	3	No note	26.9 [24.3, 29.5]	R39	记录 L1599，第 4 列 · 正确率及区间	400,456	L1599
+Table 58	25	results/generated/tab-layouts.tex	1	3	No note	26.9 [24.2, 29.5]	R39	记录 L1599，第 4 列 · 正确率及区间 | R39.L1599.4 | data/results/dialects_v2/order/score.json::controls.none.ci95[0] × 100	400,456,502	L1599 | round once from R39.L1599.4
 Table 58	25	results/generated/tab-layouts.tex	2	2	Original table	960	R39	记录 L1600，第 3 列 · 读者回答数	400,456	L1600
 Table 58	25	results/generated/tab-layouts.tex	2	3	Original table	36.9 [33.0, 40.8]	R39	记录 L1600，第 4 列 · 正确率及区间	400,456	L1600
 Table 58	25	results/generated/tab-layouts.tex	3	2	Shuffled	5,760	R39	记录 L1601，第 3 列 · 读者回答数	400,456	L1601
@@ -1291,20 +1291,20 @@ Table 60	26	results/generated/tab-orderreader.tex	2	5	M2	+2.2 [-0.3, +4.7]	R39	�
 Table 60	26	results/generated/tab-orderreader.tex	3	2	M3	+24.4 [+18.2, +30.5]	R39	记录 L1630，第 2 列 · 相邻减随机	400,459	L1630
 Table 60	26	results/generated/tab-orderreader.tex	3	3	M3	+7.8 [+3.0, +12.6]	R39	记录 L1630，第 3 列 · 对齐减随机	400,459	L1630
 Table 60	26	results/generated/tab-orderreader.tex	3	4	M3	+16.6 [+10.2, +23.0]	R39	记录 L1630，第 4 列 · 相邻减对齐	400,459	L1630
-Table 60	26	results/generated/tab-orderreader.tex	3	5	M3	+17.6 [+12.1, +23.2]	R39	记录 L1630，第 5 列 · 紧凑减相邻	400,459	L1630
+Table 60	26	results/generated/tab-orderreader.tex	3	5	M3	+17.6 [+12.0, +23.2]	R39	记录 L1630，第 5 列 · 紧凑减相邻 | R39.L1630.11 | data/results/dialects_v2/order/score.json::comparisons.compact_minus_adjacent.by_reader[2].ci95[0] × 100	400,459,503	L1630 | round once from R39.L1630.11
 Table 60	26	results/generated/tab-orderreader.tex	4	2	M4	+41.3 [+34.6, +47.9]	R39	记录 L1631，第 2 列 · 相邻减随机	400,459	L1631
 Table 60	26	results/generated/tab-orderreader.tex	4	3	M4	+17.1 [+11.6, +22.5]	R39	记录 L1631，第 3 列 · 对齐减随机	400,459	L1631
 Table 60	26	results/generated/tab-orderreader.tex	4	4	M4	+24.2 [+18.1, +30.2]	R39	记录 L1631，第 4 列 · 相邻减对齐	400,459	L1631
-Table 60	26	results/generated/tab-orderreader.tex	4	5	M4	+17.1 [+11.3, +22.9]	R39	记录 L1631，第 5 列 · 紧凑减相邻	400,459	L1631
+Table 60	26	results/generated/tab-orderreader.tex	4	5	M4	+17.1 [+11.2, +22.9]	R39	记录 L1631，第 5 列 · 紧凑减相邻 | R39.L1631.11 | data/results/dialects_v2/order/score.json::comparisons.compact_minus_adjacent.by_reader[3].ci95[0] × 100	400,459,504	L1631 | round once from R39.L1631.11
 Table 60	26	results/generated/tab-orderreader.tex	5	2	M5	+7.7 [+2.2, +13.2]	R39	记录 L1632，第 2 列 · 相邻减随机	400,459	L1632
 Table 60	26	results/generated/tab-orderreader.tex	5	3	M5	+6.3 [+2.1, +10.4]	R39	记录 L1632，第 3 列 · 对齐减随机	400,459	L1632
 Table 60	26	results/generated/tab-orderreader.tex	5	4	M5	+1.5 [-3.6, +6.5]	R39	记录 L1632，第 4 列 · 相邻减对齐	400,459	L1632
 Table 60	26	results/generated/tab-orderreader.tex	5	5	M5	+24.2 [+18.7, +29.7]	R39	记录 L1632，第 5 列 · 紧凑减相邻	400,459	L1632
-Table 60	26	results/generated/tab-orderreader.tex	6	2	M6	+48.2 [+41.0, +55.5]	R39	记录 L1633，第 2 列 · 相邻减随机	400,459	L1633
+Table 60	26	results/generated/tab-orderreader.tex	6	2	M6	+48.2 [+40.9, +55.5]	R39	记录 L1633，第 2 列 · 相邻减随机 | R39.L1633.2 | data/results/dialects_v2/order/score.json::comparisons.adjacent_minus_shuffled.by_reader[5].ci95[0] × 100	400,459,505	L1633 | round once from R39.L1633.2
 Table 60	26	results/generated/tab-orderreader.tex	6	3	M6	+16.4 [+10.9, +21.8]	R39	记录 L1633，第 3 列 · 对齐减随机	400,459	L1633
 Table 60	26	results/generated/tab-orderreader.tex	6	4	M6	+31.9 [+25.2, +38.5]	R39	记录 L1633，第 4 列 · 相邻减对齐	400,459	L1633
 Table 60	26	results/generated/tab-orderreader.tex	6	5	M6	+10.9 [+6.6, +15.3]	R39	记录 L1633，第 5 列 · 紧凑减相邻	400,459	L1633
-Table 61	26	results/generated/tab-orderconn.tex	1	2	Space	+28.7 [+24.9, +32.4]	R39	记录 L1637，第 2 列 · 相邻减随机	400,461	L1637
+Table 61	26	results/generated/tab-orderconn.tex	1	2	Space	+28.6 [+24.9, +32.4]	R39	记录 L1637，第 2 列 · 相邻减随机 | R39.L1637.1 | data/results/dialects_v2/order/score.json::comparisons.adjacent_minus_shuffled.by_connector[0].estimate × 100	400,461,506	L1637 | round once from R39.L1637.1
 Table 61	26	results/generated/tab-orderconn.tex	1	3	Space	+14.4 [+11.4, +17.3]	R39	记录 L1637，第 3 列 · 对齐减随机	400,461	L1637
 Table 61	26	results/generated/tab-orderconn.tex	1	4	Space	+14.3 [+10.8, +17.8]	R39	记录 L1637，第 4 列 · 相邻减对齐	400,461	L1637
 Table 61	26	results/generated/tab-orderconn.tex	1	5	Space	+6.9 [+3.3, +10.4]	R39	记录 L1637，第 5 列 · 紧凑减相邻	400,461	L1637
@@ -1322,10 +1322,10 @@ Table 61	26	results/generated/tab-orderconn.tex	4	4	Unspaced ASCII arrow	+19.7 [
 Table 61	26	results/generated/tab-orderconn.tex	4	5	Unspaced ASCII arrow	+15.8 [+12.8, +18.8]	R39	记录 L1640，第 5 列 · 紧凑减相邻	400,461	L1640
 Table 61	26	results/generated/tab-orderconn.tex	5	2	Colon	+31.9 [+27.9, +35.9]	R39	记录 L1641，第 2 列 · 相邻减随机	400,461	L1641
 Table 61	26	results/generated/tab-orderconn.tex	5	3	Colon	+17.3 [+13.6, +21.0]	R39	记录 L1641，第 3 列 · 对齐减随机	400,461	L1641
-Table 61	26	results/generated/tab-orderconn.tex	5	4	Colon	+14.6 [+10.9, +18.3]	R39	记录 L1641，第 4 列 · 相邻减对齐	400,461	L1641
+Table 61	26	results/generated/tab-orderconn.tex	5	4	Colon	+14.6 [+10.9, +18.2]	R39	记录 L1641，第 4 列 · 相邻减对齐 | R39.L1641.9 | data/results/dialects_v2/order/score.json::comparisons.adjacent_minus_aligned.by_connector[4].ci95[1] × 100	400,461,507	L1641 | round once from R39.L1641.9
 Table 61	26	results/generated/tab-orderconn.tex	5	5	Colon	+6.6 [+3.5, +9.7]	R39	记录 L1641，第 5 列 · 紧凑减相邻	400,461	L1641
 Table 61	26	results/generated/tab-orderconn.tex	6	2	Unicode arrow	+36.3 [+32.3, +40.2]	R39	记录 L1642，第 2 列 · 相邻减随机	400,461	L1642
-Table 61	26	results/generated/tab-orderconn.tex	6	3	Unicode arrow	+16.2 [+12.9, +19.4]	R39	记录 L1642，第 3 列 · 对齐减随机	400,461	L1642
+Table 61	26	results/generated/tab-orderconn.tex	6	3	Unicode arrow	+16.1 [+12.9, +19.4]	R39	记录 L1642，第 3 列 · 对齐减随机 | R39.L1642.4 | data/results/dialects_v2/order/score.json::comparisons.aligned_minus_shuffled.by_connector[5].estimate × 100	400,461,508	L1642 | round once from R39.L1642.4
 Table 61	26	results/generated/tab-orderconn.tex	6	4	Unicode arrow	+20.1 [+16.4, +23.9]	R39	记录 L1642，第 4 列 · 相邻减对齐	400,461	L1642
 Table 61	26	results/generated/tab-orderconn.tex	6	5	Unicode arrow	+15.6 [+12.4, +18.8]	R39	记录 L1642，第 5 列 · 紧凑减相邻	400,461	L1642
 Table 62	26	results/generated/tab-connector.tex	1	2	M1	Spaced ASCII arrow	R40	记录 L1662，第 2 列 · 选定的写法	400,462	L1662
@@ -1340,106 +1340,106 @@ Table 62	26	results/generated/tab-connector.tex	5	2	M5	Spaced ASCII arrow	R40	�
 Table 62	26	results/generated/tab-connector.tex	5	3	M5	0 (same choice)	R40	记录 L1666，第 3 列 · 定制减统一 pp	400,462	L1666
 Table 62	26	results/generated/tab-connector.tex	6	2	M6	Unicode arrow	R40	记录 L1667，第 2 列 · 选定的写法	400,462	L1667
 Table 62	26	results/generated/tab-connector.tex	6	3	M6	+1.25 [-0.49, +2.99]	R40	记录 L1667，第 3 列 · 定制减统一 pp	400,462	L1667
-Table 63	27	results/generated/tab-a1.tex	1	2	Controlled	+0.0015 [-0.0152, +0.0182]	A1 R28 R30	A1 / explicit / N / primary_sd	629	
-Table 63	27	results/generated/tab-a1.tex	1	3	Controlled	+0.0182 [+0.0044, +0.0316]	A1 R28 R30	A1 / explicit / R / pred_sd	629	
-Table 63	27	results/generated/tab-a1.tex	1	4	Controlled	+0.67 [-0.09, +1.43]	A1 R28 R30	graph.arms.explicit.effect	629	
-Table 63	27	results/generated/tab-a1.tex	2	2	Free, 50	+0.0648 [+0.0585, +0.0708]	A1 R28 R30	A1 / b50 / N / pred_sd	629	
-Table 63	27	results/generated/tab-a1.tex	2	3	Free, 50	+0.0691 [+0.0610, +0.0772]	A1 R28 R30	A1 / b50 / R / pred_sd	629	
-Table 63	27	results/generated/tab-a1.tex	2	4	Free, 50	+2.71 [+1.67, +3.74]	A1 R28 R30	graph.arms.b50.effect	629	
-Table 63	27	results/generated/tab-a1.tex	3	2	Free, 30	+0.1022 [+0.0934, +0.1108]	A1 R28 R30	A1 / b30 / N / pred_sd	629	
-Table 63	27	results/generated/tab-a1.tex	3	3	Free, 30	+0.0600 [+0.0497, +0.0703]	A1 R28 R30	A1 / b30 / R / pred_sd	629	
-Table 63	27	results/generated/tab-a1.tex	3	4	Free, 30	+6.76 [+5.83, +7.69]	A1 R28 R30	graph.arms.b30.effect	629	
-Table 63	27	results/generated/tab-a1.tex	4	2	Free, 20	+0.1338 [+0.1240, +0.1431]	A1 R28 R30	A1 / b20 / N / pred_sd	629	
-Table 63	27	results/generated/tab-a1.tex	4	3	Free, 20	+0.0720 [+0.0628, +0.0819]	A1 R28 R30	A1 / b20 / R / pred_sd	629	
-Table 63	27	results/generated/tab-a1.tex	4	4	Free, 20	+5.71 [+4.97, +6.45]	A1 R28 R30	graph.arms.b20.effect	629	
-Table 63	27	results/generated/tab-a1.tex	5	2	Free, 10	+0.1128 [+0.1084, +0.1173]	A1 R28 R30	A1 / b10 / N / pred_sd	629	
-Table 63	27	results/generated/tab-a1.tex	5	3	Free, 10	+0.1780 [+0.1657, +0.1902]	A1 R28 R30	A1 / b10 / R / pred_sd	629	
-Table 63	27	results/generated/tab-a1.tex	5	4	Free, 10	+7.11 [+6.42, +7.79]	A1 R28 R30	graph.arms.b10.effect	629	
-Table 63	27	results/generated/tab-a1.tex	6	2	Free, 5	+0.0224 [+0.0173, +0.0280]	A1 R28 R30	A1 / b5 / N / pred_sd	629	
-Table 63	27	results/generated/tab-a1.tex	6	3	Free, 5	+0.2756 [+0.2624, +0.2894]	A1 R28 R30	A1 / b5 / R / pred_sd	629	
-Table 63	27	results/generated/tab-a1.tex	6	4	Free, 5	+1.93 [+1.39, +2.47]	A1 R28 R30	graph.arms.b5.effect	629	
-Table 64	27	results/generated/tab-a2-context.tex	1	2	Neutral heading (N)	+0.158 [+0.149, +0.167]	A2	A2 / matched / pooled / N / pred_sd	639	
-Table 64	27	results/generated/tab-a2-context.tex	1	3	Neutral heading (N)	+0.125 [+0.119, +0.131]	A2	A2 / matched / pooled / N / pred_nat_token	639	
-Table 64	27	results/generated/tab-a2-context.tex	1	4	Neutral heading (N)	-1.93 [-3.36, -0.53]	A2	A2 / matched / pooled / N / pick_minus_own_pp	639	
-Table 64	27	results/generated/tab-a2-context.tex	1	5	Neutral heading (N)	-0.53 [-1.40, +0.36]	A2	A2 / matched / pooled / N / success_self_pp	639	
-Table 64	27	results/generated/tab-a2-context.tex	1	6	Neutral heading (N)	1 / 720	A2	A2 / matched / pooled / N / all_self_first / 6!	639	
-Table 64	27	results/generated/tab-a2-context.tex	2	2	Reader prefix (R)	+0.389 [+0.380, +0.399]	A2	A2 / matched / pooled / R / pred_sd	639	
-Table 64	27	results/generated/tab-a2-context.tex	2	3	Reader prefix (R)	+0.206 [+0.201, +0.211]	A2	A2 / matched / pooled / R / pred_nat_token	639	
-Table 64	27	results/generated/tab-a2-context.tex	2	4	Reader prefix (R)	-2.24 [-3.62, -0.99]	A2	A2 / matched / pooled / R / pick_minus_own_pp	639	
-Table 64	27	results/generated/tab-a2-context.tex	2	5	Reader prefix (R)	-0.53 [-1.40, +0.36]	A2	A2 / matched / pooled / R / success_self_pp	639	
-Table 64	27	results/generated/tab-a2-context.tex	2	6	Reader prefix (R)	1 / 720	A2	A2 / matched / pooled / R / all_self_first / 6!	639	
-Table 64	27	results/generated/tab-a2-context.tex	3	2	Known history (H1)	+0.819 [+0.801, +0.838]	A2	A2 / matched / pooled / H1 / pred_sd	639	
-Table 64	27	results/generated/tab-a2-context.tex	3	3	Known history (H1)	+0.296 [+0.290, +0.303]	A2	A2 / matched / pooled / H1 / pred_nat_token	639	
-Table 64	27	results/generated/tab-a2-context.tex	3	4	Known history (H1)	-1.97 [-3.23, -0.71]	A2	A2 / matched / pooled / H1 / pick_minus_own_pp	639	
-Table 64	27	results/generated/tab-a2-context.tex	3	5	Known history (H1)	-0.53 [-1.40, +0.36]	A2	A2 / matched / pooled / H1 / success_self_pp	639	
-Table 64	27	results/generated/tab-a2-context.tex	3	6	Known history (H1)	1 / 720	A2	A2 / matched / pooled / H1 / all_self_first / 6!	639	
-Table 64	27	results/generated/tab-a2-context.tex	4	2	Writing prompt (H2)	+1.737 [+1.712, +1.762]	A2	A2 / matched / pooled / H2 / pred_sd	639	
-Table 64	27	results/generated/tab-a2-context.tex	4	3	Writing prompt (H2)	+0.938 [+0.922, +0.954]	A2	A2 / matched / pooled / H2 / pred_nat_token	639	
-Table 64	27	results/generated/tab-a2-context.tex	4	4	Writing prompt (H2)	-0.07 [-0.37, +0.22]	A2	A2 / matched / pooled / H2 / pick_minus_own_pp	639	
-Table 64	27	results/generated/tab-a2-context.tex	4	5	Writing prompt (H2)	-0.53 [-1.40, +0.36]	A2	A2 / matched / pooled / H2 / success_self_pp	639	
-Table 64	27	results/generated/tab-a2-context.tex	4	6	Writing prompt (H2)	1 / 720	A2	A2 / matched / pooled / H2 / all_self_first / 6!	639	
-Table 65	27	results/generated/tab-a3.tex	1	2	Original (gpt-oss-20b)	40.00	A3	A3 / J1 / longmemeval / success_pct	653	
-Table 65	27	results/generated/tab-a3.tex	1	3	Original (gpt-oss-20b)	+21.57 [+16.61, +26.60]	A3	A3 / J1 / longmemeval / gemma_minus_llama_pp	653	
-Table 65	27	results/generated/tab-a3.tex	1	4	Original (gpt-oss-20b)	+0.70 [-0.49, +1.91]	A3	A3 / J1 / longmemeval / self_pp	653	
-Table 65	27	results/generated/tab-a3.tex	1	5	Original (gpt-oss-20b)	[-0.30, +1.69]	A3	A3 / J1 / longmemeval / tost90_lo, tost90_hi	653	
-Table 65	27	results/generated/tab-a3.tex	1	6	Original (gpt-oss-20b)	.016	A3	A3 / J1 / longmemeval / tost_p	653	
-Table 65	27	results/generated/tab-a3.tex	2	2	Second (GLM-4-32B)	43.99	A3	A3 / J2 / longmemeval / success_pct	653	
-Table 65	27	results/generated/tab-a3.tex	2	3	Second (GLM-4-32B)	+23.52 [+18.44, +28.49]	A3	A3 / J2 / longmemeval / gemma_minus_llama_pp	653	
-Table 65	27	results/generated/tab-a3.tex	2	4	Second (GLM-4-32B)	+0.34 [-0.82, +1.53]	A3	A3 / J2 / longmemeval / self_pp	653	
-Table 65	27	results/generated/tab-a3.tex	2	5	Second (GLM-4-32B)	[-0.63, +1.31]	A3	A3 / J2 / longmemeval / tost90_lo, tost90_hi	653	
-Table 65	27	results/generated/tab-a3.tex	2	6	Second (GLM-4-32B)	.002	A3	A3 / J2 / longmemeval / tost_p	653	
-Table 65	27	results/generated/tab-a3.tex	3	2	Both judges accept	39.62	A3	A3 / both / longmemeval / success_pct	653	
-Table 65	27	results/generated/tab-a3.tex	3	3	Both judges accept	+21.28 [+16.13, +26.30]	A3	A3 / both / longmemeval / gemma_minus_llama_pp	653	
-Table 65	27	results/generated/tab-a3.tex	3	4	Both judges accept	+0.44 [-0.75, +1.71]	A3	A3 / both / longmemeval / self_pp	653	
-Table 65	27	results/generated/tab-a3.tex	3	5	Both judges accept	[-0.57, +1.45]	A3	A3 / both / longmemeval / tost90_lo, tost90_hi	653	
-Table 65	27	results/generated/tab-a3.tex	3	6	Both judges accept	.006	A3	A3 / both / longmemeval / tost_p	653	
-Table 66	27	results/generated/tab-a2-best.tex	1	2	N	M5	A2	A2 / matched / pooled / N / best_for_each_reader / M1	645	
-Table 66	27	results/generated/tab-a2-best.tex	1	3	N	M5	A2	A2 / matched / pooled / N / best_for_each_reader / M2	645	
-Table 66	27	results/generated/tab-a2-best.tex	1	4	N	M5	A2	A2 / matched / pooled / N / best_for_each_reader / M3	645	
-Table 66	27	results/generated/tab-a2-best.tex	1	5	N	M5	A2	A2 / matched / pooled / N / best_for_each_reader / M4	645	
-Table 66	27	results/generated/tab-a2-best.tex	1	6	N	M5	A2	A2 / matched / pooled / N / best_for_each_reader / M5	645	
-Table 66	27	results/generated/tab-a2-best.tex	1	7	N	M5	A2	A2 / matched / pooled / N / best_for_each_reader / M6	645	
-Table 66	27	results/generated/tab-a2-best.tex	1	8	N	M5	A2	A2 / matched / pooled / N / best_writer	645	
-Table 66	27	results/generated/tab-a2-best.tex	1	9	N	M6	A2	A2 / matched / pooled / N / best_success_writer	645	
-Table 66	27	results/generated/tab-a2-best.tex	2	2	R	M1	A2	A2 / matched / pooled / R / best_for_each_reader / M1	645	
-Table 66	27	results/generated/tab-a2-best.tex	2	3	R	M1	A2	A2 / matched / pooled / R / best_for_each_reader / M2	645	
-Table 66	27	results/generated/tab-a2-best.tex	2	4	R	M3	A2	A2 / matched / pooled / R / best_for_each_reader / M3	645	
-Table 66	27	results/generated/tab-a2-best.tex	2	5	R	M5	A2	A2 / matched / pooled / R / best_for_each_reader / M4	645	
-Table 66	27	results/generated/tab-a2-best.tex	2	6	R	M5	A2	A2 / matched / pooled / R / best_for_each_reader / M5	645	
-Table 66	27	results/generated/tab-a2-best.tex	2	7	R	M5	A2	A2 / matched / pooled / R / best_for_each_reader / M6	645	
-Table 66	27	results/generated/tab-a2-best.tex	2	8	R	M5	A2	A2 / matched / pooled / R / best_writer	645	
-Table 66	27	results/generated/tab-a2-best.tex	2	9	R	M6	A2	A2 / matched / pooled / R / best_success_writer	645	
-Table 66	27	results/generated/tab-a2-best.tex	3	2	H1	M1	A2	A2 / matched / pooled / H1 / best_for_each_reader / M1	645	
-Table 66	27	results/generated/tab-a2-best.tex	3	3	H1	M2	A2	A2 / matched / pooled / H1 / best_for_each_reader / M2	645	
-Table 66	27	results/generated/tab-a2-best.tex	3	4	H1	M3	A2	A2 / matched / pooled / H1 / best_for_each_reader / M3	645	
-Table 66	27	results/generated/tab-a2-best.tex	3	5	H1	M3	A2	A2 / matched / pooled / H1 / best_for_each_reader / M4	645	
-Table 66	27	results/generated/tab-a2-best.tex	3	6	H1	M5	A2	A2 / matched / pooled / H1 / best_for_each_reader / M5	645	
-Table 66	27	results/generated/tab-a2-best.tex	3	7	H1	M6	A2	A2 / matched / pooled / H1 / best_for_each_reader / M6	645	
-Table 66	27	results/generated/tab-a2-best.tex	3	8	H1	M3	A2	A2 / matched / pooled / H1 / best_writer	645	
-Table 66	27	results/generated/tab-a2-best.tex	3	9	H1	M6	A2	A2 / matched / pooled / H1 / best_success_writer	645	
-Table 66	27	results/generated/tab-a2-best.tex	4	2	H2	M1	A2	A2 / matched / pooled / H2 / best_for_each_reader / M1	645	
-Table 66	27	results/generated/tab-a2-best.tex	4	3	H2	M2	A2	A2 / matched / pooled / H2 / best_for_each_reader / M2	645	
-Table 66	27	results/generated/tab-a2-best.tex	4	4	H2	M3	A2	A2 / matched / pooled / H2 / best_for_each_reader / M3	645	
-Table 66	27	results/generated/tab-a2-best.tex	4	5	H2	M4	A2	A2 / matched / pooled / H2 / best_for_each_reader / M4	645	
-Table 66	27	results/generated/tab-a2-best.tex	4	6	H2	M5	A2	A2 / matched / pooled / H2 / best_for_each_reader / M5	645	
-Table 66	27	results/generated/tab-a2-best.tex	4	7	H2	M6	A2	A2 / matched / pooled / H2 / best_for_each_reader / M6	645	
-Table 66	27	results/generated/tab-a2-best.tex	4	8	H2	M3	A2	A2 / matched / pooled / H2 / best_writer	645	
-Table 66	27	results/generated/tab-a2-best.tex	4	9	H2	M6	A2	A2 / matched / pooled / H2 / best_success_writer	645	
-Table 67	27	results/generated/tab-a4-judge.tex	1	2	Original (gpt-oss-20b)	86.32 [81.80, 90.46]	A4	judge_metrics / judge1 / overall / agreement_pct	663	
-Table 67	27	results/generated/tab-a4-judge.tex	1	3	Original (gpt-oss-20b)	74.48 [68.69, 80.73]	A4	judge_metrics / judge1 / overall / sensitivity_pct	663	
-Table 67	27	results/generated/tab-a4-judge.tex	1	4	Original (gpt-oss-20b)	99.90 [99.69, 100.00]	A4	judge_metrics / judge1 / overall / specificity_pct	663	
-Table 67	27	results/generated/tab-a4-judge.tex	1	5	Original (gpt-oss-20b)	1 / 118	A4	judge_metrics / judge1 / overall / fp_rows, fn_rows	663	
-Table 67	27	results/generated/tab-a4-judge.tex	2	2	Second (GLM-4-32B)	89.78 [85.28, 93.89]	A4	judge_metrics / judge2 / overall / agreement_pct	663	
-Table 67	27	results/generated/tab-a4-judge.tex	2	3	Second (GLM-4-32B)	81.76 [75.47, 88.56]	A4	judge_metrics / judge2 / overall / sensitivity_pct	663	
-Table 67	27	results/generated/tab-a4-judge.tex	2	4	Second (GLM-4-32B)	98.98 [98.37, 99.50]	A4	judge_metrics / judge2 / overall / specificity_pct	663	
-Table 67	27	results/generated/tab-a4-judge.tex	2	5	Second (GLM-4-32B)	12 / 21	A4	judge_metrics / judge2 / overall / fp_rows, fn_rows	663	
-Table 68	28	results/generated/tab-a4-writer.tex	1	2	Qwen3-8B	55.46 [44.85, 66.86]	A4	writer_success / M1 / success_pct	671	
-Table 68	28	results/generated/tab-a4-writer.tex	2	2	Qwen3-14B	56.41 [45.80, 67.51]	A4	writer_success / M2 / success_pct	671	
-Table 68	28	results/generated/tab-a4-writer.tex	3	2	Ministral-8B	43.88 [33.16, 58.23]	A4	writer_success / M3 / success_pct	671	
-Table 68	28	results/generated/tab-a4-writer.tex	4	2	Mistral-Nemo	45.68 [41.28, 53.69]	A4	writer_success / M4 / success_pct	671	
-Table 68	28	results/generated/tab-a4-writer.tex	5	2	Llama-3.1-8B	48.83 [35.97, 64.22]	A4	writer_success / M5 / success_pct	671	
-Table 68	28	results/generated/tab-a4-writer.tex	6	2	Gemma-3-12B	70.28 [61.47, 79.94]	A4	writer_success / M6 / success_pct	671	
-Table 68	28	results/generated/tab-a4-writer.tex	7	2	Overall	53.42 [48.96, 58.21]	A4	writer_success / overall / success_pct	671	
+Table 63	27	results/generated/tab-a1.tex	1	2	Controlled	+0.0015 [-0.0152, +0.0182]	A1 R28 R30	A1 / explicit / N / primary_sd	678	
+Table 63	27	results/generated/tab-a1.tex	1	3	Controlled	+0.0182 [+0.0044, +0.0316]	A1 R28 R30	A1 / explicit / R / pred_sd	678	
+Table 63	27	results/generated/tab-a1.tex	1	4	Controlled	+0.67 [-0.09, +1.43]	A1 R28 R30	graph.arms.explicit.effect	678	
+Table 63	27	results/generated/tab-a1.tex	2	2	Free, 50	+0.0648 [+0.0585, +0.0708]	A1 R28 R30	A1 / b50 / N / pred_sd	678	
+Table 63	27	results/generated/tab-a1.tex	2	3	Free, 50	+0.0691 [+0.0610, +0.0772]	A1 R28 R30	A1 / b50 / R / pred_sd	678	
+Table 63	27	results/generated/tab-a1.tex	2	4	Free, 50	+2.71 [+1.67, +3.74]	A1 R28 R30	graph.arms.b50.effect	678	
+Table 63	27	results/generated/tab-a1.tex	3	2	Free, 30	+0.1022 [+0.0934, +0.1108]	A1 R28 R30	A1 / b30 / N / pred_sd	678	
+Table 63	27	results/generated/tab-a1.tex	3	3	Free, 30	+0.0600 [+0.0497, +0.0703]	A1 R28 R30	A1 / b30 / R / pred_sd	678	
+Table 63	27	results/generated/tab-a1.tex	3	4	Free, 30	+6.76 [+5.83, +7.69]	A1 R28 R30	graph.arms.b30.effect	678	
+Table 63	27	results/generated/tab-a1.tex	4	2	Free, 20	+0.1338 [+0.1240, +0.1431]	A1 R28 R30	A1 / b20 / N / pred_sd	678	
+Table 63	27	results/generated/tab-a1.tex	4	3	Free, 20	+0.0720 [+0.0628, +0.0819]	A1 R28 R30	A1 / b20 / R / pred_sd	678	
+Table 63	27	results/generated/tab-a1.tex	4	4	Free, 20	+5.71 [+4.97, +6.45]	A1 R28 R30	graph.arms.b20.effect	678	
+Table 63	27	results/generated/tab-a1.tex	5	2	Free, 10	+0.1128 [+0.1084, +0.1173]	A1 R28 R30	A1 / b10 / N / pred_sd	678	
+Table 63	27	results/generated/tab-a1.tex	5	3	Free, 10	+0.1780 [+0.1657, +0.1902]	A1 R28 R30	A1 / b10 / R / pred_sd	678	
+Table 63	27	results/generated/tab-a1.tex	5	4	Free, 10	+7.11 [+6.42, +7.79]	A1 R28 R30	graph.arms.b10.effect	678	
+Table 63	27	results/generated/tab-a1.tex	6	2	Free, 5	+0.0224 [+0.0173, +0.0280]	A1 R28 R30	A1 / b5 / N / pred_sd	678	
+Table 63	27	results/generated/tab-a1.tex	6	3	Free, 5	+0.2756 [+0.2624, +0.2894]	A1 R28 R30	A1 / b5 / R / pred_sd	678	
+Table 63	27	results/generated/tab-a1.tex	6	4	Free, 5	+1.93 [+1.39, +2.47]	A1 R28 R30	graph.arms.b5.effect	678	
+Table 64	27	results/generated/tab-a2-context.tex	1	2	Neutral heading (N)	+0.158 [+0.149, +0.167]	A2	A2 / matched / pooled / N / pred_sd	688	
+Table 64	27	results/generated/tab-a2-context.tex	1	3	Neutral heading (N)	+0.125 [+0.119, +0.131]	A2	A2 / matched / pooled / N / pred_nat_token	688	
+Table 64	27	results/generated/tab-a2-context.tex	1	4	Neutral heading (N)	-1.93 [-3.36, -0.53]	A2	A2 / matched / pooled / N / pick_minus_own_pp	688	
+Table 64	27	results/generated/tab-a2-context.tex	1	5	Neutral heading (N)	-0.53 [-1.40, +0.36]	A2	A2 / matched / pooled / N / success_self_pp	688	
+Table 64	27	results/generated/tab-a2-context.tex	1	6	Neutral heading (N)	1 / 720	A2	A2 / matched / pooled / N / all_self_first / 6!	688	
+Table 64	27	results/generated/tab-a2-context.tex	2	2	Reader prefix (R)	+0.389 [+0.380, +0.399]	A2	A2 / matched / pooled / R / pred_sd	688	
+Table 64	27	results/generated/tab-a2-context.tex	2	3	Reader prefix (R)	+0.206 [+0.201, +0.211]	A2	A2 / matched / pooled / R / pred_nat_token	688	
+Table 64	27	results/generated/tab-a2-context.tex	2	4	Reader prefix (R)	-2.24 [-3.62, -0.99]	A2	A2 / matched / pooled / R / pick_minus_own_pp	688	
+Table 64	27	results/generated/tab-a2-context.tex	2	5	Reader prefix (R)	-0.53 [-1.40, +0.36]	A2	A2 / matched / pooled / R / success_self_pp	688	
+Table 64	27	results/generated/tab-a2-context.tex	2	6	Reader prefix (R)	1 / 720	A2	A2 / matched / pooled / R / all_self_first / 6!	688	
+Table 64	27	results/generated/tab-a2-context.tex	3	2	Known history (H1)	+0.819 [+0.801, +0.838]	A2	A2 / matched / pooled / H1 / pred_sd	688	
+Table 64	27	results/generated/tab-a2-context.tex	3	3	Known history (H1)	+0.296 [+0.290, +0.303]	A2	A2 / matched / pooled / H1 / pred_nat_token	688	
+Table 64	27	results/generated/tab-a2-context.tex	3	4	Known history (H1)	-1.97 [-3.23, -0.71]	A2	A2 / matched / pooled / H1 / pick_minus_own_pp	688	
+Table 64	27	results/generated/tab-a2-context.tex	3	5	Known history (H1)	-0.53 [-1.40, +0.36]	A2	A2 / matched / pooled / H1 / success_self_pp	688	
+Table 64	27	results/generated/tab-a2-context.tex	3	6	Known history (H1)	1 / 720	A2	A2 / matched / pooled / H1 / all_self_first / 6!	688	
+Table 64	27	results/generated/tab-a2-context.tex	4	2	Writing prompt (H2)	+1.737 [+1.712, +1.762]	A2	A2 / matched / pooled / H2 / pred_sd	688	
+Table 64	27	results/generated/tab-a2-context.tex	4	3	Writing prompt (H2)	+0.938 [+0.922, +0.954]	A2	A2 / matched / pooled / H2 / pred_nat_token	688	
+Table 64	27	results/generated/tab-a2-context.tex	4	4	Writing prompt (H2)	-0.07 [-0.37, +0.22]	A2	A2 / matched / pooled / H2 / pick_minus_own_pp	688	
+Table 64	27	results/generated/tab-a2-context.tex	4	5	Writing prompt (H2)	-0.53 [-1.40, +0.36]	A2	A2 / matched / pooled / H2 / success_self_pp	688	
+Table 64	27	results/generated/tab-a2-context.tex	4	6	Writing prompt (H2)	1 / 720	A2	A2 / matched / pooled / H2 / all_self_first / 6!	688	
+Table 65	27	results/generated/tab-a3.tex	1	2	Original (gpt-oss-20b)	40.00	A3	A3 / J1 / longmemeval / success_pct	702	
+Table 65	27	results/generated/tab-a3.tex	1	3	Original (gpt-oss-20b)	+21.57 [+16.61, +26.60]	A3	A3 / J1 / longmemeval / gemma_minus_llama_pp	702	
+Table 65	27	results/generated/tab-a3.tex	1	4	Original (gpt-oss-20b)	+0.70 [-0.49, +1.91]	A3	A3 / J1 / longmemeval / self_pp	702	
+Table 65	27	results/generated/tab-a3.tex	1	5	Original (gpt-oss-20b)	[-0.30, +1.69]	A3	A3 / J1 / longmemeval / tost90_lo, tost90_hi	702	
+Table 65	27	results/generated/tab-a3.tex	1	6	Original (gpt-oss-20b)	.016	A3	A3 / J1 / longmemeval / tost_p	702	
+Table 65	27	results/generated/tab-a3.tex	2	2	Second (GLM-4-32B)	43.99	A3	A3 / J2 / longmemeval / success_pct	702	
+Table 65	27	results/generated/tab-a3.tex	2	3	Second (GLM-4-32B)	+23.52 [+18.44, +28.49]	A3	A3 / J2 / longmemeval / gemma_minus_llama_pp	702	
+Table 65	27	results/generated/tab-a3.tex	2	4	Second (GLM-4-32B)	+0.34 [-0.82, +1.53]	A3	A3 / J2 / longmemeval / self_pp	702	
+Table 65	27	results/generated/tab-a3.tex	2	5	Second (GLM-4-32B)	[-0.63, +1.31]	A3	A3 / J2 / longmemeval / tost90_lo, tost90_hi	702	
+Table 65	27	results/generated/tab-a3.tex	2	6	Second (GLM-4-32B)	.002	A3	A3 / J2 / longmemeval / tost_p	702	
+Table 65	27	results/generated/tab-a3.tex	3	2	Both judges accept	39.62	A3	A3 / both / longmemeval / success_pct	702	
+Table 65	27	results/generated/tab-a3.tex	3	3	Both judges accept	+21.28 [+16.13, +26.30]	A3	A3 / both / longmemeval / gemma_minus_llama_pp	702	
+Table 65	27	results/generated/tab-a3.tex	3	4	Both judges accept	+0.44 [-0.75, +1.71]	A3	A3 / both / longmemeval / self_pp	702	
+Table 65	27	results/generated/tab-a3.tex	3	5	Both judges accept	[-0.57, +1.45]	A3	A3 / both / longmemeval / tost90_lo, tost90_hi	702	
+Table 65	27	results/generated/tab-a3.tex	3	6	Both judges accept	.006	A3	A3 / both / longmemeval / tost_p	702	
+Table 66	27	results/generated/tab-a2-best.tex	1	2	N	M5	A2	A2 / matched / pooled / N / best_for_each_reader / M1	694	
+Table 66	27	results/generated/tab-a2-best.tex	1	3	N	M5	A2	A2 / matched / pooled / N / best_for_each_reader / M2	694	
+Table 66	27	results/generated/tab-a2-best.tex	1	4	N	M5	A2	A2 / matched / pooled / N / best_for_each_reader / M3	694	
+Table 66	27	results/generated/tab-a2-best.tex	1	5	N	M5	A2	A2 / matched / pooled / N / best_for_each_reader / M4	694	
+Table 66	27	results/generated/tab-a2-best.tex	1	6	N	M5	A2	A2 / matched / pooled / N / best_for_each_reader / M5	694	
+Table 66	27	results/generated/tab-a2-best.tex	1	7	N	M5	A2	A2 / matched / pooled / N / best_for_each_reader / M6	694	
+Table 66	27	results/generated/tab-a2-best.tex	1	8	N	M5	A2	A2 / matched / pooled / N / best_writer	694	
+Table 66	27	results/generated/tab-a2-best.tex	1	9	N	M6	A2	A2 / matched / pooled / N / best_success_writer	694	
+Table 66	27	results/generated/tab-a2-best.tex	2	2	R	M1	A2	A2 / matched / pooled / R / best_for_each_reader / M1	694	
+Table 66	27	results/generated/tab-a2-best.tex	2	3	R	M1	A2	A2 / matched / pooled / R / best_for_each_reader / M2	694	
+Table 66	27	results/generated/tab-a2-best.tex	2	4	R	M3	A2	A2 / matched / pooled / R / best_for_each_reader / M3	694	
+Table 66	27	results/generated/tab-a2-best.tex	2	5	R	M5	A2	A2 / matched / pooled / R / best_for_each_reader / M4	694	
+Table 66	27	results/generated/tab-a2-best.tex	2	6	R	M5	A2	A2 / matched / pooled / R / best_for_each_reader / M5	694	
+Table 66	27	results/generated/tab-a2-best.tex	2	7	R	M5	A2	A2 / matched / pooled / R / best_for_each_reader / M6	694	
+Table 66	27	results/generated/tab-a2-best.tex	2	8	R	M5	A2	A2 / matched / pooled / R / best_writer	694	
+Table 66	27	results/generated/tab-a2-best.tex	2	9	R	M6	A2	A2 / matched / pooled / R / best_success_writer	694	
+Table 66	27	results/generated/tab-a2-best.tex	3	2	H1	M1	A2	A2 / matched / pooled / H1 / best_for_each_reader / M1	694	
+Table 66	27	results/generated/tab-a2-best.tex	3	3	H1	M2	A2	A2 / matched / pooled / H1 / best_for_each_reader / M2	694	
+Table 66	27	results/generated/tab-a2-best.tex	3	4	H1	M3	A2	A2 / matched / pooled / H1 / best_for_each_reader / M3	694	
+Table 66	27	results/generated/tab-a2-best.tex	3	5	H1	M3	A2	A2 / matched / pooled / H1 / best_for_each_reader / M4	694	
+Table 66	27	results/generated/tab-a2-best.tex	3	6	H1	M5	A2	A2 / matched / pooled / H1 / best_for_each_reader / M5	694	
+Table 66	27	results/generated/tab-a2-best.tex	3	7	H1	M6	A2	A2 / matched / pooled / H1 / best_for_each_reader / M6	694	
+Table 66	27	results/generated/tab-a2-best.tex	3	8	H1	M3	A2	A2 / matched / pooled / H1 / best_writer	694	
+Table 66	27	results/generated/tab-a2-best.tex	3	9	H1	M6	A2	A2 / matched / pooled / H1 / best_success_writer	694	
+Table 66	27	results/generated/tab-a2-best.tex	4	2	H2	M1	A2	A2 / matched / pooled / H2 / best_for_each_reader / M1	694	
+Table 66	27	results/generated/tab-a2-best.tex	4	3	H2	M2	A2	A2 / matched / pooled / H2 / best_for_each_reader / M2	694	
+Table 66	27	results/generated/tab-a2-best.tex	4	4	H2	M3	A2	A2 / matched / pooled / H2 / best_for_each_reader / M3	694	
+Table 66	27	results/generated/tab-a2-best.tex	4	5	H2	M4	A2	A2 / matched / pooled / H2 / best_for_each_reader / M4	694	
+Table 66	27	results/generated/tab-a2-best.tex	4	6	H2	M5	A2	A2 / matched / pooled / H2 / best_for_each_reader / M5	694	
+Table 66	27	results/generated/tab-a2-best.tex	4	7	H2	M6	A2	A2 / matched / pooled / H2 / best_for_each_reader / M6	694	
+Table 66	27	results/generated/tab-a2-best.tex	4	8	H2	M3	A2	A2 / matched / pooled / H2 / best_writer	694	
+Table 66	27	results/generated/tab-a2-best.tex	4	9	H2	M6	A2	A2 / matched / pooled / H2 / best_success_writer	694	
+Table 67	27	results/generated/tab-a4-judge.tex	1	2	Original (gpt-oss-20b)	86.32 [81.80, 90.46]	A4	judge_metrics / judge1 / overall / agreement_pct	712	
+Table 67	27	results/generated/tab-a4-judge.tex	1	3	Original (gpt-oss-20b)	74.48 [68.69, 80.73]	A4	judge_metrics / judge1 / overall / sensitivity_pct	712	
+Table 67	27	results/generated/tab-a4-judge.tex	1	4	Original (gpt-oss-20b)	99.90 [99.69, 100.00]	A4	judge_metrics / judge1 / overall / specificity_pct	712	
+Table 67	27	results/generated/tab-a4-judge.tex	1	5	Original (gpt-oss-20b)	1 / 118	A4	judge_metrics / judge1 / overall / fp_rows, fn_rows	712	
+Table 67	27	results/generated/tab-a4-judge.tex	2	2	Second (GLM-4-32B)	89.78 [85.28, 93.89]	A4	judge_metrics / judge2 / overall / agreement_pct	712	
+Table 67	27	results/generated/tab-a4-judge.tex	2	3	Second (GLM-4-32B)	81.76 [75.47, 88.56]	A4	judge_metrics / judge2 / overall / sensitivity_pct	712	
+Table 67	27	results/generated/tab-a4-judge.tex	2	4	Second (GLM-4-32B)	98.98 [98.37, 99.50]	A4	judge_metrics / judge2 / overall / specificity_pct	712	
+Table 67	27	results/generated/tab-a4-judge.tex	2	5	Second (GLM-4-32B)	12 / 21	A4	judge_metrics / judge2 / overall / fp_rows, fn_rows	712	
+Table 68	28	results/generated/tab-a4-writer.tex	1	2	Qwen3-8B	55.46 [44.85, 66.86]	A4	writer_success / M1 / success_pct	720	
+Table 68	28	results/generated/tab-a4-writer.tex	2	2	Qwen3-14B	56.41 [45.80, 67.51]	A4	writer_success / M2 / success_pct	720	
+Table 68	28	results/generated/tab-a4-writer.tex	3	2	Ministral-8B	43.88 [33.16, 58.23]	A4	writer_success / M3 / success_pct	720	
+Table 68	28	results/generated/tab-a4-writer.tex	4	2	Mistral-Nemo	45.68 [41.28, 53.69]	A4	writer_success / M4 / success_pct	720	
+Table 68	28	results/generated/tab-a4-writer.tex	5	2	Llama-3.1-8B	48.83 [35.97, 64.22]	A4	writer_success / M5 / success_pct	720	
+Table 68	28	results/generated/tab-a4-writer.tex	6	2	Gemma-3-12B	70.28 [61.47, 79.94]	A4	writer_success / M6 / success_pct	720	
+Table 68	28	results/generated/tab-a4-writer.tex	7	2	Overall	53.42 [48.96, 58.21]	A4	writer_success / overall / success_pct	720	
 Table 69	29	results/generated/tab-writers.tex	1	2	Qwen3-8B	+0.20	R06 R10	E12 / M1 / 标准化 −xsur	278	
 Table 69	29	results/generated/tab-writers.tex	1	3	Qwen3-8B	45.6	R06 R10	E12 / M1 / success	278	
 Table 69	29	results/generated/tab-writers.tex	1	4	Qwen3-8B	45.3	R06 R10	E12 / M1 / alfworld.success	278	
@@ -1608,8 +1608,8 @@ Table 72	31	results/generated/tab-custom.tex	3	5	LongMemEval-O	[-0.2, +17.2]	R37
 Table 72	31	results/generated/tab-custom.tex	4	2	MuSiQue, unlinked	-0.1 [-1.9, +1.8]	R37 R42	记录 L1530，第 2 列 · 定制减统一	400,449	L1530
 Table 72	31	results/generated/tab-custom.tex	4	3	MuSiQue, unlinked	[-5.6, +6.0]	R37 R42	记录 L1530，第 2 列 · 定制减统一	400,449	L1530
 Table 72	31	results/generated/tab-custom.tex	4	4	MuSiQue, unlinked	+3.9 [+1.7, +6.0]	R37 R42	记录 L1530，第 3 列 · 定制减自读	400,449	L1530
-Table 72	31	results/generated/tab-custom.tex	4	5	MuSiQue, unlinked	[-1.8, +7.2]	R37 R42	记录 L1530，第 3 列 · 定制减自读	400,449	L1530
-Table 72	31	results/generated/tab-custom.tex	5	2	Controlled	+1.2 [+0.2, +2.1]	R37 R42	记录 L1531，第 2 列 · 定制减统一	400,449	L1531
+Table 72	31	results/generated/tab-custom.tex	4	5	MuSiQue, unlinked	[-1.7, +7.2]	R37 R42	记录 L1530，第 3 列 · 定制减自读 | R37.L1530.9 | data/results/paper/analysis.json::posthoc.policy.musique_disjoint.gaps.individual_self.reselected[0] × 100	400,449,509	L1530 | round once from R37.L1530.9
+Table 72	31	results/generated/tab-custom.tex	5	2	Controlled	+1.1 [+0.2, +2.1]	R37 R42	记录 L1531，第 2 列 · 定制减统一 | R37.L1531.1 | data/results/paper/analysis.json::posthoc.policy.explicit.gaps.individual_common.estimate × 100	400,449,510	L1531 | round once from R37.L1531.1
 Table 72	31	results/generated/tab-custom.tex	5	3	Controlled	[-2.2, +1.8]	R37 R42	记录 L1531，第 2 列 · 定制减统一	400,449	L1531
 Table 72	31	results/generated/tab-custom.tex	5	4	Controlled	+0.5 [-0.1, +1.1]	R37 R42	记录 L1531，第 3 列 · 定制减自读	400,449	L1531
 Table 72	31	results/generated/tab-custom.tex	5	5	Controlled	[-1.0, +1.4]	R37 R42	记录 L1531，第 3 列 · 定制减自读	400,449	L1531
@@ -1623,7 +1623,7 @@ Table 72	31	results/generated/tab-custom.tex	7	4	Free, 30	+15.7 [+14.1, +17.3]	R
 Table 72	31	results/generated/tab-custom.tex	7	5	Free, 30	[+12.6, +17.2]	R37 R42	记录 L1533，第 3 列 · 定制减自读	400,449	L1533
 Table 72	31	results/generated/tab-custom.tex	8	2	Free, 20	+0.0 [+0.0, +0.0]	R37 R42	记录 L1534，第 2 列 · 定制减统一	400,449	L1534
 Table 72	31	results/generated/tab-custom.tex	8	3	Free, 20	[-1.7, +1.4]	R37 R42	记录 L1534，第 2 列 · 定制减统一	400,449	L1534
-Table 72	31	results/generated/tab-custom.tex	8	4	Free, 20	+14.4 [+12.4, +16.6]	R37 R42	记录 L1534，第 3 列 · 定制减自读	400,449	L1534
+Table 72	31	results/generated/tab-custom.tex	8	4	Free, 20	+14.4 [+12.4, +16.5]	R37 R42	记录 L1534，第 3 列 · 定制减自读 | R37.L1534.9 | data/results/paper/analysis.json::posthoc.policy.b20.gaps.individual_self.ci95[1] × 100	400,449,511	L1534 | round once from R37.L1534.9
 Table 72	31	results/generated/tab-custom.tex	8	5	Free, 20	[+11.8, +16.4]	R37 R42	记录 L1534，第 3 列 · 定制减自读	400,449	L1534
 Table 72	31	results/generated/tab-custom.tex	9	2	Free, 10	+0.0 [+0.0, +0.0]	R37 R42	记录 L1535，第 2 列 · 定制减统一	400,449	L1535
 Table 72	31	results/generated/tab-custom.tex	9	3	Free, 10	[-2.6, +1.8]	R37 R42	记录 L1535，第 2 列 · 定制减统一	400,449	L1535

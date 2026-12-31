@@ -128,132 +128,132 @@ exactMass	30.1	appendix.tex:971	numbers.tex:126	241
 exactShip	21.1	appendix.tex:971	numbers.tex:127	241
 exactObs	923	未直接调用	numbers.tex:128	241
 exactWorlds	226	未直接调用	numbers.tex:129	241
-a1PrimSd	+0.0015 [-0.0152, +0.0182]	main.tex:254	numbers_supp.tex:1	485
-a1PrimNat	+0.0041 [+0.0021, +0.0061]	appendix.tex:1217	numbers_supp.tex:2	486
-a1PrimR	+0.0182 [+0.0044, +0.0316]	appendix.tex:1217	numbers_supp.tex:3	487
-a1PrimRNat	+0.0066 [+0.0046, +0.0087]	appendix.tex:1217	numbers_supp.tex:4	488
-a1PrimP	.859	main.tex:254	numbers_supp.tex:5	489
-a1PrimT	0.178	未直接调用	numbers_supp.tex:6	490
-a1NonIdN	+0.0586 [+0.0477, +0.0689]	appendix.tex:1216	numbers_supp.tex:7	491
-a1NonIdR	-0.0307 [-0.0428, -0.0190]	appendix.tex:1216	numbers_supp.tex:8	492
-a1Corr	+0.036 [-0.095, +0.158]	main.tex:256 / appendix.tex:1218	numbers_supp.tex:9	493
-a1PickCtrl	-2.29 [-3.18, -1.44]	appendix.tex:1219	numbers_supp.tex:10	495
-a1PickCtrlR	-2.05 [-2.95, -1.20]	appendix.tex:1219	numbers_supp.tex:11	496
-a1PickB10N	+6.74 [+4.84, +8.63]	appendix.tex:1219	numbers_supp.tex:12	497
-a1PickB5N	+16.44 [+14.67, +18.16]	appendix.tex:1219	numbers_supp.tex:13	498
-a1f50N	+0.0648 [+0.0585, +0.0708]	未直接调用	numbers_supp.tex:14	500
-a1f50R	+0.0691 [+0.0610, +0.0772]	未直接调用	numbers_supp.tex:15	501
-a1f30N	+0.1022 [+0.0934, +0.1108]	未直接调用	numbers_supp.tex:16	500
-a1f30R	+0.0600 [+0.0497, +0.0703]	未直接调用	numbers_supp.tex:17	501
-a1f20N	+0.1338 [+0.1240, +0.1431]	未直接调用	numbers_supp.tex:18	500
-a1f20R	+0.0720 [+0.0628, +0.0819]	未直接调用	numbers_supp.tex:19	501
-a1f10N	+0.1128 [+0.1084, +0.1173]	未直接调用	numbers_supp.tex:20	500
-a1f10R	+0.1780 [+0.1657, +0.1902]	未直接调用	numbers_supp.tex:21	501
-a1f5N	+0.0224 [+0.0173, +0.0280]	未直接调用	numbers_supp.tex:22	500
-a1f5R	+0.2756 [+0.2624, +0.2894]	未直接调用	numbers_supp.tex:23	501
-a2FullN	+0.159 [+0.150, +0.168]	main.tex:244	numbers_supp.tex:24	510
-a2FullR	+0.389 [+0.380, +0.399]	未直接调用	numbers_supp.tex:25	511
-a2FullRNat	+0.206 [+0.200, +0.211]	未直接调用	numbers_supp.tex:26	512
-a2NSd	+0.158 [+0.149, +0.167]	未直接调用	numbers_supp.tex:27	515
-a2NNat	+0.125 [+0.119, +0.131]	未直接调用	numbers_supp.tex:28	516
-a2NPick	-1.93 [-3.36, -0.53]	main.tex:288	numbers_supp.tex:29	517
-a2NSame	10	main.tex:414	numbers_supp.tex:30	518
-a2NBoth	3	未直接调用	numbers_supp.tex:31	519
-a2RSd	+0.389 [+0.380, +0.399]	main.tex:245	numbers_supp.tex:32	515
-a2RNat	+0.206 [+0.201, +0.211]	main.tex:245	numbers_supp.tex:33	516
-a2RPick	-2.24 [-3.62, -0.99]	main.tex:288	numbers_supp.tex:34	517
-a2RSame	5	main.tex:415	numbers_supp.tex:35	518
-a2RBoth	8	main.tex:415	numbers_supp.tex:36	519
-a2H1Sd	+0.819 [+0.801, +0.838]	main.tex:245	numbers_supp.tex:37	515
-a2H1Nat	+0.296 [+0.290, +0.303]	未直接调用	numbers_supp.tex:38	516
-a2H1Pick	-1.97 [-3.23, -0.71]	main.tex:288	numbers_supp.tex:39	517
-a2H1Same	1	main.tex:415	numbers_supp.tex:40	518
-a2H1Both	12	main.tex:415	numbers_supp.tex:41	519
-a2H2Sd	+1.737 [+1.712, +1.762]	main.tex:245	numbers_supp.tex:42	515
-a2H2Nat	+0.938 [+0.922, +0.954]	未直接调用	numbers_supp.tex:43	516
-a2H2Pick	-0.07 [-0.37, +0.22]	main.tex:288	numbers_supp.tex:44	517
-a2H2Same	0	main.tex:415	numbers_supp.tex:45	518
-a2H2Both	13	main.tex:415	numbers_supp.tex:46	519
-a2Succ	-0.53 [-1.40, +0.36]	未直接调用	numbers_supp.tex:47	527
-a2SuccFull	-0.49 [-1.41, +0.36]	未直接调用	numbers_supp.tex:48	528
-a2BestN	M5	未直接调用	numbers_supp.tex:49	529
-a2BestR	M5	未直接调用	numbers_supp.tex:50	530
-a2BestH1	M3	未直接调用	numbers_supp.tex:51	531
-a2BestH2	M3	未直接调用	numbers_supp.tex:52	532
-a2BestEachN	M5, M5, M5, M5, M5, M5	未直接调用	numbers_supp.tex:53	534
-a2BestEachR	M1, M1, M3, M5, M5, M5	未直接调用	numbers_supp.tex:54	534
-a2BestEachH1	M1, M2, M3, M3, M5, M6	未直接调用	numbers_supp.tex:55	534
-a2BestEachH2	M1, M2, M3, M4, M5, M6	未直接调用	numbers_supp.tex:56	534
-a3SuccJ1	40.00 [36.03, 43.80]	未直接调用	numbers_supp.tex:57	544
-a3GemmaJ1	+21.57 [+16.61, +26.60]	未直接调用	numbers_supp.tex:58	545
-a3SelfJ1	+0.70 [-0.49, +1.91]	未直接调用	numbers_supp.tex:59	546
-a3TostJ1	.016	未直接调用	numbers_supp.tex:60	547
-a3Tost90J1	[-0.30, +1.69]	未直接调用	numbers_supp.tex:61	548
-a3SuccJ2	43.99 [39.98, 47.95]	未直接调用	numbers_supp.tex:62	544
-a3GemmaJ2	+23.52 [+18.44, +28.49]	未直接调用	numbers_supp.tex:63	545
-a3SelfJ2	+0.34 [-0.82, +1.53]	main.tex:294	numbers_supp.tex:64	546
-a3TostJ2	.002	未直接调用	numbers_supp.tex:65	547
-a3Tost90J2	[-0.63, +1.31]	main.tex:294	numbers_supp.tex:66	548
-a3SuccBoth	39.62 [35.68, 43.42]	未直接调用	numbers_supp.tex:67	544
-a3GemmaBoth	+21.28 [+16.13, +26.30]	未直接调用	numbers_supp.tex:68	545
-a3SelfBoth	+0.44 [-0.75, +1.71]	未直接调用	numbers_supp.tex:69	546
-a3TostBoth	.006	未直接调用	numbers_supp.tex:70	547
-a3Tost90Both	[-0.57, +1.45]	未直接调用	numbers_supp.tex:71	548
-a3SelfPooledJ2	-0.59 [-1.52, +0.25]	main.tex:294	numbers_supp.tex:72	551
-a3GemmaPooledJ2	+7.32 [+5.12, +9.68]	未直接调用	numbers_supp.tex:73	552
-a3Agree	95.24 [93.83, 96.47]	未直接调用	numbers_supp.tex:74	559
-a3Kappa	0.903 [0.874, 0.928]	未直接调用	numbers_supp.tex:75	560
-a3OnlyJ2	444	未直接调用	numbers_supp.tex:76	561
-a3PrefAgree	72.22 [62.80, 80.56]	未直接调用	numbers_supp.tex:77	563
-a3PrefKappa	0.464 [0.307, 0.601]	未直接调用	numbers_supp.tex:78	564
-a3PrefN	18	未直接调用	numbers_supp.tex:79	565
-a4Agree1	86.32 [81.80, 90.46]	未直接调用	numbers_supp.tex:80	573
-a4Sens1	74.48 [68.69, 80.73]	未直接调用	numbers_supp.tex:81	574
-a4Spec1	99.90 [99.69, 100.00]	未直接调用	numbers_supp.tex:82	575
-a4FP1	1	未直接调用	numbers_supp.tex:83	576
-a4FN1	118	未直接调用	numbers_supp.tex:84	577
-a4Agree2	89.78 [85.28, 93.89]	未直接调用	numbers_supp.tex:85	573
-a4Sens2	81.76 [75.47, 88.56]	未直接调用	numbers_supp.tex:86	574
-a4Spec2	98.98 [98.37, 99.50]	未直接调用	numbers_supp.tex:87	575
-a4FP2	12	未直接调用	numbers_supp.tex:88	576
-a4FN2	21	未直接调用	numbers_supp.tex:89	577
-a4Kappa	0.8182 [0.7411, 0.8865]	未直接调用	numbers_supp.tex:90	579
-a4AgreeObs	92.41	未直接调用	numbers_supp.tex:91	580
-a4Disagree	22	main.tex:296	numbers_supp.tex:92	581
-a4NegRows	87	未直接调用	numbers_supp.tex:93	582
-a4Overall	53.42 [48.96, 58.21]	未直接调用	numbers_supp.tex:94	587
-a4W1	55.46 [44.85, 66.86]	未直接调用	numbers_supp.tex:95	585
-a4W2	56.41 [45.80, 67.51]	未直接调用	numbers_supp.tex:96	585
-a4W3	43.88 [33.16, 58.23]	未直接调用	numbers_supp.tex:97	585
-a4W4	45.68 [41.28, 53.69]	未直接调用	numbers_supp.tex:98	585
-a4W5	48.83 [35.97, 64.22]	未直接调用	numbers_supp.tex:99	585
-a4W6	70.28 [61.47, 79.94]	未直接调用	numbers_supp.tex:100	585
-a4Contrast	+21.45 [+3.89, +37.67]	未直接调用	numbers_supp.tex:101	589
-a2FullNv	0.159	main.tex:77	numbers_supp.tex:102	592
-a2FullRv	0.389	main.tex:77	numbers_supp.tex:103	593
-a2FullRNatv	0.206	未直接调用	numbers_supp.tex:104	594
-a2RPickv	-2.24	main.tex:81	numbers_supp.tex:105	595
-a2Rnatsv	0.206	未直接调用	numbers_supp.tex:106	596
-a1PrimSdv	+0.0015	未直接调用	numbers_supp.tex:107	597
-a1PrimRv	+0.0182	未直接调用	numbers_supp.tex:108	598
-a1PrimNatv	+0.0041	未直接调用	numbers_supp.tex:109	599
-a4Contrastv	+21.45	main.tex:293	numbers_supp.tex:110	600
-a3GemmaJ1v	+21.57	main.tex:293	numbers_supp.tex:111	601
-a3GemmaJ2v	+23.52	main.tex:293	numbers_supp.tex:112	602
-a3GemmaBothv	+21.28	未直接调用	numbers_supp.tex:113	603
-a2Succv	-0.53	未直接调用	numbers_supp.tex:114	604
-a2H1Rdsv	0.389	未直接调用	numbers_supp.tex:115	605
-a2H1Sdv	0.819	main.tex:77	numbers_supp.tex:116	606
-a2H2Sdv	1.737	未直接调用	numbers_supp.tex:117	607
-a1f50Nv	0.065	未直接调用	numbers_supp.tex:118	608
-a1f50Rv	0.069	未直接调用	numbers_supp.tex:119	609
-a1f30Nv	0.102	未直接调用	numbers_supp.tex:120	610
-a1f20Nv	0.134	未直接调用	numbers_supp.tex:121	611
-a1f10Nv	0.113	未直接调用	numbers_supp.tex:122	612
-a1f5Nv	0.022	未直接调用	numbers_supp.tex:123	613
-a4W5v	48.83	未直接调用	numbers_supp.tex:124	616
-a4W6v	70.28	未直接调用	numbers_supp.tex:125	616
-a4Agree1v	86.3	main.tex:296	numbers_supp.tex:126	617
-a4Agree2v	89.8	main.tex:296	numbers_supp.tex:127	618
-a3Kappav	0.903	未直接调用	numbers_supp.tex:128	619
-a4Kappav	0.818	main.tex:296	numbers_supp.tex:129	620
+a1PrimSd	+0.0015 [-0.0152, +0.0182]	main.tex:254	numbers_supp.tex:1	534
+a1PrimNat	+0.0041 [+0.0021, +0.0061]	appendix.tex:1217	numbers_supp.tex:2	535
+a1PrimR	+0.0182 [+0.0044, +0.0316]	appendix.tex:1217	numbers_supp.tex:3	536
+a1PrimRNat	+0.0066 [+0.0046, +0.0087]	appendix.tex:1217	numbers_supp.tex:4	537
+a1PrimP	.859	main.tex:254	numbers_supp.tex:5	538
+a1PrimT	0.178	未直接调用	numbers_supp.tex:6	539
+a1NonIdN	+0.0586 [+0.0477, +0.0689]	appendix.tex:1216	numbers_supp.tex:7	540
+a1NonIdR	-0.0307 [-0.0428, -0.0190]	appendix.tex:1216	numbers_supp.tex:8	541
+a1Corr	+0.036 [-0.095, +0.158]	main.tex:256 / appendix.tex:1218	numbers_supp.tex:9	542
+a1PickCtrl	-2.29 [-3.18, -1.44]	appendix.tex:1219	numbers_supp.tex:10	544
+a1PickCtrlR	-2.05 [-2.95, -1.20]	appendix.tex:1219	numbers_supp.tex:11	545
+a1PickB10N	+6.74 [+4.84, +8.63]	appendix.tex:1219	numbers_supp.tex:12	546
+a1PickB5N	+16.44 [+14.67, +18.16]	appendix.tex:1219	numbers_supp.tex:13	547
+a1f50N	+0.0648 [+0.0585, +0.0708]	未直接调用	numbers_supp.tex:14	549
+a1f50R	+0.0691 [+0.0610, +0.0772]	未直接调用	numbers_supp.tex:15	550
+a1f30N	+0.1022 [+0.0934, +0.1108]	未直接调用	numbers_supp.tex:16	549
+a1f30R	+0.0600 [+0.0497, +0.0703]	未直接调用	numbers_supp.tex:17	550
+a1f20N	+0.1338 [+0.1240, +0.1431]	未直接调用	numbers_supp.tex:18	549
+a1f20R	+0.0720 [+0.0628, +0.0819]	未直接调用	numbers_supp.tex:19	550
+a1f10N	+0.1128 [+0.1084, +0.1173]	未直接调用	numbers_supp.tex:20	549
+a1f10R	+0.1780 [+0.1657, +0.1902]	未直接调用	numbers_supp.tex:21	550
+a1f5N	+0.0224 [+0.0173, +0.0280]	未直接调用	numbers_supp.tex:22	549
+a1f5R	+0.2756 [+0.2624, +0.2894]	未直接调用	numbers_supp.tex:23	550
+a2FullN	+0.159 [+0.150, +0.168]	main.tex:244	numbers_supp.tex:24	559
+a2FullR	+0.389 [+0.380, +0.399]	未直接调用	numbers_supp.tex:25	560
+a2FullRNat	+0.206 [+0.200, +0.211]	未直接调用	numbers_supp.tex:26	561
+a2NSd	+0.158 [+0.149, +0.167]	未直接调用	numbers_supp.tex:27	564
+a2NNat	+0.125 [+0.119, +0.131]	未直接调用	numbers_supp.tex:28	565
+a2NPick	-1.93 [-3.36, -0.53]	main.tex:288	numbers_supp.tex:29	566
+a2NSame	10	main.tex:414	numbers_supp.tex:30	567
+a2NBoth	3	未直接调用	numbers_supp.tex:31	568
+a2RSd	+0.389 [+0.380, +0.399]	main.tex:245	numbers_supp.tex:32	564
+a2RNat	+0.206 [+0.201, +0.211]	main.tex:245	numbers_supp.tex:33	565
+a2RPick	-2.24 [-3.62, -0.99]	main.tex:288	numbers_supp.tex:34	566
+a2RSame	5	main.tex:415	numbers_supp.tex:35	567
+a2RBoth	8	main.tex:415	numbers_supp.tex:36	568
+a2H1Sd	+0.819 [+0.801, +0.838]	main.tex:245	numbers_supp.tex:37	564
+a2H1Nat	+0.296 [+0.290, +0.303]	未直接调用	numbers_supp.tex:38	565
+a2H1Pick	-1.97 [-3.23, -0.71]	main.tex:288	numbers_supp.tex:39	566
+a2H1Same	1	main.tex:415	numbers_supp.tex:40	567
+a2H1Both	12	main.tex:415	numbers_supp.tex:41	568
+a2H2Sd	+1.737 [+1.712, +1.762]	main.tex:245	numbers_supp.tex:42	564
+a2H2Nat	+0.938 [+0.922, +0.954]	未直接调用	numbers_supp.tex:43	565
+a2H2Pick	-0.07 [-0.37, +0.22]	main.tex:288	numbers_supp.tex:44	566
+a2H2Same	0	main.tex:415	numbers_supp.tex:45	567
+a2H2Both	13	main.tex:415	numbers_supp.tex:46	568
+a2Succ	-0.53 [-1.40, +0.36]	未直接调用	numbers_supp.tex:47	576
+a2SuccFull	-0.49 [-1.41, +0.36]	未直接调用	numbers_supp.tex:48	577
+a2BestN	M5	未直接调用	numbers_supp.tex:49	578
+a2BestR	M5	未直接调用	numbers_supp.tex:50	579
+a2BestH1	M3	未直接调用	numbers_supp.tex:51	580
+a2BestH2	M3	未直接调用	numbers_supp.tex:52	581
+a2BestEachN	M5, M5, M5, M5, M5, M5	未直接调用	numbers_supp.tex:53	583
+a2BestEachR	M1, M1, M3, M5, M5, M5	未直接调用	numbers_supp.tex:54	583
+a2BestEachH1	M1, M2, M3, M3, M5, M6	未直接调用	numbers_supp.tex:55	583
+a2BestEachH2	M1, M2, M3, M4, M5, M6	未直接调用	numbers_supp.tex:56	583
+a3SuccJ1	40.00 [36.03, 43.80]	未直接调用	numbers_supp.tex:57	593
+a3GemmaJ1	+21.57 [+16.61, +26.60]	未直接调用	numbers_supp.tex:58	594
+a3SelfJ1	+0.70 [-0.49, +1.91]	未直接调用	numbers_supp.tex:59	595
+a3TostJ1	.016	未直接调用	numbers_supp.tex:60	596
+a3Tost90J1	[-0.30, +1.69]	未直接调用	numbers_supp.tex:61	597
+a3SuccJ2	43.99 [39.98, 47.95]	未直接调用	numbers_supp.tex:62	593
+a3GemmaJ2	+23.52 [+18.44, +28.49]	未直接调用	numbers_supp.tex:63	594
+a3SelfJ2	+0.34 [-0.82, +1.53]	main.tex:294	numbers_supp.tex:64	595
+a3TostJ2	.002	未直接调用	numbers_supp.tex:65	596
+a3Tost90J2	[-0.63, +1.31]	main.tex:294	numbers_supp.tex:66	597
+a3SuccBoth	39.62 [35.68, 43.42]	未直接调用	numbers_supp.tex:67	593
+a3GemmaBoth	+21.28 [+16.13, +26.30]	未直接调用	numbers_supp.tex:68	594
+a3SelfBoth	+0.44 [-0.75, +1.71]	未直接调用	numbers_supp.tex:69	595
+a3TostBoth	.006	未直接调用	numbers_supp.tex:70	596
+a3Tost90Both	[-0.57, +1.45]	未直接调用	numbers_supp.tex:71	597
+a3SelfPooledJ2	-0.59 [-1.52, +0.25]	main.tex:294	numbers_supp.tex:72	600
+a3GemmaPooledJ2	+7.32 [+5.12, +9.68]	未直接调用	numbers_supp.tex:73	601
+a3Agree	95.24 [93.83, 96.47]	未直接调用	numbers_supp.tex:74	608
+a3Kappa	0.903 [0.874, 0.928]	未直接调用	numbers_supp.tex:75	609
+a3OnlyJ2	444	未直接调用	numbers_supp.tex:76	610
+a3PrefAgree	72.22 [62.80, 80.56]	未直接调用	numbers_supp.tex:77	612
+a3PrefKappa	0.464 [0.307, 0.601]	未直接调用	numbers_supp.tex:78	613
+a3PrefN	18	未直接调用	numbers_supp.tex:79	614
+a4Agree1	86.32 [81.80, 90.46]	未直接调用	numbers_supp.tex:80	622
+a4Sens1	74.48 [68.69, 80.73]	未直接调用	numbers_supp.tex:81	623
+a4Spec1	99.90 [99.69, 100.00]	未直接调用	numbers_supp.tex:82	624
+a4FP1	1	未直接调用	numbers_supp.tex:83	625
+a4FN1	118	未直接调用	numbers_supp.tex:84	626
+a4Agree2	89.78 [85.28, 93.89]	未直接调用	numbers_supp.tex:85	622
+a4Sens2	81.76 [75.47, 88.56]	未直接调用	numbers_supp.tex:86	623
+a4Spec2	98.98 [98.37, 99.50]	未直接调用	numbers_supp.tex:87	624
+a4FP2	12	未直接调用	numbers_supp.tex:88	625
+a4FN2	21	未直接调用	numbers_supp.tex:89	626
+a4Kappa	0.8182 [0.7411, 0.8865]	未直接调用	numbers_supp.tex:90	628
+a4AgreeObs	92.41	未直接调用	numbers_supp.tex:91	629
+a4Disagree	22	main.tex:296	numbers_supp.tex:92	630
+a4NegRows	87	未直接调用	numbers_supp.tex:93	631
+a4Overall	53.42 [48.96, 58.21]	未直接调用	numbers_supp.tex:94	636
+a4W1	55.46 [44.85, 66.86]	未直接调用	numbers_supp.tex:95	634
+a4W2	56.41 [45.80, 67.51]	未直接调用	numbers_supp.tex:96	634
+a4W3	43.88 [33.16, 58.23]	未直接调用	numbers_supp.tex:97	634
+a4W4	45.68 [41.28, 53.69]	未直接调用	numbers_supp.tex:98	634
+a4W5	48.83 [35.97, 64.22]	未直接调用	numbers_supp.tex:99	634
+a4W6	70.28 [61.47, 79.94]	未直接调用	numbers_supp.tex:100	634
+a4Contrast	+21.45 [+3.89, +37.67]	未直接调用	numbers_supp.tex:101	638
+a2FullNv	0.159	main.tex:77	numbers_supp.tex:102	641
+a2FullRv	0.389	main.tex:77	numbers_supp.tex:103	642
+a2FullRNatv	0.206	未直接调用	numbers_supp.tex:104	643
+a2RPickv	-2.24	main.tex:81	numbers_supp.tex:105	644
+a2Rnatsv	0.206	未直接调用	numbers_supp.tex:106	645
+a1PrimSdv	+0.0015	未直接调用	numbers_supp.tex:107	646
+a1PrimRv	+0.0182	未直接调用	numbers_supp.tex:108	647
+a1PrimNatv	+0.0041	未直接调用	numbers_supp.tex:109	648
+a4Contrastv	+21.45	main.tex:293	numbers_supp.tex:110	649
+a3GemmaJ1v	+21.57	main.tex:293	numbers_supp.tex:111	650
+a3GemmaJ2v	+23.52	main.tex:293	numbers_supp.tex:112	651
+a3GemmaBothv	+21.28	未直接调用	numbers_supp.tex:113	652
+a2Succv	-0.53	未直接调用	numbers_supp.tex:114	653
+a2H1Rdsv	0.389	未直接调用	numbers_supp.tex:115	654
+a2H1Sdv	0.819	main.tex:77	numbers_supp.tex:116	655
+a2H2Sdv	1.737	未直接调用	numbers_supp.tex:117	656
+a1f50Nv	0.065	未直接调用	numbers_supp.tex:118	657
+a1f50Rv	0.069	未直接调用	numbers_supp.tex:119	658
+a1f30Nv	0.102	未直接调用	numbers_supp.tex:120	659
+a1f20Nv	0.134	未直接调用	numbers_supp.tex:121	660
+a1f10Nv	0.113	未直接调用	numbers_supp.tex:122	661
+a1f5Nv	0.022	未直接调用	numbers_supp.tex:123	662
+a4W5v	48.83	未直接调用	numbers_supp.tex:124	665
+a4W6v	70.28	未直接调用	numbers_supp.tex:125	665
+a4Agree1v	86.3	main.tex:296	numbers_supp.tex:126	666
+a4Agree2v	89.8	main.tex:296	numbers_supp.tex:127	667
+a3Kappav	0.903	未直接调用	numbers_supp.tex:128	668
+a4Kappav	0.818	main.tex:296	numbers_supp.tex:129	669

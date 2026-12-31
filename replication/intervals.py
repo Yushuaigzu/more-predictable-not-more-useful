@@ -11,6 +11,8 @@ from pathlib import Path
 
 import numpy as np
 
+PRIMARY_CLIP = .005
+WIDE_CLIP = .001
 ARMS = ('explicit', 'b50', 'b30', 'b20', 'b10', 'b5')
 MODELS = range(6)
 FAMILY = np.array([0, 0, 1, 1, 2, 3])
@@ -80,9 +82,9 @@ def graphs(z, derived):
             rmse_pp=float(100*np.sqrt(np.mean(np.diag(y[0]-pred[0])**2))),
             residual_pp=interval(100*effect(y-pred)),
             floor_predicted_pp=float(100*effect(model(y[:1],floor=True)[0])),
-            adjusted_logit=adj(.005),
-            sensitivity_eps001=adj(.001), sensitivity_eps010=adj(.01),
-            clipped_cells=int(((adjusted[0]<.005)|(adjusted[0]>.995)).sum()))
+            adjusted_logit=adj(PRIMARY_CLIP),
+            sensitivity_eps001=adj(WIDE_CLIP), sensitivity_eps010=adj(.01),
+            clipped_cells=int(((adjusted[0]<PRIMARY_CLIP)|(adjusted[0]>1-PRIMARY_CLIP)).sum()))
     c = z['explicit'].mean(3)
     tied = z['tie'].any(-1)
     numerator = np.zeros(240)

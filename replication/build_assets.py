@@ -461,6 +461,55 @@ Y_ = {"空格": "Space", "两侧带空格的 ASCII 箭头": "Spaced ASCII arrow"
 tab("orderconn", [[Y_[r[0]]] + [iv(c, 1) for c in r[1:4]] + [iv(r[4].replace("0.15624999999999997", ""), 1)] for r in rec("R39", "连接符", "相邻减随机")])
 tab("connector", [[r[0], Y_[r[1].replace("]", "").strip()], "0 (same choice)" if "选择相同" in r[2] else iv(r[2])] for r in rec("R40", "选定的写法")])
 
+# Cells whose two-decimal record value rounds differently from the unrounded result: round once, from the source JSON.
+_e18 = load("E18_msq_intervention/summary.json"); _e9 = load("dialects_v2/E9.json")["E18"]
+_ind = load("dialects_v2/test-d/independent.json")["reader_accuracy"]
+_not = load("dialects_v2/notation/score.json"); _ord = load("dialects_v2/order/score.json")
+_dia = load("diagnostics/diagnostics.json")["section3"]["lme"]["question_type_writer_success_pct"]
+_im, _ic, _oc = _e18["matrix"], _e18["contrasts"], _ord["comparisons"]
+_em = lambda k: _ic[k]["overall"]["pooled"]["em_pp"]
+_cs = lambda k: A["posthoc"]["policy"][k]["gaps"]
+def refine(table, row, col, part, x, d=1, sign=True):
+    """Replace one number: 1-based column; part 0 = estimate, 1 = lower bound, 2 = upper bound."""
+    p = OUT / f"tab-{table}.tex"; ls = p.read_text(encoding="utf-8").split("\n")
+    hit = [i for i, l in enumerate(ls) if l.split(" & ")[0] == row]; assert len(hit) == 1, (table, row)
+    c = ls[hit[0]].removesuffix(r"\\").split(" & ")
+    m = list(re.finditer(r"(?:\$-\$|\+)?\d+\.\d+", c[col - 1])); m = m[part]
+    c[col - 1] = c[col - 1][:m.start()] + (s if sign else q)(x, d) + c[col - 1][m.end():]
+    ls[hit[0]] = " & ".join(c) + r"\\"; p.write_text("\n".join(ls), encoding="utf-8")
+refine("qtype", "Single, preference", 7, 0, _dia["single-session-preference"]["M5"], sign=False)
+refine("intervene", "No note", 4, 0, _im["none"]["POOLED"]["zero_search_pct"], sign=False)
+refine("intervene", "No note", 5, 0, _im["none"]["POOLED"]["copied_whole_token_pct"], sign=False)
+refine("intervene", "Shared core", 5, 0, _im["ctrl_stem_only"]["POOLED"]["copied_whole_token_pct"], sign=False)
+refine("intervene", "Core + open question", 3, 1, _im["ctrl_open"]["POOLED"]["em_ci95_lo"], sign=False)
+refine("contrasts", "M6 free $-$ M1 free", 2, 1, _em("natural_m6_vs_natural_m1")["ci95_lo"])
+refine("contrasts", "Core + question $-$ core", 2, 2, 100 * _e9["ctrl_open"]["vs_stem"]["em"]["ci95"][1])
+refine("contrasts", "M1 structured $-$ M1 free", 2, 1, _em("schema_m1_rescue_vs_natural")["ci95_lo"])
+refine("contrasts", "M1 structured $-$ no note", 2, 0, _em("schema_m1_vs_none")["diff"])
+refine("suffix", "Guess", 3, 0, 100 * _e9["ctrl_conjecture"]["vs_stem"]["zero_search"]["estimate"])
+refine("suffix", "Guess", 4, 1, 100 * _e9["ctrl_conjecture"]["vs_stem"]["copy"]["ci95"][0])
+refine("suffix", "Open question", 2, 2, 100 * _e9["ctrl_open"]["vs_stem"]["em"]["ci95"][1])
+refine("suffix", "Open question", 4, 2, 100 * _e9["ctrl_open"]["vs_stem"]["copy"]["ci95"][1])
+refine("ctrlreader", "M1", 4, 0, 100 * _ind["M1"]["explicit"], sign=False)
+refine("ctrlreader", "M3", 3, 0, 100 * _ind["M3"]["table"], sign=False)
+refine("missing", "First two hops", 6, 1, 100 * A["posthoc"]["missing"]["two_hop"]["visible_change"]["ci95"][0])
+refine("slopes", "Controlled", 4, 0, T["explicit"]["domains"]["shipping"], 2)
+refine("slopes", "Difference", 2, 2, T["difference"]["ci95_pp"][1], 2)
+refine("readers", "M1", 2, 0, 100 * _ind["M1"]["explicit"], sign=False)
+refine("readers", "M1", 4, 0, 100 * (_ind["M1"]["implicit"] - _ind["M1"]["explicit"]))
+refine("readers", "M4", 6, 0, 100 * _ind["M4"]["own_label"], sign=False)
+refine("notation", "Uniform, spaced", 2, 1, 100 * _not["profiles"]["valid"]["fixed"]["accuracy"]["ci95"][0], sign=False)
+refine("layouts", "No note", 3, 1, 100 * _ord["controls"]["none"]["ci95"][0], sign=False)
+refine("orderreader", "M3", 5, 1, 100 * _oc["compact_minus_adjacent"]["by_reader"][2]["ci95"][0])
+refine("orderreader", "M4", 5, 1, 100 * _oc["compact_minus_adjacent"]["by_reader"][3]["ci95"][0])
+refine("orderreader", "M6", 2, 1, 100 * _oc["adjacent_minus_shuffled"]["by_reader"][5]["ci95"][0])
+refine("orderconn", "Space", 2, 0, 100 * _oc["adjacent_minus_shuffled"]["by_connector"][0]["estimate"])
+refine("orderconn", "Colon", 4, 2, 100 * _oc["adjacent_minus_aligned"]["by_connector"][4]["ci95"][1])
+refine("orderconn", "Unicode arrow", 3, 0, 100 * _oc["aligned_minus_shuffled"]["by_connector"][5]["estimate"])
+refine("custom", "MuSiQue, unlinked", 5, 0, 100 * _cs("musique_disjoint")["individual_self"]["reselected"][0])
+refine("custom", "Controlled", 2, 0, 100 * _cs("explicit")["individual_common"]["estimate"])
+refine("custom", "Free, 20", 4, 2, 100 * _cs("b20")["individual_self"]["ci95"][1])
+
 # ================================================================ supplementary results (A1-A4)
 def _rows_csv(path):
     with open(path, newline="", encoding="utf-8-sig") as fh:

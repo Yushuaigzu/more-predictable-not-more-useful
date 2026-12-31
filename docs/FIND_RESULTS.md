@@ -3,11 +3,17 @@
 Use the labels and page numbers of the submitted PDF. The full source paths and selectors are in [the source index](index/sources.tsv).
 
 - [1,886 table cells](index/cells.tsv) give generated file, line, column and value. The row heading counts as column 1. [28 manually typeset rows](index/manual_tables.tsv) cover models, analysis plans and navigation.
-- [194 numerical checks in prose](index/prose.tsv) give printed values and the fields used to check them. Some entries are repeated in different sections. Source line numbers refer to the manuscript version used for this release.
+- [200 numerical checks in prose](index/prose.tsv) give printed values and the fields used to check them. Some entries are repeated in different sections. Source line numbers refer to the manuscript version used for this release.
 - [Figure 1](index/figure1.tsv) has 72 entries. [Macros](index/macros.tsv) map to the generated definitions.
 - [Record measurements](../results/measurements.tsv) list the original display, stored value, scale, release file, selector and check type. Multiply the value by its scale for display units. An ID such as `R04.L260.1` denotes experiment R04, line 260 of [the record](../results/experiment_record.md), first numeric measurement.
 - [Record sources](index/record_sources.tsv) resolve all 2,399 references on the 314 cited record lines. Join on `record_line` and `reference` to find a specific source. Array indexes in brackets start at zero. A selector like `L31` counts lines from one, including any header. Multiple references can support the same measurement.
 - Of the 2,275 indexed measurements, 1,732 compare directly with numeric inputs (`numeric`), 59 require a calculation (`derived`), and 484 compare at the cited display precision (`printed`). A printed input does not establish additional digits. The [checker](../replication/check_records.py) implements the conversions, denominators, comparisons and component order.
+
+## Rounding and sensitivity
+
+For Table 41, the open-question upper limit comes from [E9.json](../data/results/dialects_v2/E9.json) at `E18.ctrl_open.vs_stem.em.ci95[1]`. Multiplying by 100 gives 8.6477987421 points, displayed as 8.6 in the text and Tables 40 and 41. In the cell index, filter `record_line_or_exception` for `round once from` to find all 32 updated cells. The original experimental record retains its own precision.
+
+The [prose index](index/prose.tsv) gives both clipping ranges for the guessing-adjusted logit and the 5-word estimates under each range. The [interval output](../results/replication/intervals.json) preserves the unrounded 20-word lower endpoint for the wider range.
 
 ## Worked example
 

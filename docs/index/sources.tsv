@@ -29,7 +29,7 @@ Table 27	18	tab:gate	R17	appendix.tex:507	results/generated/tab-gate.tex	results
 Table 28	18	tab:prompts	R22	appendix.tex:523	results/generated/tab-prompts.tex	results/experiment_record.md	R22 见原记录行索引	record transcription
 Table 29	19	tab:groups	R14	appendix.tex:541	results/generated/tab-groups.tex	results/experiment_record.md	R14 见原记录行索引	record transcription
 Table 30	19	tab:readerself	R14	appendix.tex:558	results/generated/tab-readerself.tex	results/experiment_record.md	R14 见原记录行索引	record transcription
-Table 31	20	tab:qtype	R16	appendix.tex:572	results/generated/tab-qtype.tex	results/experiment_record.md	R16 见原记录行索引	record transcription
+Table 31	20	tab:qtype	R16	appendix.tex:572	results/generated/tab-qtype.tex	results/experiment_record.md | data/results/diagnostics/diagnostics.json	R16 见原记录行索引 | See cells.tsv for unrounded fields	record transcription and unrounded inputs
 Table 32	20	tab:upgrade	R19	appendix.tex:591	results/generated/tab-upgrade.tex	results/experiment_record.md	R19 见原记录行索引	record transcription
 Table 33	20	tab:version	R19	appendix.tex:606	results/generated/tab-version.tex	results/experiment_record.md	R19 见原记录行索引	record transcription
 Table 34	20	tab:style	R07	appendix.tex:627	results/generated/tab-style.tex	results/experiment_record.md	R07 见原记录行索引	record transcription
@@ -37,29 +37,29 @@ Table 35	20	tab:distance	R07	appendix.tex:641	results/generated/tab-distance.tex
 Table 36	20	tab:mediation	R07	appendix.tex:659	results/generated/tab-mediation.tex	results/experiment_record.md	R07 见原记录行索引	record transcription
 Table 37	21	tab:errors	R15	appendix.tex:678	results/generated/tab-errors.tex	results/experiment_record.md	R15 见原记录行索引	record transcription
 Table 38	21	tab:answers	R15	appendix.tex:697	results/generated/tab-answers.tex	results/experiment_record.md	R15 见原记录行索引	record transcription
-Table 39	21	tab:intervene	R21	appendix.tex:720	results/generated/tab-intervene.tex	results/experiment_record.md	R21 见原记录行索引	record transcription
-Table 40	21	tab:contrasts	R21	appendix.tex:734	results/generated/tab-contrasts.tex	results/experiment_record.md	R21 见原记录行索引	record transcription
-Table 41	22	tab:suffix	R21	appendix.tex:748	results/generated/tab-suffix.tex	results/experiment_record.md	R21 见原记录行索引	record transcription
+Table 39	21	tab:intervene	R21	appendix.tex:720	results/generated/tab-intervene.tex	results/experiment_record.md | data/results/E18_msq_intervention/summary.json	R21 见原记录行索引 | See cells.tsv for unrounded fields	record transcription and unrounded inputs
+Table 40	21	tab:contrasts	R21	appendix.tex:734	results/generated/tab-contrasts.tex	results/experiment_record.md | data/results/E18_msq_intervention/summary.json | data/results/dialects_v2/E9.json	R21 见原记录行索引 | See cells.tsv for unrounded fields	record transcription and unrounded inputs
+Table 41	22	tab:suffix	R21	appendix.tex:748	results/generated/tab-suffix.tex	results/experiment_record.md | data/results/dialects_v2/E9.json	R21 见原记录行索引 | See cells.tsv for unrounded fields	record transcription and unrounded inputs
 Table 42	22	tab:paths	R28	appendix.tex:826	results/generated/tab-paths.tex	results/experiment_record.md	R28 见原记录行索引	record transcription
-Table 43	22	tab:ctrlreader	R28	appendix.tex:841	results/generated/tab-ctrlreader.tex	results/experiment_record.md	R28 见原记录行索引	record transcription
+Table 43	22	tab:ctrlreader	R28	appendix.tex:841	results/generated/tab-ctrlreader.tex	results/experiment_record.md | data/results/dialects_v2/test-d/independent.json	R28 见原记录行索引 | See cells.tsv for unrounded fields	record transcription and unrounded inputs
 Table 44	23	tab:arms	R28 R29 R30 R31 R32	appendix.tex:862	results/generated/tab-arms.tex	data/results/paper/analysis.json	graph.arms / graph.domains	calculation
-Table 45	23	tab:missing	R29	appendix.tex:879	results/generated/tab-missing.tex	results/experiment_record.md	R29 见原记录行索引	record transcription
+Table 45	23	tab:missing	R29	appendix.tex:879	results/generated/tab-missing.tex	results/experiment_record.md | data/results/paper/analysis.json	R29 见原记录行索引 | See cells.tsv for unrounded fields	record transcription and unrounded inputs
 Table 46	23	tab:freediag	R30	appendix.tex:898	results/generated/tab-freediag.tex	results/experiment_record.md	R30 见原记录行索引	record transcription
 Table 47	23	tab:similar	R31	appendix.tex:918	results/generated/tab-similar.tex	results/experiment_record.md	R31 见原记录行索引	record transcription
 Table 48	23	tab:switch	R32	appendix.tex:936	results/generated/tab-switch.tex	results/experiment_record.md	R32 见原记录行索引	record transcription
-Table 49	23	tab:slopes	R33 R34	appendix.tex:953	results/generated/tab-slopes.tex	results/experiment_record.md	R33 R34 见原记录行索引	record transcription
+Table 49	23	tab:slopes	R33 R34	appendix.tex:953	results/generated/tab-slopes.tex	results/experiment_record.md | data/results/paper/analysis.json	R33 R34 见原记录行索引 | See cells.tsv for unrounded fields	record transcription and unrounded inputs
 Table 50	24	tab:layout	R36	appendix.tex:979	results/generated/tab-layout.tex	results/experiment_record.md	R36 见原记录行索引	record transcription
 Table 51	24	tab:subsets	R34	appendix.tex:993	results/generated/tab-subsets.tex	results/experiment_record.md	R34 见原记录行索引	record transcription
 Table 52	24	tab:verify	R34	appendix.tex:1007	results/generated/tab-verify.tex	results/experiment_record.md	R34 见原记录行索引	record transcription
 Table 53	24	tab:alldirections	R35	appendix.tex:1025	results/generated/tab-alldirections.tex	results/experiment_record.md	R35 见原记录行索引	record transcription
 Table 54	24	tab:deletions	R33	appendix.tex:1045	results/generated/tab-deletions.tex	data/results/paper/analysis.json	transfer.deletions	calculation
-Table 55	24	tab:readers	R48	appendix.tex:1065	results/generated/tab-readers.tex	results/experiment_record.md	R48 见原记录行索引	record transcription
-Table 56	24	tab:notation	R38	appendix.tex:1085	results/generated/tab-notation.tex	results/experiment_record.md	R38 见原记录行索引	record transcription
+Table 55	24	tab:readers	R48	appendix.tex:1065	results/generated/tab-readers.tex	results/experiment_record.md | data/results/dialects_v2/test-d/independent.json	R48 见原记录行索引 | See cells.tsv for unrounded fields	record transcription and unrounded inputs
+Table 56	24	tab:notation	R38	appendix.tex:1085	results/generated/tab-notation.tex	results/experiment_record.md | data/results/dialects_v2/notation/score.json	R38 见原记录行索引 | See cells.tsv for unrounded fields	record transcription and unrounded inputs
 Table 57	25	tab:notationsens	R38	appendix.tex:1102	results/generated/tab-notationsens.tex	results/experiment_record.md	R38 见原记录行索引	record transcription
-Table 58	25	tab:layouts	R39	appendix.tex:1123	results/generated/tab-layouts.tex	results/experiment_record.md	R39 见原记录行索引	record transcription
+Table 58	25	tab:layouts	R39	appendix.tex:1123	results/generated/tab-layouts.tex	results/experiment_record.md | data/results/dialects_v2/order/score.json	R39 见原记录行索引 | See cells.tsv for unrounded fields	record transcription and unrounded inputs
 Table 59	26	tab:ordertopic	R39	appendix.tex:1137	results/generated/tab-ordertopic.tex	results/experiment_record.md	R39 见原记录行索引	record transcription
-Table 60	26	tab:orderreader	R39	appendix.tex:1151	results/generated/tab-orderreader.tex	results/experiment_record.md	R39 见原记录行索引	record transcription
-Table 61	26	tab:orderconn	R39	appendix.tex:1165	results/generated/tab-orderconn.tex	results/experiment_record.md	R39 见原记录行索引	record transcription
+Table 60	26	tab:orderreader	R39	appendix.tex:1151	results/generated/tab-orderreader.tex	results/experiment_record.md | data/results/dialects_v2/order/score.json	R39 见原记录行索引 | See cells.tsv for unrounded fields	record transcription and unrounded inputs
+Table 61	26	tab:orderconn	R39	appendix.tex:1165	results/generated/tab-orderconn.tex	results/experiment_record.md | data/results/dialects_v2/order/score.json	R39 见原记录行索引 | See cells.tsv for unrounded fields	record transcription and unrounded inputs
 Table 62	26	tab:connector	R40	appendix.tex:1183	results/generated/tab-connector.tex	results/experiment_record.md	R40 见原记录行索引	record transcription
 Table 63	27	tab:a1	A1 R28 R30	appendix.tex:1232	results/generated/tab-a1.tex	code/analysis/A1_graphs.csv | data/results/paper/analysis.json	arm×context / graph.arms	calculation
 Table 64	27	tab:context	A2	appendix.tex:1248	results/generated/tab-a2-context.tex	code/analysis/A2_contexts.csv	matched,pooled × N,R,H1,H2	calculation
@@ -70,7 +70,7 @@ Table 68	28	tab:human	A4	appendix.tex:1348	results/generated/tab-a4-writer.tex	r
 Table 69	29	tab:writers	R06 R10	appendix.tex:1479	results/generated/tab-writers.tex	data/results/E12/mediation_input.csv	writer × reader × task	calculation
 Table 70	30	tab:policy	R37 R42	appendix.tex:1498	results/generated/tab-policy.tex	data/results/paper/analysis.json	posthoc.policy	calculation
 Table 71	30	tab:picks	R37 R42	appendix.tex:1522	results/generated/tab-picks.tex	results/experiment_record.md	R37 R42 见原记录行索引	record transcription
-Table 72	31	tab:custom	R37 R42	appendix.tex:1536	results/generated/tab-custom.tex	results/experiment_record.md | data/results/paper/analysis.json	R37，50词的精度按 posthoc.policy.b50.gaps.common_self	record transcription
+Table 72	31	tab:custom	R37 R42	appendix.tex:1536	results/generated/tab-custom.tex	results/experiment_record.md | data/results/paper/analysis.json	R37，50词的精度按 posthoc.policy.b50.gaps.common_self | See cells.tsv for unrounded fields	record transcription and unrounded inputs
 Table 73	31	tab:matrices	R06 R10 R28 R30	appendix.tex:1564	results/generated/mat-alfworld.tex | results/generated/mat-b50.tex | results/generated/mat-explicit.tex | results/generated/mat-longmemeval.tex | results/generated/mat-musique.tex | results/generated/mat-nll.tex | results/generated/mat-succ.tex	data/results/E12/mediation_input.csv | data/results/dialects_v2/test-d/score.json	E12: xsur,success / arms.explicit,b50	calculation
 Table 74	32	tab:prespec	计划	appendix.tex:1588		code/docs/prereg_v1.md | code/docs/dialects_v2/PLAN_D.md | code/docs/dialects_v2/ORDER.md | code/docs/dialects_v2/NOTATION.md | docs/PLAN_v1_frozen.md	预设日期与状态，文字表	protocol or example
 Table 75	32	tab:index	导航	appendix.tex:1629		docs/index/manual_tables.tsv	app:* 交叉引用，导航表	protocol or example

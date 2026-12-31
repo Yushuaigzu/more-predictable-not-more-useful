@@ -1,4 +1,4 @@
-"""Check 194 displayed results at manuscript precision.
+"""Check 200 displayed results at manuscript precision.
 A record measurement is a frozen input. The numeric sources, display and location
 of every check are compared with the release index. This does not compile LaTeX.
 """
@@ -138,7 +138,11 @@ for task,no in zip(['ALF','MSQ','LME'],range(693,696)):
  key='R14.L'+str(no);z=triple(key,3)
  report(task+' 与读者大小的交互','a538',z,'%.2f [%.2f, %.2f]'%tuple(z),'results/measurements.tsv',key+'.3–5')
 for k,loc,label in [('R21.L987','a717','错误或缺失的猜测'),('R21.L986','a717','猜测正确'),('R21.L988','a718','M1 和其他读者之差')]:
- z=triple(k,2);report(label+'，点估计',loc,z,signed(z[0],1),'results/measurements.tsv',k+'.2–4')
+ z=triple(k,2)
+ if loc=='a718':
+  report(label+'，点估计与区间',loc,z,f'{z[0]:.1f} points [{z[1]:.1f}, {z[2]:+.1f}]','results/measurements.tsv',k+'.2–4')
+ else:
+  report(label+'，点估计',loc,z,signed(z[0],1),'results/measurements.tsv',k+'.2–4')
 z=triple('R38.L1569',1);report('保留原分组与统一分层','a1082',z,'%.1f points [%.1f, %.1f]'%tuple(z),'results/measurements.tsv','R38.L1569.1–3')
 z=[100*w['estimate'] for w in a['order']['by_reader']]
 for func,title in [(min,'最小'),(max,'最大')]:report('相邻相对打乱的'+title+'增益','m350',z,f'{func(z):.1f}',a0,'order.by_reader')
@@ -262,7 +266,7 @@ assert len(strict)==4 and set(over)-set(strict)=={('M4','M4')} and abort['M4','M
 
 with (out/'parse_cells.tsv').open('w',encoding='utf-8-sig',newline='') as f:
     writer=csv.writer(f,delimiter='\t')
-    writer.writerow(['作者','读者','中止次数','总次数','中止率','未达到原计划 <2%','超过文中上限 2%'])
+    writer.writerow(['作者','读者','中止次数','总次数','中止率','未达到原计划 <2%','严格超过 2%'])
     for w,r in sorted(total):
         q=(w,r)
         writer.writerow([w,r,abort[q],total[q],f'{100*abort[q]/total[q]:.4f}%',int(q in over),int(q in strict)])
@@ -320,5 +324,18 @@ reg('a1519','去除共享子问题后的评价题数','R37.L1487.3','.0f')
 x=segment('R37.L1517',1,5)
 add('a1520','剔除重叠后的增益与重选区间',f'{x[0]:+.1f} points [{x[1]:.1f}, {x[2]:.1f}] over self-reading, or [{x[3]:+.1f}, {x[4]:+.1f}]',x,book,'R37.L1517.1–5')
 
-assert len(checked)==len(expected)==194
-print('Verified 194 displayed values, comparisons and references. The parse-abort rule is <2% per cell.')
+z=triple('R21.L980',1)
+add('m357','开放问题的准确率增益',f'{z[0]:.1f} points [{z[1]:.1f}, {z[2]:.1f}]',z,book,'R21.L980.1–3')
+from intervals import PRIMARY_CLIP, WIDE_CLIP
+for eps, label, key in [(PRIMARY_CLIP,'原截断范围','PRIMARY_CLIP'),(WIDE_CLIP,'敏感性截断范围','WIDE_CLIP')]:
+    add('a769',label,f'[{eps:.3f}, {1-eps:.3f}]',[eps,1-eps],'replication/intervals.py',key+' and 1 - '+key)
+for field,label in [('adjusted_logit','原截断下的 5 词 logit'),('sensitivity_eps001','宽截断下的 5 词 logit')]:
+    z=iv['graph']['b5'][field]
+    add('a769',label,iv_fmt(z),z,'results/replication/intervals.json','graph.b5.'+field)
+assert all(iv['graph']['b'+str(n)]['adjusted_logit'][1]>0 for n in (30,20,10,5))
+z=iv['graph']['b20']['sensitivity_eps001']
+assert z[1]<0<z[2]
+add('a769','宽截断下的 20 词区间','The 20-word interval then includes zero.',z,'results/replication/intervals.json','graph.b20.sensitivity_eps001')
+
+assert len(checked)==len(expected)==200
+print('Verified 200 displayed values, comparisons and references. The parse-abort rule is <2% per cell.')

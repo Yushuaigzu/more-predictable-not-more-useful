@@ -79,7 +79,7 @@ appendix.tex:538	0.28 [0.06, 0.51]	MSQ 与读者大小的交互	results/measurem
 appendix.tex:538	0.25 [-0.08, 0.57]	LME 与读者大小的交互	results/measurements.tsv	R14.L695.3–5	[0.25, -0.08, 0.57]
 appendix.tex:717	-7.7	错误或缺失的猜测，点估计	results/measurements.tsv	R21.L987.2–4	[-7.719298245614034, -12.456140350877192, -2.982456140350876]
 appendix.tex:717	+6.1	猜测正确，点估计	results/measurements.tsv	R21.L986.2–4	[6.06060606060606, -1.5151515151515156, 15.151515151515154]
-appendix.tex:718	-2.6	M1 和其他读者之差，点估计	results/measurements.tsv	R21.L988.2–4	[-2.641509433962264, -12.64622641509434, 8.11320754716981]
+appendix.tex:718	-2.6 points [-12.6, +8.1]	M1 和其他读者之差，点估计与区间	results/measurements.tsv	R21.L988.2–4	[-2.641509433962264, -12.64622641509434, 8.11320754716981]
 appendix.tex:1082	24.0 points [22.4, 25.7]	保留原分组与统一分层	results/measurements.tsv	R38.L1569.1–3	[24.033564814814817, 22.405580125681627, 25.661549503948006]
 main.tex:350	7.7	相邻相对打乱的最小增益	data/results/paper/analysis.json	order.by_reader	[40.0, 36.770833333333336, 24.375, 41.25, 7.708333333333332, 48.229166666666664]
 main.tex:350	48.2	相邻相对打乱的最大增益	data/results/paper/analysis.json	order.by_reader	[40.0, 36.770833333333336, 24.375, 41.25, 7.708333333333332, 48.229166666666664]
@@ -193,3 +193,9 @@ appendix.tex:1223	105,480	A2 评分总数	code/analysis/derived.npz	R、H1、H2 
 appendix.tex:1225	653	匹配子集聚类数	results/replication/intervals.json	shuffle_R.groups 求和	653
 appendix.tex:1519	328	去除共享子问题后的评价题数	results/measurements.tsv	R37.L1487.3	328.0
 appendix.tex:1520	+4.0 points [1.0, 6.7] over self-reading, or [-4.6, +9.1]	剔除重叠后的增益与重选区间	results/measurements.tsv	R37.L1517.1–5	[3.9634146341463414, 0.9954874635371878, 6.6909804178686905, -4.5708786231884035, 9.104144617221632]
+main.tex:357	4.7 points [1.1, 8.6]	开放问题的准确率增益	results/measurements.tsv	R21.L980.1–3	[4.716981132075471, 1.1006289308176103, 8.647798742138363]
+appendix.tex:769	[0.005, 0.995]	原截断范围	replication/intervals.py	PRIMARY_CLIP and 1 - PRIMARY_CLIP	[0.005, 0.995]
+appendix.tex:769	[0.001, 0.999]	敏感性截断范围	replication/intervals.py	WIDE_CLIP and 1 - WIDE_CLIP	[0.001, 0.999]
+appendix.tex:769	+0.14 [+0.04, +0.23]	原截断下的 5 词 logit	results/replication/intervals.json	graph.b5.adjusted_logit	[0.14233710592120163, 0.03966335470219284, 0.23085966653855333]
+appendix.tex:769	-0.09 [-0.28, +0.10]	宽截断下的 5 词 logit	results/replication/intervals.json	graph.b5.sensitivity_eps001	[-0.08941407631766474, -0.28414545731545754, 0.10021805774082115]
+appendix.tex:769	The 20-word interval then includes zero.	宽截断下的 20 词区间	results/replication/intervals.json	graph.b20.sensitivity_eps001	[0.2612100196801529, -0.002987706976300874, 0.7374128337040409]
