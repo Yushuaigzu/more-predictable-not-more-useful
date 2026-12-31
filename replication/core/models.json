@@ -1,0 +1,42 @@
+{
+  "J": {
+    "family": "gptoss",
+    "hf_id": "openai/gpt-oss-20b",
+    "revision": "6cee5e81ee83917806bbde320786a8fb61efebee"
+  },
+  "M1": {
+    "family": "qwen",
+    "hf_id": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+  },
+  "M2": {
+    "family": "qwen",
+    "hf_id": "Qwen/Qwen3-14B",
+    "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18"
+  },
+  "M3": {
+    "family": "mistral",
+    "hf_id": "mistralai/Ministral-8B-Instruct-2410",
+    "revision": "2f494a194c5b980dfb9772cb92d26cbb671fce5a"
+  },
+  "M4": {
+    "family": "mistral",
+    "hf_id": "mistralai/Mistral-Nemo-Instruct-2407",
+    "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3"
+  },
+  "M5": {
+    "family": "llama",
+    "hf_id": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659"
+  },
+  "M6": {
+    "family": "gemma",
+    "hf_id": "google/gemma-3-12b-it",
+    "revision": "96b6f1eccf38110c56df3a15bffe176da04bfd80"
+  },
+  "S": {
+    "family": "phi",
+    "hf_id": "microsoft/phi-4",
+    "revision": "2db69c1c3e91a05d2c64a3185acfbaf36f744e25"
+  }
+}

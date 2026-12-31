@@ -1,0 +1,19 @@
+row,col,value
+T1 ALF,"Δ_self, raw (pp)",-0.4
+T1 ALF,Instances where all 6 writers have KFR = 100%,0
+T1 ALF,Δ_self on that subset (pp) [95% CI],—
+T2 MSQ,"Δ_self, raw (pp)",-1.4
+T2 MSQ,Instances where all 6 writers have KFR = 100%,0
+T2 MSQ,Δ_self on that subset (pp) [95% CI],—
+T3 LME,"Δ_self, raw (pp)",+0.7
+T3 LME,Instances where all 6 writers have KFR = 100%,19
+T3 LME,Δ_self on that subset (pp) [95% CI],—
+T1 ALF,"β_self OR, no covariates",0.97
+T1 ALF,β_self OR with KFR + HALL [95% CI],"0.97 [0.84, 1.11]"
+T1 ALF,p,0.678
+T2 MSQ,"β_self OR, no covariates",0.93
+T2 MSQ,β_self OR with KFR + HALL [95% CI],"0.93 [0.83, 1.03]"
+T2 MSQ,p,0.929
+T3 LME,"β_self OR, no covariates",1.06
+T3 LME,β_self OR with KFR + HALL [95% CI],"1.06 [0.91, 1.23]"
+T3 LME,p,0.227

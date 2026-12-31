@@ -1,0 +1,22 @@
+row,col,value
+T1 ALF,Total self effect (pp),-0.0
+T1 ALF,Indirect effect via XSUR (pp) [95% CI],"+0.3 [-0.1, +0.7]"
+T1 ALF,Direct effect (pp) [95% CI],"-0.3 [-2.2, +1.7]"
+T1 ALF,Proportion mediated (%),-1243
+T2 MSQ,Total self effect (pp),-1.4
+T2 MSQ,Indirect effect via XSUR (pp) [95% CI],"-0.2 [-0.4, -0.0]"
+T2 MSQ,Direct effect (pp) [95% CI],"-1.2 [-2.6, +0.3]"
+T2 MSQ,Proportion mediated (%),14
+T3 LME,Total self effect (pp),+0.9
+T3 LME,Indirect effect via XSUR (pp) [95% CI],"+0.4 [-0.8, +1.5]"
+T3 LME,Direct effect (pp) [95% CI],"+0.5 [-1.0, +2.1]"
+T3 LME,Proportion mediated (%),44
+T1 ALF,"Style distance d(w, r), logit per SD [95% CI]","0.01 [-0.04, 0.06]"
+T1 ALF,p,0.796
+T1 ALF,"β_self OR after adding d(w, r) [95% CI]","5.85 [1.05, 32.65]"
+T2 MSQ,"Style distance d(w, r), logit per SD [95% CI]","0.03 [-0.01, 0.07]"
+T2 MSQ,p,0.161
+T2 MSQ,"β_self OR after adding d(w, r) [95% CI]","0.61 [0.17, 2.23]"
+T3 LME,"Style distance d(w, r), logit per SD [95% CI]","-0.02 [-0.08, 0.03]"
+T3 LME,p,0.422
+T3 LME,"β_self OR after adding d(w, r) [95% CI]","3.66 [0.57, 23.27]"

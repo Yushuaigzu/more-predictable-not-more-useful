@@ -1,0 +1,58 @@
+row,col,value
+T1 ALF | Self (6 cells),Steps (mean),22.8
+T1 ALF | Self (6 cells),Repeated work (%),13.6
+T1 ALF | Self (6 cells),Missing-in-summary (% of failures),41.8
+T1 ALF | Self (6 cells),Misread-summary (%),13.6
+T1 ALF | Self (6 cells),Wrong-in-summary (%),7.9
+T1 ALF | Self (6 cells),Reader-planning (%),36.1
+T1 ALF | Self (6 cells),Other (%),0.6
+T1 ALF | Same family (4 cells),Steps (mean),22.3
+T1 ALF | Same family (4 cells),Repeated work (%),12.5
+T1 ALF | Same family (4 cells),Missing-in-summary (% of failures),40.9
+T1 ALF | Same family (4 cells),Misread-summary (%),13.7
+T1 ALF | Same family (4 cells),Wrong-in-summary (%),6.0
+T1 ALF | Same family (4 cells),Reader-planning (%),39.2
+T1 ALF | Same family (4 cells),Other (%),0.2
+T1 ALF | Cross family (26 cells),Steps (mean),23.0
+T1 ALF | Cross family (26 cells),Repeated work (%),12.9
+T1 ALF | Cross family (26 cells),Missing-in-summary (% of failures),37.7
+T1 ALF | Cross family (26 cells),Misread-summary (%),15.2
+T1 ALF | Cross family (26 cells),Wrong-in-summary (%),6.4
+T1 ALF | Cross family (26 cells),Reader-planning (%),40.4
+T1 ALF | Cross family (26 cells),Other (%),0.3
+T2 MSQ | Self (6 cells),Steps (mean),7.0
+T2 MSQ | Self (6 cells),Repeated work (%),10.3
+T2 MSQ | Self (6 cells),Missing-in-summary (% of failures),26.2
+T2 MSQ | Self (6 cells),Misread-summary (%),25.9
+T2 MSQ | Self (6 cells),Wrong-in-summary (%),12.3
+T2 MSQ | Self (6 cells),Reader-planning (%),10.1
+T2 MSQ | Self (6 cells),Other (%),25.6
+T2 MSQ | Same family (4 cells),Steps (mean),7.0
+T2 MSQ | Same family (4 cells),Repeated work (%),13.0
+T2 MSQ | Same family (4 cells),Missing-in-summary (% of failures),23.8
+T2 MSQ | Same family (4 cells),Misread-summary (%),24.9
+T2 MSQ | Same family (4 cells),Wrong-in-summary (%),11.6
+T2 MSQ | Same family (4 cells),Reader-planning (%),10.6
+T2 MSQ | Same family (4 cells),Other (%),29.1
+T2 MSQ | Cross family (26 cells),Steps (mean),6.8
+T2 MSQ | Cross family (26 cells),Repeated work (%),11.2
+T2 MSQ | Cross family (26 cells),Missing-in-summary (% of failures),26.2
+T2 MSQ | Cross family (26 cells),Misread-summary (%),29.5
+T2 MSQ | Cross family (26 cells),Wrong-in-summary (%),10.7
+T2 MSQ | Cross family (26 cells),Reader-planning (%),11.8
+T2 MSQ | Cross family (26 cells),Other (%),21.8
+T3 LME | Self (6 cells),Missing-in-summary (% of failures),32.6
+T3 LME | Self (6 cells),Misread-summary (%),57.5
+T3 LME | Self (6 cells),Wrong-in-summary (%),4.8
+T3 LME | Self (6 cells),Reader-planning (%),4.3
+T3 LME | Self (6 cells),Other (%),0.8
+T3 LME | Same family (4 cells),Missing-in-summary (% of failures),28.5
+T3 LME | Same family (4 cells),Misread-summary (%),61.0
+T3 LME | Same family (4 cells),Wrong-in-summary (%),5.6
+T3 LME | Same family (4 cells),Reader-planning (%),4.2
+T3 LME | Same family (4 cells),Other (%),0.7
+T3 LME | Cross family (26 cells),Missing-in-summary (% of failures),34.6
+T3 LME | Cross family (26 cells),Misread-summary (%),54.9
+T3 LME | Cross family (26 cells),Wrong-in-summary (%),5.3
+T3 LME | Cross family (26 cells),Reader-planning (%),4.4
+T3 LME | Cross family (26 cells),Other (%),0.8

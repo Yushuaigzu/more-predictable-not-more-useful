@@ -1,0 +1,40 @@
+row,col,value
+M1 Qwen3-8B,Δ_self(r) T1 ALF (pp),-4.3
+M2 Qwen3-14B,Δ_self(r) T1 ALF (pp),-2.1
+M3 Ministral-8B,Δ_self(r) T1 ALF (pp),+2.2
+M4 Mistral-NeMo-12B,Δ_self(r) T1 ALF (pp),-0.1
+M5 Llama-3.1-8B,Δ_self(r) T1 ALF (pp),+1.1
+M6 Gemma-3-12B,Δ_self(r) T1 ALF (pp),+1.0
+"Small readers, mean",Δ_self(r) T1 ALF (pp),-0.3
+"Large readers, mean",Δ_self(r) T1 ALF (pp),-0.4
+M1 Qwen3-8B,Δ_self(r) T2 MSQ (pp),-4.5
+M2 Qwen3-14B,Δ_self(r) T2 MSQ (pp),+0.4
+M3 Ministral-8B,Δ_self(r) T2 MSQ (pp),-2.6
+M4 Mistral-NeMo-12B,Δ_self(r) T2 MSQ (pp),+0.2
+M5 Llama-3.1-8B,Δ_self(r) T2 MSQ (pp),-2.5
+M6 Gemma-3-12B,Δ_self(r) T2 MSQ (pp),+0.4
+"Small readers, mean",Δ_self(r) T2 MSQ (pp),-3.2
+"Large readers, mean",Δ_self(r) T2 MSQ (pp),+0.3
+M1 Qwen3-8B,Δ_self(r) T3 LME (pp),-1.5
+M2 Qwen3-14B,Δ_self(r) T3 LME (pp),+1.7
+M3 Ministral-8B,Δ_self(r) T3 LME (pp),+1.6
+M4 Mistral-NeMo-12B,Δ_self(r) T3 LME (pp),-0.3
+M5 Llama-3.1-8B,Δ_self(r) T3 LME (pp),-1.2
+M6 Gemma-3-12B,Δ_self(r) T3 LME (pp),+4.0
+"Small readers, mean",Δ_self(r) T3 LME (pp),-0.4
+"Large readers, mean",Δ_self(r) T3 LME (pp),+1.8
+M1 Qwen3-8B,Reader strength: mean Full success (%),65.7
+M1 Qwen3-8B,Mean Δ_self(r) (pp),-3.4
+M2 Qwen3-14B,Reader strength: mean Full success (%),69.9
+M2 Qwen3-14B,Mean Δ_self(r) (pp),-0.0
+M3 Ministral-8B,Reader strength: mean Full success (%),43.9
+M3 Ministral-8B,Mean Δ_self(r) (pp),+0.4
+M4 Mistral-NeMo-12B,Reader strength: mean Full success (%),53.8
+M4 Mistral-NeMo-12B,Mean Δ_self(r) (pp),-0.1
+M5 Llama-3.1-8B,Reader strength: mean Full success (%),45.5
+M5 Llama-3.1-8B,Mean Δ_self(r) (pp),-0.9
+M6 Gemma-3-12B,Reader strength: mean Full success (%),57.6
+M6 Gemma-3-12B,Mean Δ_self(r) (pp),+1.8
+"self × reader_size, logit [95% CI] (p)",Δ_self(r) T1 ALF (pp),"0.03 [-0.27, 0.34] (p = 0.822)"
+"self × reader_size, logit [95% CI] (p)",Δ_self(r) T2 MSQ (pp),"0.28 [0.06, 0.51] (p = 0.014)"
+"self × reader_size, logit [95% CI] (p)",Δ_self(r) T3 LME (pp),"0.25 [-0.08, 0.57] (p = 0.136)"

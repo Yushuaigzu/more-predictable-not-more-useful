@@ -1,0 +1,34 @@
+row,col,value
+T1 ALF | Early cut (⅓),Instances,150
+T1 ALF | Early cut (⅓),"Mean success, all cells (%)",37.1
+T1 ALF | Early cut (⅓),Δ_self (pp) [95% CI],"+1.1 [-1.6, +4.0]"
+T1 ALF | Late cut (⅔),Instances,150
+T1 ALF | Late cut (⅔),"Mean success, all cells (%)",45.8
+T1 ALF | Late cut (⅔),Δ_self (pp) [95% CI],"-1.9 [-4.5, +0.8]"
+T2 MSQ | 3-hop,Instances,336
+T2 MSQ | 3-hop,"Mean success, all cells (%)",56.9
+T2 MSQ | 3-hop,Δ_self (pp) [95% CI],"-1.3 [-3.0, +0.3]"
+T2 MSQ | 4-hop,Instances,64
+T2 MSQ | 4-hop,"Mean success, all cells (%)",48.7
+T2 MSQ | 4-hop,Δ_self (pp) [95% CI],"-1.9 [-5.4, +1.6]"
+T3 LME | Information extraction,Instances,72
+T3 LME | Information extraction,"Mean success, all cells (%)",69.4
+T3 LME | Information extraction,Δ_self (pp) [95% CI],"-1.3 [-3.5, +0.9]"
+T3 LME | Multi-session reasoning,Instances,73
+T3 LME | Multi-session reasoning,"Mean success, all cells (%)",27.9
+T3 LME | Multi-session reasoning,Δ_self (pp) [95% CI],"+2.9 [+0.2, +5.4]"
+T3 LME | Knowledge update,Instances,43
+T3 LME | Knowledge update,"Mean success, all cells (%)",49.9
+T3 LME | Knowledge update,Δ_self (pp) [95% CI],"-0.5 [-3.2, +2.1]"
+T3 LME | Temporal reasoning,Instances,76
+T3 LME | Temporal reasoning,"Mean success, all cells (%)",20.9
+T3 LME | Temporal reasoning,Δ_self (pp) [95% CI],"+1.4 [-0.5, +3.4]"
+T3 LME | Single-session preference,Instances,18
+T3 LME | Single-session preference,"Mean success, all cells (%)",28.7
+T3 LME | Single-session preference,Δ_self (pp) [95% CI],"-0.3 [-6.1, +5.0]"
+T3 LME | Abstention,Instances,18
+T3 LME | Abstention,"Mean success, all cells (%)",99.5
+T3 LME | Abstention,Δ_self (pp) [95% CI],"+0.4 [-0.0, +1.1]"
+T1 ALF | Early cut (⅓),p (interaction with subgroup),0.167
+T2 MSQ | 3-hop,p (interaction with subgroup),0.816
+T3 LME | Information extraction,p (interaction with subgroup),0.719

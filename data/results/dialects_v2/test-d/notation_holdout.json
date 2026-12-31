@@ -1,0 +1,56 @@
+{
+ "split": "test-d",
+ "score_sha256": "6ea62c6978a65fe87dee7474fdd9c944a1b1dcce4ccc9ca5ec241719c64d0c2e",
+ "models": {
+  "M1": {
+   "n": 240,
+   "valid": 229,
+   "unseen": 3,
+   "credit": 178.5,
+   "accuracy": 0.7794759825327511
+  },
+  "M2": {
+   "n": 240,
+   "valid": 239,
+   "unseen": 15,
+   "credit": 215.49999999999997,
+   "accuracy": 0.9016736401673638
+  },
+  "M3": {
+   "n": 240,
+   "valid": 217,
+   "unseen": 0,
+   "credit": 207.0,
+   "accuracy": 0.9539170506912442
+  },
+  "M4": {
+   "n": 240,
+   "valid": 217,
+   "unseen": 5,
+   "credit": 209.83333333333334,
+   "accuracy": 0.966973886328725
+  },
+  "M5": {
+   "n": 240,
+   "valid": 98,
+   "unseen": 0,
+   "credit": 81.0,
+   "accuracy": 0.826530612244898
+  },
+  "M6": {
+   "n": 240,
+   "valid": 238,
+   "unseen": 0,
+   "credit": 108.0,
+   "accuracy": 0.453781512605042
+  }
+ },
+ "total": {
+  "n": 1440,
+  "valid": 1238,
+  "unseen": 23,
+  "credit": 999.8333333333333,
+  "accuracy": 0.807619816908993,
+  "accuracy_author_balanced": 0.8137254474283374
+ }
+}

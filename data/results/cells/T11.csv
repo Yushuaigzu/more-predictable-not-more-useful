@@ -1,0 +1,57 @@
+row,col,value
+M1,M1,37.9
+M1,M2,41.1
+M1,M3,47.1
+M1,M4,45.6
+M1,M5,40.4
+M1,M6,39.1
+M1,Row mean (writer quality),41.9
+M2,M1,40.5
+M2,M2,43.9
+M2,M3,49.8
+M2,M4,46.8
+M2,M5,44.4
+M2,M6,42.9
+M2,Row mean (writer quality),44.7
+M3,M1,41.9
+M3,M2,44.2
+M3,M3,49.8
+M3,M4,45.3
+M3,M5,45.9
+M3,M6,42.2
+M3,Row mean (writer quality),44.9
+M4,M1,43.6
+M4,M2,45.9
+M4,M3,53.9
+M4,M4,51.3
+M4,M5,48.7
+M4,M6,49.5
+M4,Row mean (writer quality),48.8
+M5,M1,46.3
+M5,M2,51.6
+M5,M3,55.3
+M5,M4,53.4
+M5,M5,49.4
+M5,M6,50.4
+M5,Row mean (writer quality),51.1
+M6,M1,44.3
+M6,M2,51.4
+M6,M3,54.8
+M6,M4,53.9
+M6,M5,50.6
+M6,M6,49.8
+M6,Row mean (writer quality),50.8
+Column mean (reader skill),M1,42.4
+Δ_self(r): diagonal minus additive prediction (pp),M1,+0.6
+Column mean (reader skill),M2,46.3
+Δ_self(r): diagonal minus additive prediction (pp),M2,-0.3
+Column mean (reader skill),M3,51.8
+Δ_self(r): diagonal minus additive prediction (pp),M3,+0.0
+Column mean (reader skill),M4,49.4
+Δ_self(r): diagonal minus additive prediction (pp),M4,+0.0
+Column mean (reader skill),M5,46.6
+Δ_self(r): diagonal minus additive prediction (pp),M5,-1.2
+Column mean (reader skill),M6,45.6
+Δ_self(r): diagonal minus additive prediction (pp),M6,+0.4
+Column mean (reader skill),Row mean (writer quality),47.0
+Δ_self(r): diagonal minus additive prediction (pp),Row mean (writer quality),Δ_self = -0.1

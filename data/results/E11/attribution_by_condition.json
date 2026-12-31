@@ -1,0 +1,11 @@
+{
+ "alfworld|default|-|S|words|t0.0": 0.9522222222222222,
+ "alfworld|default|P1|S|words|t0.0": 0.6366666666666667,
+ "alfworld|default|P2|S|words|t0.0": 0.5311111111111111,
+ "musique|default|-|S|words|t0.0": 0.7420833333333333,
+ "musique|default|P1|S|words|t0.0": 0.4677777777777778,
+ "musique|default|P2|S|words|t0.0": 0.3233333333333333,
+ "longmemeval|default|-|S|words|t0.0": 0.8272222222222222,
+ "longmemeval|default|P1|S|words|t0.0": 0.39,
+ "longmemeval|default|P2|S|words|t0.0": 0.47555555555555556
+}

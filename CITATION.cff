@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper."
-title: "More Predictable, Not More Useful: Do Language Models Benefit from Their Own Notes?"
+title: "More Predictable, Not More Useful: Language Models Do Not Read Their Own Notes Better"
 type: software
 authors:
   - name: "Anonymous authors"
-version: "1.0"
+version: "1.1"

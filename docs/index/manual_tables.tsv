@@ -1,0 +1,29 @@
+﻿table	page	manuscript_line	row	display	evidence
+Table 5	11	appendix.tex:25	M1	Qwen/Qwen3-8B | Qwen | b968826d	code/idiolects/configs/models.yaml L9 · b968826d9c46dd6066d109eabc6255188de91218
+Table 5	11	appendix.tex:26	M2	Qwen/Qwen3-14B | Qwen | 40c06982	code/idiolects/configs/models.yaml L10 · 40c069824f4251a91eefaf281ebe4c544efd3e18
+Table 5	11	appendix.tex:27	M3	mistralai/Ministral-8B-Instruct-2410 | Mistral | 2f494a19	code/idiolects/configs/models.yaml L11 · 2f494a194c5b980dfb9772cb92d26cbb671fce5a
+Table 5	11	appendix.tex:28	M4	mistralai/Mistral-Nemo-Instruct-2407 | Mistral | 04d8a905	code/idiolects/configs/models.yaml L12 · 04d8a90549d23fc6bd7f642064003592df51e9b3
+Table 5	11	appendix.tex:29	M5	meta-llama/Llama-3.1-8B-Instruct | Llama | 0e9e39f2	code/idiolects/configs/models.yaml L13 · 0e9e39f249a16976918f6564b8830bc894c89659
+Table 5	11	appendix.tex:30	M6	google/gemma-3-12b-it | Gemma | 96b6f1ec	code/idiolects/configs/models.yaml L14 · 96b6f1eccf38110c56df3a15bffe176da04bfd80
+Table 5	11	appendix.tex:32	Source	microsoft/phi-4 | Phi | 2db69c1c	code/idiolects/configs/models.yaml L17 · 2db69c1c3e91a05d2c64a3185acfbaf36f744e25
+Table 5	11	appendix.tex:33	Judge	openai/gpt-oss-20b | GPT-OSS | 6cee5e81	code/idiolects/configs/models.yaml L19 · 6cee5e81ee83917806bbde320786a8fb61efebee
+Table 74	32	appendix.tex:1595	Handoff primary	One-sided mixed logistic self coefficient per task, Holm-corrected, then ±2-point TOST | Pre-specified, 12-06	code/docs/prereg_v1.md L181,182 · 2026-12-06
+Table 74	32	appendix.tex:1596	Handoff intervals	Bootstrap over episodes or linked questions (the plan resampled single items) | Changed after plan	code/docs/prereg_v1.md L181,182 · 2026-12-06
+Table 74	32	appendix.tex:1597	Graph primary	Two-sided t test of the accuracy self-effect for controlled notes, then ±2-point TOST | Pre-specified, 12-12	code/docs/dialects_v2/PLAN_D.md L3 · 2026-12-12
+Table 74	32	appendix.tex:1598	Graph secondary	Hidden link, 5 vs. 50 words, updated vs. fresh notes, authorship labels (one Holm family) | Pre-specified, 12-12	code/docs/dialects_v2/PLAN_D.md L3 · 2026-12-12
+Table 74	32	appendix.tex:1599	Graph prediction (A1)	Two-sided t test of the predictability self-effect for controlled notes under N | Planned before scoring, 12-16	docs/PLAN_v1_frozen.md L3 · 2026-12-16
+Table 74	32	appendix.tex:1600	Other A1--A4	Other contexts (A2), free-note likelihoods, second judge (A3), human check (A4) | Specified 12-16, exploratory	docs/PLAN_v1_frozen.md L3 · 2026-12-16
+Table 74	32	appendix.tex:1601	Ordering, notation	Separate graph samples; rules fixed before model calls, after earlier graph results were known | Exploratory, 12-12	code/docs/dialects_v2/ORDER.md L3 · 2026-12-12 | code/docs/dialects_v2/NOTATION.md L3 · 2026-12-12
+Table 74	32	appendix.tex:1602	Post hoc	Swap decomposition, writer ranking, shared-writer policy, selection by predictability, checks in Appendices~E--F | Exploratory	appendix.tex · app:checks / app:graphs
+Table 75	32	appendix.tex:1636	How were models, prompts, and data set up?	Setup, intervals, hardware | A	app:setup · A · p.10
+Table 75	32	appendix.tex:1637	How is the self-effect decomposed into swaps?	Weights and pair tables | B	app:weights · B · p.12
+Table 75	32	appendix.tex:1638	Do writers leave an idiolect, and what predicts it?	Identification, attribution | C	app:attribution · C · p.12
+Table 75	32	appendix.tex:1639	What are the detailed handoff results?	Further results, budgets, readers | D	app:handoffs · D · p.12
+Table 75	32	appendix.tex:1640	Are there alternative explanations?	Checks, failures, content experiment | E	app:checks · E · p.13
+Table 75	32	appendix.tex:1641	How do graph conditions behave?	Graph experiments, order, notation | F	app:graphs · F · p.16
+Table 75	32	appendix.tex:1642	How do scoring contexts change prediction?	A1--A3, contexts, second judge | G	app:prediction · G · p.21
+Table 75	32	appendix.tex:1643	What did human annotators find?	A4 sample, judges, writer success | H	app:human · H · p.24
+Table 75	32	appendix.tex:1644	How is a shared writer chosen?	Policy selection and reselection | J	app:policy · J · p.29
+Table 75	32	appendix.tex:1645	What exact prompts were used?	Templates; full text in release | I	app:prompts · I · p.25
+Table 75	32	appendix.tex:1646	Which analyses were pre-specified?	Plan table and dates | K	app:prespec · K · p.29
+Table 75	32	appendix.tex:1647	Responsible NLP checklist	Risks, annotators, data, AI use | L	app:checklist · L · p.29

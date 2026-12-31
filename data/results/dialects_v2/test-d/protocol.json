@@ -1,0 +1,111 @@
+{
+ "design": {
+  "n": 240,
+  "balanced": {
+   "D": 60,
+   "A": 60,
+   "B": 60,
+   "C": 60
+  },
+  "sha256": "56f1fdd71ef707c1701375965e4baf1cdb8145c2c6eb16a362990fad811f6aa9"
+ },
+ "seed": 316227,
+ "split": "test-d",
+ "inputs": {
+  "PLAN.md": "e488eccadddd4e5c62b275c13c83cdd0be58032a324d46da8e2905d3418be8f1",
+  "design.py": "eba4e907f8ac49c92b26345da0790f687d27477d92bc9e02004a11c7d2b0ddd8",
+  "worker.py": "35ca1c422f0eecbccc56bc705a0a3da4d994d2981e49b949a8211d84d0f0e44f",
+  "models.yaml": "43ee9ed7db1684f49275a0bd55de79fe358ecf1ae859515d276c382b32aa2bf5",
+  "llm.py": "6e8753ddb300a9f6e5c90b8269e66b21e6e37b3c9046256ef450b0cbcc405794",
+  "phase_b.py": "4f3749316491301418e152a1260e7da345dbccea5db1a03a23d28c213bb5567f",
+  "phase_c.py": "0a32df2e2a634414456492f9c4d8b6b27ab39d56b2e4bc4e67033637c121912e",
+  "routing.py": "d5eda99a8be28984588c420e5f8ab6d7e45f5fdb836206cd026d6a128fd773ce",
+  "panel_worker.py": "3801806b98f188a8b14dbd4d1accf538cfe561d4b82328f3a5dd07e62d54c37a",
+  "queue.py": "3f05cc32af178b22ab43ab98637138458b3d3cda3a48674e53cd60942f9aaffa",
+  "phase_d.py": "24dfa5077853f9b4b7dea2071de272d93a25b4119e3153e111c5cd6b42388edf",
+  "PLAN_B.md": "1ff0efbcb67cfbbf096085fa5066bf2de53cebfd31e6a3e94ac36f8c030646dc",
+  "PLAN_C.md": "702a30153460aefbbb3d278161e43a43358d3134c5bfbcc613eadacfb2d62fd5",
+  "BRIDGE.md": "5bb52485e516958ad0cc85b5babc0a1a438eba9ddae608503d6286e6f46e5d84",
+  "CHECKS.md": "e42de0616c435738360ff4623785ad23b884c8b29f5ee8a72b39ec83bdb91eeb",
+  "PLAN_D.md": "6546beda74b7fd1462104bb2f91a0b741c9172689210b6cddd449dffd44577b1"
+ },
+ "models": [
+  "M1",
+  "M2",
+  "M3",
+  "M4",
+  "M5",
+  "M6"
+ ],
+ "conditions": [
+  "explicit",
+  "implicit",
+  "own_label",
+  "other_label",
+  "b50",
+  "b30",
+  "b20",
+  "b10",
+  "b5",
+  "turn3",
+  "turn5",
+  "fresh5"
+ ],
+ "baselines": [
+  "none",
+  "table"
+ ],
+ "temperature": 0,
+ "reader_tokens": {
+  "M1": [
+   32,
+   33,
+   34,
+   35
+  ],
+  "M2": [
+   32,
+   33,
+   34,
+   35
+  ],
+  "M3": [
+   1065,
+   1066,
+   1067,
+   1068
+  ],
+  "M4": [
+   1065,
+   1066,
+   1067,
+   1068
+  ],
+  "M5": [
+   32,
+   33,
+   34,
+   35
+  ],
+  "M6": [
+   236776,
+   236799,
+   236780,
+   236796
+  ]
+ },
+ "reader_max_tokens": 1,
+ "repeat_pairs_per_stage": 50,
+ "method": "two_one",
+ "starts": 4,
+ "bridge": {
+  "selected": "two_one",
+  "receipt": {
+   "protocol": "fc238e403efc25cb4a07088db8d40b8bdadb958982588ffa3e29d871af227328",
+   "verified": "6666f0057d35f842a203502d98e708259d22dea8283a0d43db7c85aabf8fcf8a",
+   "score": "b8f0622ae30e46635a2da15fa5af7dc1e6565c92ccf8ba0e8bb3eeeaf4d35ddb"
+  }
+ },
+ "lookups_per_reader_world": 736,
+ "protocol": "37a9c14257d39e9c45f91c37d4e4967e81828838cc663e51c8d49013621ca0e0"
+}

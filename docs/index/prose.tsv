@@ -1,0 +1,195 @@
+﻿manuscript_line	display	metric	source	field_or_operation	numerical_input
+main.tex:38	982	交接样本总数	data/results/paper/analysis.json	legacy.pooled.n	982
+main.tex:39	720	6 位模型一一分配	data/results/paper/analysis.json	6!，legacy.pooled.standardized_rank 同为第 1	720
+main.tex:80	483rd--487th	成功率并列排名	data/results/paper/analysis.json	legacy.pooled.success_rank	[483, 487]
+main.tex:40	-0.49 [-1.41, +0.36]	合并自读成功率差，百分点	data/results/paper/analysis.json	legacy.pooled.clustered.success × 100	[-0.48745058104713423, -1.4067946000423726, 0.35747996068485727]
+main.tex:244	+0.159 [+0.150, +0.168]	N 自读的可预测性增益，SD	code/analysis/A2_contexts.csv	full / pooled / N / pred_sd	[0.15897622522605007, 0.15022358062954594, 0.1676060312350541]
+main.tex:245	+0.389 [+0.380, +0.399]	R 自读的可预测性增益，SD	code/analysis/A2_contexts.csv	matched / pooled / R / pred_sd	[0.3894346488603745, 0.37963528862277796, 0.39906287756623154]
+main.tex:245	+0.819 [+0.801, +0.838]	H1 自读的可预测性增益，SD	code/analysis/A2_contexts.csv	matched / pooled / H1 / pred_sd	[0.8190698244007204, 0.8005115770821857, 0.8382745563948385]
+main.tex:245	+1.737 [+1.712, +1.762]	H2 自读的可预测性增益，SD	code/analysis/A2_contexts.csv	matched / pooled / H2 / pred_sd	[1.7365031336882943, 1.7116389535108476, 1.7622449653261962]
+main.tex:288	-1.93 [-3.36, -0.53]	N 选择最可预测笔记，百分点	code/analysis/A2_contexts.csv	matched / pooled / N / pick_minus_own_pp	[-1.9336071184120462, -3.364074995216468, -0.5293052837573414]
+main.tex:288	-2.24 [-3.62, -0.99]	R 选择最可预测笔记，百分点	code/analysis/A2_contexts.csv	matched / pooled / R / pick_minus_own_pp	[-2.2416153319644074, -3.620322175934945, -0.9850785951260964]
+main.tex:288	-1.97 [-3.23, -0.71]	H1 选择最可预测笔记，百分点	code/analysis/A2_contexts.csv	matched / pooled / H1 / pick_minus_own_pp	[-1.9678302532511978, -3.2328949750501366, -0.7114526872029067]
+main.tex:288	-0.07 [-0.37, +0.22]	H2 选择最可预测笔记，百分点	code/analysis/A2_contexts.csv	matched / pooled / H2 / pick_minus_own_pp	[-0.0684462696783025, -0.3664921465968585, 0.21561026038637962]
+main.tex:246	+0.109	同家族增益，SD	results/replication/additional.json	family_sd	0.10910175625699052
+main.tex:246	+0.050 [+0.044, +0.056]	相对同家族差异，SD	results/replication/additional.json	self_minus_family_sd	[0.04987446896905945, 0.04363144351154979, 0.05617679319255572]
+main.tex:284	-0.96 [-2.14, +0.21]	不含 LongMemEval-O，百分点	results/replication/additional.json	no_memory_self_pp	[-0.9642857142857687, -2.140491766324527, 0.20740383782373306]
+main.tex:421	0.79	不含 LongMemEval-O，作者差距	results/replication/additional.json	no_memory_gap_pp	0.7857142857142858
+main.tex:289	44.58	按 R 选择	results/replication/additional.json	shuffle_R.selected_pct	44.57563312799452
+main.tex:289	44.60	固定作者选择频率后的期望	results/replication/additional.json	shuffle_R.expected_pct	44.59782591499007
+main.tex:293	+21.57	J1 作者差，百分点	code/analysis/A3_judges.csv	J1 / longmemeval / gemma_minus_llama_pp	21.572104018912533
+main.tex:293	+23.52	J2 作者差，百分点	code/analysis/A3_judges.csv	J2 / longmemeval / gemma_minus_llama_pp	23.522458628841605
+main.tex:295	95.24	评审模型一致率	code/analysis/A3_agreement.csv	E4 / agreement_pct	95.24231678487007
+main.tex:295	0.903	评审模型 κ	code/analysis/A3_agreement.csv	E4 / kappa	0.9025035008672754
+appendix.tex:1301	444	仅 J2 接受	code/analysis/A3_agreement.csv	E4 / only_J2	444.0
+main.tex:296	300	人工样本行	results/human_check/summary.json	checks.rows	300
+main.tex:456	290	人工唯一样本	results/human_check/summary.json	checks.items	290
+main.tex:456	22	人工分歧	results/human_check/summary.json	initial_agreement.disagree	22
+main.tex:293	+21.45 [+3.89, +37.67]	人工校正后 M6 减 M5，百分点	results/human_check/summary.json	contrast	[21.451930654058316, 3.889494463569882, 37.66607883665652]
+main.tex:301	+0.67	受控图任务，百分点	data/results/paper/analysis.json	graph.primary.estimate × 100	0.6709558823528803
+main.tex:301	[-0.09, +1.43]	受控图任务 95% 区间	data/results/paper/analysis.json	graph.primary.ci95 × 100	[-0.08941899784685493, 1.4313307625526157]
+main.tex:301	.083	受控图任务 p	data/results/paper/analysis.json	graph.primary.p	0.08344983788417844
+main.tex:408	12 of 13	同一作者占优的模型对	data/results/paper/analysis.json	posthoc.swaps.b50.same_winner / pairs	[12, 13]
+main.tex:42	33	相邻排列相对打乱顺序，百分点	data/results/paper/analysis.json	order.differences.adjacent_shuffled × 100，另核 4 个正确数 / 5760	[33.05555555555556, 29.857598405677322, 36.2535127054338]
+main.tex:410	+2.80	无身份项的模型预测	results/replication/additional.json	graph.b50.predicted_pp	2.7954752900847786
+main.tex:410	+2.71	50 词的观测值	results/replication/additional.json	graph.b50.observed_pp	2.7060355392156716
+main.tex:410	7.53	自读单元格 RMSE	results/replication/additional.json	graph.b50.rmse_pp	7.528017903787609
+appendix.tex:766	-1.43	b30 观测减预测	results/replication/additional.json	graph.b30.residual_pp	-1.432030111200171
+appendix.tex:766	-2.87	b20 观测减预测	results/replication/additional.json	graph.b20.residual_pp	-2.866227330031046
+appendix.tex:766	-0.10	b10 观测减预测	results/replication/additional.json	graph.b10.residual_pp	-0.09950301339654732
+appendix.tex:766	-0.10	b5 观测减预测	results/replication/additional.json	graph.b5.residual_pp	-0.0971118950858016
+appendix.tex:771	+1.12	每一步正确，受控图任务	results/replication/additional.json	graph.controlled_path.estimate_pp	1.1228553921568045
+appendix.tex:771	[+0.35, +1.89]	每一步正确，ci95_pp	results/replication/additional.json	graph.controlled_path.ci95_pp	[0.35137101715680413, 1.8872549019607254]
+appendix.tex:771	[+0.48, +1.77]	每一步正确，ci90_pp	results/replication/additional.json	graph.controlled_path.ci90_pp	[0.47702205882347104, 1.7708333333332755]
+appendix.tex:771	+2.59	每一步正确，50 词	results/replication/additional.json	graph.b50_path.estimate_pp	2.591911764705829
+appendix.tex:64	23	截断笔记数	results/replication/additional.json	truncated_notes	23
+appendix.tex:783	308	MuSiQue 训练集 n	results/replication/additional.json	msq_train.n	308
+appendix.tex:782	47.0	MuSiQue 训练集 no_note_pct	results/replication/additional.json	msq_train.no_note_pct	46.96969696969697
+appendix.tex:783	-2.24 [-3.95, -0.70]	MuSiQue 训练集 self_pp	results/replication/additional.json	msq_train.self_pp	[-2.2393048128342863, -3.952791690236789, -0.6959338777370903]
+appendix.tex:783	92	MuSiQue 开发集 n	results/replication/additional.json	msq_dev.n	92
+appendix.tex:782	46.4	MuSiQue 开发集 no_note_pct	results/replication/additional.json	msq_dev.no_note_pct	46.3768115942029
+appendix.tex:783	+1.34 [-1.06, +3.61]	MuSiQue 开发集 self_pp	results/replication/additional.json	msq_dev.self_pp	[1.342710997442398, -1.0554038711073273, 3.609935135670371]
+appendix.tex:783	.198	MuSiQue 交互项 p	results/replication/additional.json	msq_interaction_p	0.198034611733141
+appendix.tex:779	193	短答案 n	results/replication/additional.json	string_match.n	193
+appendix.tex:779	88	短答案 agreement_pct	results/replication/additional.json	string_match.agreement_pct	88.09729418537708
+appendix.tex:780	-0.98	短答案 self_pp	results/replication/additional.json	string_match.self_pp	-0.9829320329168432
+appendix.tex:780	+0.67	短答案 judge_pp	results/replication/additional.json	string_match.judge_pp	0.6743370923498415
+appendix.tex:779	35.9	短答案 M5	results/replication/additional.json	string_match.writer_pct[4]	35.92400690846287
+appendix.tex:779	54.2	短答案 M6	results/replication/additional.json	string_match.writer_pct[5]	54.2314335060449
+main.tex:424	70.1	统一作者准确率	data/results/paper/analysis.json	posthoc.policy.b50.scores.common × 100	70.08680555555557
+main.tex:424	53.9	自读准确率	data/results/paper/analysis.json	posthoc.policy.b50.scores.self × 100	53.940972222222214
+appendix.tex:76	66	解析中止数	results/measurements.tsv	R10.L529.3	66.0
+appendix.tex:77	.672	剔除解析中止后 p	results/measurements.tsv	R10.L529.7	0.672
+appendix.tex:263	100	拒答题，无笔记	results/measurements.tsv	R09.L469.3	100.0
+appendix.tex:263	92.6	拒答题，完整上下文	results/measurements.tsv	R09.L469.4	92.5925925925926
+appendix.tex:263	99.5	拒答题，有笔记	results/measurements.tsv	R14.L719.2	99.53703703703705
+appendix.tex:478	97.8	固定字段日期比例	results/measurements.tsv	R18.L886.3	97.78554778554779
+appendix.tex:478	23.5	默认日期比例	results/measurements.tsv	R18.L884.3	23.543123543123542
+main.tex:214	70	受控笔记至少一项并列	results/measurements.tsv	R28.L1185.4	70.27777777777777
+main.tex:215	79.7	受控笔记作者识别率	results/measurements.tsv	R28.L1185.9	79.72222222222223
+main.tex:324	11.9	标签干预后换答	results/measurements.tsv	R32.L1331.3	11.875
+appendix.tex:1083	80.8	正式样本记法识别率	results/measurements.tsv	R38.L1558.5	80.7619816908993
+appendix.tex:717	95	猜测错误或缺失的题数	results/measurements.tsv	R21.L987.1	95.0
+appendix.tex:717	11	猜测正确的题数	results/measurements.tsv	R21.L986.1	11.0
+appendix.tex:411	1.00 [0.86, 1.16]	ALF 交叉随机效应 OR	results/measurements.tsv	R10.L525.1–3	[0.9952592293776954, 0.8569839082933229, 1.1558454296232223]
+appendix.tex:411	0.89 [0.79, 1.01]	MSQ 交叉随机效应 OR	results/measurements.tsv	R10.L526.1–3	[0.8937522514511721, 0.7910600140479834, 1.009775583127359]
+appendix.tex:411	1.16 [0.91, 1.48]	LME 交叉随机效应 OR	results/measurements.tsv	R10.L527.1–3	[1.161937148456317, 0.9145647875980008, 1.4762190227208223]
+appendix.tex:538	0.03 [-0.27, 0.34]	ALF 与读者大小的交互	results/measurements.tsv	R14.L693.3–5	[0.03, -0.27, 0.34]
+appendix.tex:538	0.28 [0.06, 0.51]	MSQ 与读者大小的交互	results/measurements.tsv	R14.L694.3–5	[0.28, 0.06, 0.51]
+appendix.tex:538	0.25 [-0.08, 0.57]	LME 与读者大小的交互	results/measurements.tsv	R14.L695.3–5	[0.25, -0.08, 0.57]
+appendix.tex:717	-7.7	错误或缺失的猜测，点估计	results/measurements.tsv	R21.L987.2–4	[-7.719298245614034, -12.456140350877192, -2.982456140350876]
+appendix.tex:717	+6.1	猜测正确，点估计	results/measurements.tsv	R21.L986.2–4	[6.06060606060606, -1.5151515151515156, 15.151515151515154]
+appendix.tex:718	-2.6	M1 和其他读者之差，点估计	results/measurements.tsv	R21.L988.2–4	[-2.641509433962264, -12.64622641509434, 8.11320754716981]
+appendix.tex:1082	24.0 points [22.4, 25.7]	保留原分组与统一分层	results/measurements.tsv	R38.L1569.1–3	[24.033564814814817, 22.405580125681627, 25.661549503948006]
+main.tex:350	7.7	相邻相对打乱的最小增益	data/results/paper/analysis.json	order.by_reader	[40.0, 36.770833333333336, 24.375, 41.25, 7.708333333333332, 48.229166666666664]
+main.tex:350	48.2	相邻相对打乱的最大增益	data/results/paper/analysis.json	order.by_reader	[40.0, 36.770833333333336, 24.375, 41.25, 7.708333333333332, 48.229166666666664]
+appendix.tex:1080	130	可提取记法数	data/results/paper/analysis.json	notation.retained 求和	[22, 24, 24, 24, 12, 24]
+appendix.tex:785	253	没有并列的模型对数	results/replication/additional.json	graph.clear_votes.pairs	253
+appendix.tex:785	8	没有并列的模型对权重百分比	results/replication/additional.json	graph.clear_votes.weight × 100	0.08026960784313739
+appendix.tex:96	.052	alfworld 簇稳健 TOST p	results/replication/cluster_tost.csv	cluster_tost.py / alfworld	0.052128260982129804
+appendix.tex:96	.206	musique 簇稳健 TOST p	results/replication/cluster_tost.csv	cluster_tost.py / musique	0.20605928240782614
+appendix.tex:96	.016	longmemeval 簇稳健 TOST p	results/replication/cluster_tost.csv	cluster_tost.py / longmemeval	0.0159342100148925
+appendix.tex:1218	-0.273	b50 / R 条件的相关系数	code/analysis/A1_graphs.csv	r_delta_pred_accuracy	-0.27321062516067424
+appendix.tex:1218	+0.358	b10 / N 条件的相关系数	code/analysis/A1_graphs.csv	r_delta_pred_accuracy	0.35785285418222496
+appendix.tex:1227	+0.389 [+0.379, +0.399]	A2 matched_clean / R	code/analysis/A2_contexts.csv	pooled / matched_clean / R / pred_sd	[0.3890982024275129, 0.37890528309481364, 0.3989216561422851]
+appendix.tex:1227	+0.820 [+0.802, +0.841]	A2 matched_clean / H1	code/analysis/A2_contexts.csv	pooled / matched_clean / H1 / pred_sd	[0.8203247976865695, 0.8016693490444771, 0.8407924923033548]
+appendix.tex:1229	+0.159 [+0.150, +0.168]	A2 full / N	code/analysis/A2_contexts.csv	pooled / full / N / pred_sd	[0.15897622522605007, 0.15022358062954594, 0.1676060312350541]
+appendix.tex:1229	+0.389 [+0.380, +0.399]	A2 full / R	code/analysis/A2_contexts.csv	pooled / full / R / pred_sd	[0.389492005065853, 0.380237861056324, 0.39879395048002675]
+appendix.tex:1228	3c422811	A2 冻结方案 SHA-256	docs/PLAN_v1_frozen.md	SHA-256 前八位	"""3c422811931ef4edbf7579579842b11872a46014952ed93602b2797b5881f1d0"""
+appendix.tex:1302	648	E4_type_single-session-preference n_answers	code/analysis/A3_agreement.csv	E4_type_single-session-preference / n_answers	648
+appendix.tex:1302	72.22	E4_type_single-session-preference agreement_pct	code/analysis/A3_agreement.csv	E4_type_single-session-preference / agreement_pct	72.2222222222222
+appendix.tex:1302	0.464	E4_type_single-session-preference kappa	code/analysis/A3_agreement.csv	E4_type_single-session-preference / kappa	0.4641675854465265
+appendix.tex:1303	13,536	E3+E4 n_answers	code/analysis/A3_agreement.csv	E3+E4 / n_answers	13536
+appendix.tex:1303	95.90	E3+E4 agreement_pct	code/analysis/A3_agreement.csv	E3+E4 / agreement_pct	95.89982269503544
+appendix.tex:1303	0.914	E3+E4 kappa	code/analysis/A3_agreement.csv	E3+E4 / kappa	0.9140327607631037
+appendix.tex:1311	4,022	A3 both_yes	code/analysis/A3_agreement.csv	E4 / both_yes	4022
+appendix.tex:1311	5,647	A3 both_no	code/analysis/A3_agreement.csv	E4 / both_no	5647
+appendix.tex:1301	39	A3 only_J1	code/analysis/A3_agreement.csv	E4 / only_J1	39
+appendix.tex:1299	13,536	第二评审模型，总数	data/scores/A3_labels.jsonl.gz	A3_labels + A3_agreement / 总数	13536
+appendix.tex:1299	10,152	第二评审模型，主条件	data/scores/A3_labels.jsonl.gz	A3_labels + A3_agreement / 主条件	10152
+appendix.tex:1299	3,384	第二评审模型，对照	data/scores/A3_labels.jsonl.gz	A3_labels + A3_agreement / 对照	3384
+appendix.tex:1299	10,688	第二评审模型，独立问答对	data/scores/A3_labels.jsonl.gz	A3_labels + A3_agreement / 独立问答对	10688
+appendix.tex:1298	077b5c2f	第二评审模型版本	data/scores/A3_gate.json	revision	"""077b5c2f5c43bd3239fd605a0600229e8facbd4a"""
+appendix.tex:1300	observed 100	第二评审模型门槛 gold_yes	data/scores/A3_gate.json	gold_yes	100
+appendix.tex:1300	observed 99	第二评审模型门槛 swapped_no	data/scores/A3_gate.json	swapped_no	99
+appendix.tex:1300	observed 200	第二评审模型门槛 repeat_matches	data/scores/A3_gate.json	repeat_matches	200
+appendix.tex:1304	1.028 [0.888, 1.190]	第二评审模型 OR	code/analysis/mixed_J2.csv	longmemeval / odds_ratio, low, high	[1.02804014185497, 0.888184798158771, 1.18991738594952]
+appendix.tex:1304	1.000	第二评审模型 Holm p	code/analysis/mixed_J2.csv	longmemeval / holm	"""1"""
+appendix.tex:1314	10,152	人工复核 total_weight	results/human_check/summary.json	checks.total_weight	10152
+appendix.tex:1311	18	人工复核 strata	results/human_check/summary.json	checks.strata	18
+appendix.tex:1313	178	人工复核 questions	results/human_check/summary.json	checks.questions	178
+appendix.tex:1326	269	人工复核 question_clusters	results/human_check/summary.json	checks.question_clusters	269
+appendix.tex:1318	268	人工复核 agree	results/human_check/summary.json	initial_agreement.agree	268
+appendix.tex:1319	10	人工复核 correct	results/human_check/summary.json	adjudication.correct	10
+appendix.tex:1319	12	人工复核 incorrect	results/human_check/summary.json	adjudication.incorrect	12
+appendix.tex:1320	213	人工复核 positive_rows	results/human_check/summary.json	checks.positive_rows	213
+appendix.tex:1320	87	人工复核 negative_rows	results/human_check/summary.json	checks.negative_rows	87
+appendix.tex:1326	100,000	人工复核 repetitions	results/human_check/summary.json	bootstrap.repetitions	100000
+appendix.tex:1318	0.8182 [0.7411, 0.8865]	人工初始 κ	results/human_check/summary.json	initial_agreement.kappa, lo, hi	[0.8181714546283629, 0.7410868400690436, 0.8865224439599754]
+appendix.tex:1318	92.41	人工初始一致率	results/human_check/summary.json	initial_agreement.observed × 100	0.9241379310344827
+appendix.tex:1325	1	judge1 fp_rows	results/human_check/summary.json	judge_metrics / overall / judge1 / fp_rows	1
+appendix.tex:1325	118	judge1 fn_rows	results/human_check/summary.json	judge_metrics / overall / judge1 / fn_rows	118
+appendix.tex:1326	57.2	judge1 负样本有效数	results/human_check/summary.json	judge_metrics / overall / negative_effective_n	57.155073623583334
+appendix.tex:1325	12	judge2 fp_rows	results/human_check/summary.json	judge_metrics / overall / judge2 / fp_rows	12
+appendix.tex:1325	21	judge2 fn_rows	results/human_check/summary.json	judge_metrics / overall / judge2 / fn_rows	21
+appendix.tex:1326	57.2	judge2 负样本有效数	results/human_check/summary.json	judge_metrics / overall / negative_effective_n	57.155073623583334
+appendix.tex:1327	53.42	人工校正成功率 overall	results/human_check/summary.json	writer_success / overall	53.422970843183606
+appendix.tex:1345	48.83	人工校正成功率 M5	results/human_check/summary.json	writer_success / M5	48.829787234042556
+appendix.tex:1345	70.28	人工校正成功率 M6	results/human_check/summary.json	writer_success / M6	70.28171788810087
+main.tex:410	-0.09 [-1.31, +1.00]	50 词无身份项残差	results/replication/intervals.json	graph.b50.residual_pp	[-0.0894397508691067, -1.3051029884673684, 0.9962767486972204]
+appendix.tex:766	-0.09 [-1.31, +1.00]	50 词无身份项残差	results/replication/intervals.json	graph.b50.residual_pp	[-0.0894397508691067, -1.3051029884673684, 0.9962767486972204]
+appendix.tex:769	+0.12 [-0.04, +0.23]	50 词猜测校正 logit	results/replication/intervals.json	graph.b50.adjusted_logit	[0.1208417909967947, -0.03675733541774624, 0.22622769055552033]
+appendix.tex:785	+0.02 [-2.16, +2.37]	无并列投票子集	results/replication/intervals.json	graph.clear_votes.pp	[0.01908396946565166, -2.161549833730705, 2.3712736770367893]
+appendix.tex:1230	-0.02 points [-1.07, +1.04]	R 任务和读者内置换	results/replication/intervals.json	shuffle_R.diff_pp	[-0.022192786995542422, -1.0668573986028715, 1.0428538176548976]
+main.tex:189	35,352	交接评价总数	code/analysis/derived.npz	success.size	35352
+main.tex:223	34,560	每个图任务条件的终点评价数	data/baseline/project/final_prep_2026-12-14/review_recompute/test-d.npz	explicit.size	34560
+main.tex:247	720	作者一一分配	code/analysis/derived.npz	6!	720
+main.tex:240	16.7%	六人面板机会基线	code/analysis/derived.npz	100 / 6	16.666666666666668
+main.tex:329	0.97, 0.93, 1.06	控制事实保留后的三个 OR	results/measurements.tsv	R16.L790–792，第 6 项	[0.97, 0.93, 1.06]
+main.tex:357	6.3 points [1.6, 11.2]	附加猜测的准确率下降	results/measurements.tsv	R21.L979.1–3，反向报告下降幅度	[-6.289308176100629, -11.163522012578616, -1.5723270440251573]
+main.tex:388	5.7--7.1	30 至 10 词效应范围	data/results/paper/analysis.json	graph.arms.b30/b20/b10.effect.estimate × 100	[6.759344362745044, 5.711550245097992, 7.105545343137211]
+main.tex:405	-2.22 points [-3.84, -0.60] ([-4.41, +0.05]	原生记法及双重重抽区间	data/results/paper/analysis.json	notation.scenarios.native.delta 与 notation.both_samples.native	[-2.2209050523619176, -3.8430501341662606, -0.598759970557575, -4.405756515411926, 0.049450071221605274]
+main.tex:409	26.6	M5 自读损失	data/results/paper/analysis.json	posthoc.swaps.b50.pairs.M2-M5.second.estimate × 100	-26.5625
+appendix.tex:75	5 of 36 cells, all with M4 as reader (at most 3.7%)	解析中止未达标格与最高比例	data/results/E4/runs.jsonl.gz	alfworld，各格 error 为 parse 的比例达到或超过 2%。计划 L277、854	"[[""M2"", ""M4"", 7], [""M3"", ""M4"", 8], [""M4"", ""M4"", 6], [""M5"", ""M4"", 7], [""M6"", ""M4"", 11]]"
+appendix.tex:93	150	alfworld 聚类数	code/analysis/derived.npz	groups，按 tasks 筛选	150
+appendix.tex:93	229	musique 聚类数	code/analysis/derived.npz	groups，按 tasks 筛选	229
+appendix.tex:93	282	longmemeval 聚类数	code/analysis/derived.npz	groups，按 tasks 筛选	282
+appendix.tex:435	only 19	六篇笔记均完整的项目数	results/measurements.tsv	R16.L790–792，第 4 项	[0.0, 0.0, 19.0]
+appendix.tex:471	38.1	改写后的作者识别率	results/measurements.tsv	R04.L251.5	38.111111111111114
+appendix.tex:471	89.0	原文作者识别率	results/measurements.tsv	R04.L247.4	89.03333333333333
+appendix.tex:472	4.5	Granite 事实保留率损失	results/measurements.tsv	R17.L837.5，文中取下降幅度	-4.465544332210998
+appendix.tex:539	.167	分组联合检验 693	results/measurements.tsv	R14.L693.7	0.167
+appendix.tex:539	.816	分组联合检验 694	results/measurements.tsv	R14.L694.7	0.816
+appendix.tex:539	.719	分组联合检验 695	results/measurements.tsv	R14.L695.7	0.719
+appendix.tex:588	9.79	Qwen 新读者使用旧笔记时的损失	results/measurements.tsv	R19.L900.4，文中取下降幅度	-9.790209790209792
+appendix.tex:625	-.996	风格距离与自读指示变量相关	results/measurements.tsv	R07.L395.1	-0.9957677433472887
+appendix.tex:676	45.5	重新标注一致率	results/measurements.tsv	R15.L745.4	45.510012515644554
+appendix.tex:694	45.0%	M1 自读	code/analysis/derived.npz	success[:,0,0]，MuSiQue	45.0
+appendix.tex:694	57.0%	M1 无笔记	code/analysis/derived.npz	controls[0,:,0]，MuSiQue	56.99999999999999
+appendix.tex:714	11	猜测正确题数	results/measurements.tsv	R21.L986.1	11.0
+appendix.tex:714	106	猜测题总数	results/measurements.tsv	R21.L988.1	106.0
+appendix.tex:807	34.0	第二次试验的表格准确率	results/measurements.tsv	R24.L1052.4	34.02777777777778
+appendix.tex:807	27.8	第三次试验的表格准确率	results/measurements.tsv	R25.L1086.3	27.77777777777778
+appendix.tex:821	49.5	受控路径正确与中间错误后答对	results/measurements.tsv	R28.L1183.4	49.53993055555556
+appendix.tex:821	2.1	受控路径正确与中间错误后答对	results/measurements.tsv	R28.L1183.5	2.1151620370370368
+appendix.tex:895	+2.70 points [1.66, 3.74]	b50 去除含截断笔记的图	results/measurements.tsv	R30.L1260.7–10，另用 test-d.npz 核图数	[239, 2.7012060054147273, 1.663403881937292, 3.739008128892163]
+appendix.tex:896	+0.53 points [-2.52, +3.57]	b30 去除含截断笔记的图	results/measurements.tsv	R30.L1261.7–10，另用 test-d.npz 核图数	[16, 0.5284926470588251, -2.516952582214775, 3.573937876332425]
+appendix.tex:934	1,368	由错转对	results/measurements.tsv	R32.L1331.4	1368.0
+appendix.tex:934	1,382	由对转错	results/measurements.tsv	R32.L1331.5	1382.0
+appendix.tex:934	1,354	仍然错误但换答	results/measurements.tsv	R32.L1331.6	1354.0
+appendix.tex:969	773	严格解析核实的 50 词笔记数	results/measurements.tsv	R30.L1270.6	773.0
+appendix.tex:1063	-3.1	读者效应 M3	results/generated/tab-readers.tex	第 3 行第 7 列	"""-3.1"""
+appendix.tex:1063	+1.6	读者效应 M5	results/generated/tab-readers.tex	第 5 行第 7 列	"""+1.6"""
+appendix.tex:1121	+1.5 [-3.6, +6.5]	读者效应 M5	results/generated/tab-orderreader.tex	第 5 行第 4 列	"""+1.5 [-3.6, +6.5]"""
+appendix.tex:1180	92.1	统一连接符准确率	results/measurements.tsv	R40.L1656.1	92.08333333333331
+appendix.tex:1180	92.5	逐读者选择连接符的准确率	results/measurements.tsv	R40.L1657.1	92.5
+appendix.tex:1208	36	匹配样本中发生截断或重试的项目	code/analysis/derived.npz	matched 且非 clean	36
+appendix.tex:1211	103,680	图评分数	code/analysis/derived.npz	graph，去掉末轴两项统计口径	103680
+appendix.tex:1222	5,892	R 笔记	code/analysis/derived.npz	success 和 matched 乘作家数或作家读者组合数	5892
+appendix.tex:1222	35,352	R 评分	code/analysis/derived.npz	success 和 matched 乘作家数或作家读者组合数	35352
+appendix.tex:1222	5,844	H1/H2 各自笔记	code/analysis/derived.npz	success 和 matched 乘作家数或作家读者组合数	5844
+appendix.tex:1222	35,064	H1/H2 各自评分	code/analysis/derived.npz	success 和 matched 乘作家数或作家读者组合数	35064
+appendix.tex:1223	105,480	A2 评分总数	code/analysis/derived.npz	R、H1、H2 合计	105480
+appendix.tex:1225	653	匹配子集聚类数	results/replication/intervals.json	shuffle_R.groups 求和	653
+appendix.tex:1519	328	去除共享子问题后的评价题数	results/measurements.tsv	R37.L1487.3	328.0
+appendix.tex:1520	+4.0 points [1.0, 6.7] over self-reading, or [-4.6, +9.1]	剔除重叠后的增益与重选区间	results/measurements.tsv	R37.L1517.1–5	[3.9634146341463414, 0.9954874635371878, 6.6909804178686905, -4.5708786231884035, 9.104144617221632]

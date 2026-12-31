@@ -25,36 +25,6 @@
     "unblinding_field_present": false,
     "separate_feedback_status": "not_observed_in_supplied_material"
   },
-  "items_sha256": {
-    "main": "0b84be67b2287bb43e8a5320e6d12e0b291e8f20588f94ef17949d715d1162e2",
-    "adjudication": "e3652997dae2770c33f42375324aec691adf2567188f7cfde3b2ee66160eaae5"
-  },
-  "file_sha256": {
-    "packages/A4_adjudication_adjudicator_complete_20261218-1146.json": "88ae5c9b08e07f55278dfe650e1652715c5472526d46bed311fdb25d9bb40e26",
-    "packages/A4_main_annotator_1_complete_20261217-2121.json": "1627a39ebcbb464d483d3351f7364d461c0e1f2ea8a3c9b6bf7067000054723e",
-    "packages/A4_main_annotator_2_complete_20261218-1044.json": "5a4da196897ce05e5003ec70f9dc727be64a22414f6b9fe5c6c15b19f404ae00",
-    "materials/adjudicator.json": "d9e18f8f308310d62d4d9327938b3ea956340520ac5dec0ba28e27d3630de2c4",
-    "materials/annotator_1.json": "610e3b728495c07fcaffac6310f2977a8a35113be5d527890db33d1671b923f3",
-    "materials/annotator_2.json": "a759a534b39099ebb9f6f026d639a59e6bd61fbcebc024723e100e157ff3fa52",
-    "private_do_not_send/A4_sample_key.csv": "dcfaaa3f3a09ef01580ef1b01ad83fb4ccf7a753bc586a3814e2addcdc19a26a",
-    "../PLAN_v1_frozen.md": "3c422811931ef4edbf7579579842b11872a46014952ed93602b2797b5881f1d0",
-    "../PLAN_v1_frozen.sha256": "ad08c9b8a6ad5edadb56d70d0df65d89ef817d187180eb9ae02ad9ad1330075f",
-    "private_do_not_send/COORDINATOR_NOTES.md": "fed42a8d9cd90e867c2d5a11e916f81474c679ff63573d91374433a3d59990cf",
-    "private_do_not_send/SHA256SUMS_materials": "532834de5150a4e927363ee1c64960f9abfff619438546878734c9e86c7c6b44",
-    "private_do_not_send/PRELIM_agreement.md": "73549319d56b90cca40be38ace304eda05af418df8c1a5cba601d6b714b245b3",
-    "REPORT_adjudication.md": "543af3b609917e06c20731b0fb6c5c74b5d36fb522fc0d5776d6d9885e6c67fb",
-    "REPORT_materials.md": "66eabd53fc6bb757cb19d741f193915f08362ce095f65ebca327aa0a16c5726d",
-    "materials/guide_zh.md": "8c4e143c1221e5801f60ca45cec0f3d012228332630cd970d122bd9af41a5971",
-    "materials/instructions_to_annotators.md": "447803addc76a92c1d6704f56c1c3d4cb993ad18dbe7f8f382d1a09b589c0b69",
-    "tool/template.html": "fbffedb127faed8b4c16da3e29dcdb3ea76625975d2a86b74576a634f2a4d4a8",
-    "../analysis_after_delivery/README.md": "cf87b0b0acb522c7d7545a3d8488b516ccb3d5134a9b221a4c74b04442cc10d4",
-    "../analysis_after_delivery/RESULTS.md": "0e18084b409e0463b890e25204f503f4f88345452298d40abc7ae64969bb74da",
-    "finalize_a4.py": "a34923e29b3d75ad8fa6e9325b5114121a7a156adf4caca816c5a295d75343fa",
-    "prepare_a4.py": "34497a1c1ed5ded21a827884892e9152577e8632c9df59d7a1ce591ad08a187a",
-    "tool/build.py": "f5d4edd858c8e1e95086a89b6a24d1395cedb322ad9ec896856584c8822fd845",
-    "analysis/analyze_a4.py": "c72398c84b64be6d527504c0702c2da8719c03e02d46f9aaaf1236b9391f405f",
-    "analysis/report_a4.py": "419f09729dcbd99ef16feaa8b68408425bcbfe0d4e14427238430170fa2b3b03"
-  },
   "bootstrap": {
     "repetitions": 100000,
     "confidence": 0.95,
@@ -105,32 +75,6 @@
     "only_judge2": 6,
     "neither": 3
   },
-  "workload": [
-    {
-      "role": "annotator_1",
-      "n_items": 290,
-      "total_seconds": 1658,
-      "mean_seconds": 5.7172413793103445,
-      "nonempty_comments": 0,
-      "unlabeled_comments": 0
-    },
-    {
-      "role": "annotator_2",
-      "n_items": 290,
-      "total_seconds": 1607,
-      "mean_seconds": 5.541379310344827,
-      "nonempty_comments": 0,
-      "unlabeled_comments": 0
-    },
-    {
-      "role": "adjudicator",
-      "n_items": 22,
-      "total_seconds": 229,
-      "mean_seconds": 10.409090909090908,
-      "nonempty_comments": 0,
-      "unlabeled_comments": 0
-    }
-  ],
   "strata": [
     {
       "writer": "M1",

@@ -1,0 +1,500 @@
+{
+ "cells": {
+  "T09": {
+   "generated": 13,
+   "different": [],
+   "archived_repeats": [
+    [
+     "T1 ALF",
+     "β_self odds ratio [95% CI]"
+    ],
+    [
+     "T2 MSQ",
+     "β_self odds ratio [95% CI]"
+    ],
+    [
+     "T3 LME",
+     "β_self odds ratio [95% CI]"
+    ],
+    [
+     "Pooled (task fixed effect)",
+     "β_self odds ratio [95% CI]"
+    ]
+   ],
+   "output": [
+    {
+     "row": "T1 ALF",
+     "col": "β_self odds ratio [95% CI]",
+     "value": "0.97 [0.84, 1.11]"
+    },
+    {
+     "row": "T1 ALF",
+     "col": "One-sided p",
+     "value": "0.672"
+    },
+    {
+     "row": "T2 MSQ",
+     "col": "β_self odds ratio [95% CI]",
+     "value": "0.93 [0.83, 1.03]"
+    },
+    {
+     "row": "T2 MSQ",
+     "col": "One-sided p",
+     "value": "0.930"
+    },
+    {
+     "row": "T3 LME",
+     "col": "β_self odds ratio [95% CI]",
+     "value": "1.06 [0.91, 1.22]"
+    },
+    {
+     "row": "T3 LME",
+     "col": "One-sided p",
+     "value": "0.234"
+    },
+    {
+     "row": "T1 ALF",
+     "col": "Holm-adjusted p",
+     "value": "1.000"
+    },
+    {
+     "row": "T1 ALF",
+     "col": "H1 supported (Y/N)",
+     "value": "N"
+    },
+    {
+     "row": "T2 MSQ",
+     "col": "Holm-adjusted p",
+     "value": "1.000"
+    },
+    {
+     "row": "T2 MSQ",
+     "col": "H1 supported (Y/N)",
+     "value": "N"
+    },
+    {
+     "row": "T3 LME",
+     "col": "Holm-adjusted p",
+     "value": "0.701"
+    },
+    {
+     "row": "T3 LME",
+     "col": "H1 supported (Y/N)",
+     "value": "N"
+    },
+    {
+     "row": "Pooled (task fixed effect)",
+     "col": "β_self odds ratio [95% CI]",
+     "value": "0.97 [0.90, 1.04]"
+    }
+   ]
+  },
+  "T12": {
+   "generated": 24,
+   "different": [],
+   "archived_repeats": [
+    [
+     "T1 ALF",
+     "β_self odds ratio [95% CI]"
+    ],
+    [
+     "T1 ALF",
+     "β_fam odds ratio [95% CI]"
+    ],
+    [
+     "T1 ALF",
+     "β_self − β_fam, logit [95% CI]"
+    ],
+    [
+     "T2 MSQ",
+     "β_self odds ratio [95% CI]"
+    ],
+    [
+     "T2 MSQ",
+     "β_fam odds ratio [95% CI]"
+    ],
+    [
+     "T2 MSQ",
+     "β_self − β_fam, logit [95% CI]"
+    ],
+    [
+     "T3 LME",
+     "β_self odds ratio [95% CI]"
+    ],
+    [
+     "T3 LME",
+     "β_fam odds ratio [95% CI]"
+    ],
+    [
+     "T3 LME",
+     "β_self − β_fam, logit [95% CI]"
+    ],
+    [
+     "Pooled",
+     "β_self odds ratio [95% CI]"
+    ],
+    [
+     "Pooled",
+     "β_fam odds ratio [95% CI]"
+    ],
+    [
+     "Pooled",
+     "β_self − β_fam, logit [95% CI]"
+    ]
+   ],
+   "output": [
+    {
+     "row": "T1 ALF",
+     "col": "β_self odds ratio [95% CI]",
+     "value": "0.97 [0.84, 1.11]"
+    },
+    {
+     "row": "T1 ALF",
+     "col": "β_fam odds ratio [95% CI]",
+     "value": "0.82 [0.69, 0.98]"
+    },
+    {
+     "row": "T1 ALF",
+     "col": "β_self − β_fam, logit [95% CI]",
+     "value": "0.17 [-0.04, 0.38]"
+    },
+    {
+     "row": "T1 ALF",
+     "col": "p (contrast)",
+     "value": "0.110"
+    },
+    {
+     "row": "T1 ALF",
+     "col": "Marginal effect self (pp)",
+     "value": "-0.5"
+    },
+    {
+     "row": "T1 ALF",
+     "col": "Marginal effect family (pp)",
+     "value": "-3.2"
+    },
+    {
+     "row": "T2 MSQ",
+     "col": "β_self odds ratio [95% CI]",
+     "value": "0.93 [0.83, 1.03]"
+    },
+    {
+     "row": "T2 MSQ",
+     "col": "β_fam odds ratio [95% CI]",
+     "value": "0.98 [0.86, 1.12]"
+    },
+    {
+     "row": "T2 MSQ",
+     "col": "β_self − β_fam, logit [95% CI]",
+     "value": "-0.06 [-0.21, 0.09]"
+    },
+    {
+     "row": "T2 MSQ",
+     "col": "p (contrast)",
+     "value": "0.427"
+    },
+    {
+     "row": "T2 MSQ",
+     "col": "Marginal effect self (pp)",
+     "value": "-1.8"
+    },
+    {
+     "row": "T2 MSQ",
+     "col": "Marginal effect family (pp)",
+     "value": "-0.4"
+    },
+    {
+     "row": "T3 LME",
+     "col": "β_self odds ratio [95% CI]",
+     "value": "1.06 [0.91, 1.22]"
+    },
+    {
+     "row": "T3 LME",
+     "col": "β_fam odds ratio [95% CI]",
+     "value": "0.91 [0.75, 1.10]"
+    },
+    {
+     "row": "T3 LME",
+     "col": "β_self − β_fam, logit [95% CI]",
+     "value": "0.15 [-0.07, 0.37]"
+    },
+    {
+     "row": "T3 LME",
+     "col": "p (contrast)",
+     "value": "0.181"
+    },
+    {
+     "row": "T3 LME",
+     "col": "Marginal effect self (pp)",
+     "value": "+1.1"
+    },
+    {
+     "row": "T3 LME",
+     "col": "Marginal effect family (pp)",
+     "value": "-1.9"
+    },
+    {
+     "row": "Pooled",
+     "col": "β_self odds ratio [95% CI]",
+     "value": "0.97 [0.90, 1.04]"
+    },
+    {
+     "row": "Pooled",
+     "col": "β_fam odds ratio [95% CI]",
+     "value": "0.92 [0.84, 1.01]"
+    },
+    {
+     "row": "Pooled",
+     "col": "β_self − β_fam, logit [95% CI]",
+     "value": "0.05 [-0.06, 0.16]"
+    },
+    {
+     "row": "Pooled",
+     "col": "p (contrast)",
+     "value": "0.356"
+    },
+    {
+     "row": "Pooled",
+     "col": "Marginal effect self (pp)",
+     "value": "-0.7"
+    },
+    {
+     "row": "Pooled",
+     "col": "Marginal effect family (pp)",
+     "value": "-1.7"
+    }
+   ]
+  },
+  "T13": {
+   "generated": 6,
+   "different": [],
+   "archived_repeats": [],
+   "output": [
+    {
+     "row": "T1 ALF",
+     "col": "self × log2(budget), logit [95% CI]",
+     "value": "0.03 [-0.04, 0.11]"
+    },
+    {
+     "row": "T1 ALF",
+     "col": "p (interaction)",
+     "value": "0.392"
+    },
+    {
+     "row": "T2 MSQ",
+     "col": "self × log2(budget), logit [95% CI]",
+     "value": "0.03 [-0.03, 0.08]"
+    },
+    {
+     "row": "T2 MSQ",
+     "col": "p (interaction)",
+     "value": "0.351"
+    },
+    {
+     "row": "T3 LME",
+     "col": "self × log2(budget), logit [95% CI]",
+     "value": "-0.01 [-0.08, 0.06]"
+    },
+    {
+     "row": "T3 LME",
+     "col": "p (interaction)",
+     "value": "0.809"
+    }
+   ]
+  },
+  "T14": {
+   "generated": 3,
+   "different": [],
+   "archived_repeats": [],
+   "output": [
+    {
+     "row": "self × reader_size, logit [95% CI] (p)",
+     "col": "Δ_self(r) T1 ALF (pp)",
+     "value": "0.03 [-0.27, 0.34] (p = 0.822)"
+    },
+    {
+     "row": "self × reader_size, logit [95% CI] (p)",
+     "col": "Δ_self(r) T2 MSQ (pp)",
+     "value": "0.28 [0.06, 0.51] (p = 0.014)"
+    },
+    {
+     "row": "self × reader_size, logit [95% CI] (p)",
+     "col": "Δ_self(r) T3 LME (pp)",
+     "value": "0.25 [-0.08, 0.57] (p = 0.136)"
+    }
+   ]
+  },
+  "T15": {
+   "generated": 3,
+   "different": [],
+   "archived_repeats": [],
+   "output": [
+    {
+     "row": "T1 ALF | Early cut (⅓)",
+     "col": "p (interaction with subgroup)",
+     "value": "0.167"
+    },
+    {
+     "row": "T2 MSQ | 3-hop",
+     "col": "p (interaction with subgroup)",
+     "value": "0.816"
+    },
+    {
+     "row": "T3 LME | Information extraction",
+     "col": "p (interaction with subgroup)",
+     "value": "0.719"
+    }
+   ]
+  }
+ },
+ "checks": {
+  "equivalence": {
+   "max_abs_change": {
+    "n": 0,
+    "estimate_pp": 0,
+    "ci90_low_pp": 0,
+    "ci90_high_pp": 0,
+    "lower_bound_pp": 0,
+    "upper_bound_pp": 0,
+    "p_tost": 0,
+    "primary_holm_p": 0
+   },
+   "other_changes": [],
+   "refit": {
+    "alfworld": {
+     "task": "alfworld",
+     "n": "300",
+     "estimate_pp": "-0.362745098039214",
+     "ci90_low_pp": "-2.03739795460101",
+     "ci90_high_pp": "1.31190775852258",
+     "lower_bound_pp": "-2",
+     "upper_bound_pp": "2",
+     "p_tost": "0.0538867615857347",
+     "equivalent": "FALSE",
+     "method": "paired-instance t-TOST",
+     "primary_holm_p": "1"
+    },
+    "musique": {
+     "task": "musique",
+     "n": "400",
+     "estimate_pp": "-1.41544117647059",
+     "ci90_low_pp": "-2.66606489780287",
+     "ci90_high_pp": "-0.164817455138302",
+     "lower_bound_pp": "-2",
+     "upper_bound_pp": "2",
+     "p_tost": "0.220695151895104",
+     "equivalent": "FALSE",
+     "method": "paired-instance t-TOST",
+     "primary_holm_p": "1"
+    },
+    "longmemeval": {
+     "task": "longmemeval",
+     "n": "282",
+     "estimate_pp": "0.696182728410514",
+     "ci90_low_pp": "-0.301438971041761",
+     "ci90_high_pp": "1.69380442786279",
+     "lower_bound_pp": "-2",
+     "upper_bound_pp": "2",
+     "p_tost": "0.0159342100148954",
+     "equivalent": "TRUE",
+     "method": "paired-instance t-TOST",
+     "primary_holm_p": "0.701226041404229"
+    }
+   }
+  },
+  "episode_sensitivity": {
+   "max_abs_change": {
+    "beta_self": 0,
+    "se_self": 0,
+    "p_one_sided": 0
+   },
+   "other_changes": [],
+   "refit": {
+    "alfworld": {
+     "task": "alfworld",
+     "method": "episode and cut random intercepts",
+     "beta_self": "-0.0309845016108732",
+     "se_self": "0.0704918270875392",
+     "p_one_sided": "0.669867539559668"
+    }
+   }
+  },
+  "crossed_effects_sensitivity": {
+   "max_abs_change": {
+    "beta_self": 0,
+    "se_self": 0,
+    "p_one_sided": 0,
+    "p_two_sided": 0,
+    "sd_instance": 0,
+    "sd_iw": 0,
+    "sd_ir": 0
+   },
+   "other_changes": [],
+   "refit": {
+    "alfworld": {
+     "task": "alfworld",
+     "beta_self": "-0.00475204371823733",
+     "se_self": "0.0763184151171737",
+     "or_ci": "1.00 [0.86, 1.16]",
+     "p_one_sided": "0.524824504697669",
+     "p_two_sided": "0.950350990604662",
+     "sd_instance": "1.97501569460018",
+     "sd_iw": "0.75839727529934",
+     "sd_ir": "0.964088788382474"
+    },
+    "musique": {
+     "task": "musique",
+     "beta_self": "-0.112326665870886",
+     "se_self": "0.062272845465152",
+     "or_ci": "0.89 [0.79, 1.01]",
+     "p_one_sided": "0.964367291064879",
+     "p_two_sided": "0.0712654178702418",
+     "sd_instance": "1.87926071402848",
+     "sd_iw": "1.54196208834041",
+     "sd_ir": "1.15773346150018"
+    },
+    "longmemeval": {
+     "task": "longmemeval",
+     "beta_self": "0.15008856785869",
+     "se_self": "0.122140579942973",
+     "or_ci": "1.16 [0.91, 1.48]",
+     "p_one_sided": "0.109569987684682",
+     "p_two_sided": "0.219139975369365",
+     "sd_instance": "5.81441160854376",
+     "sd_iw": "4.20386270905832",
+     "sd_ir": "1.22031345851601"
+    }
+   }
+  }
+ },
+ "holm_passes": 0,
+ "equivalent": [
+  "longmemeval"
+ ],
+ "source": "2ac2bf9d6a2a7dfbb85c6d12e207a54c0513ce3ebd888f864d3af4aa909c3b1d",
+ "inputs": {
+  "idiolects/analysis/glmm.R": "c850b8e0111dde504a407eb5bb700c7c558144792d4b68bef268761d06469972",
+  "idiolects/results/E4/glmm_input.csv": "478cfde6a7d3c4e96abbf8687e57872fc29f2baf7655754ce5c88d76f757962c",
+  "idiolects/results/E7/glmm_input.csv": "d1a48a9fe00e9f38abfea6b51faa7f013419ad9d32ce8ce0975fd90964ba50c4"
+ },
+ "rows": {
+  "E4": 36000,
+  "E7": 108000
+ },
+ "runtime": [
+  "R version 4.5.3 (2026-03-11) ",
+  "lme4 2.0.6 ",
+  "data.table 1.18.6.1 ",
+  "glmmTMB 1.1.14 "
+ ],
+ "logs": {
+  "E4": [
+   "T09 and T12 model cells written.\nCrossed random-effects sensitivity written.",
+   ""
+  ],
+  "E7": [
+   "T13, T14, T15 model cells written.",
+   ""
+  ]
+ }
+}

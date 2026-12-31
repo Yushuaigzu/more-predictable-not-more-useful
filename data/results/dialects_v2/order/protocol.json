@@ -1,0 +1,160 @@
+{
+ "design": {
+  "n": 160,
+  "balanced": {
+   "A": 40,
+   "D": 40,
+   "B": 40,
+   "C": 40
+  },
+  "sha256": "c922c6ed5e21b32d924a89da463922838f2891143e642699aa8ade537aaa9cf9"
+ },
+ "seed": 331662,
+ "split": "order",
+ "inputs": {
+  "PLAN.md": "e488eccadddd4e5c62b275c13c83cdd0be58032a324d46da8e2905d3418be8f1",
+  "design.py": "eba4e907f8ac49c92b26345da0790f687d27477d92bc9e02004a11c7d2b0ddd8",
+  "worker.py": "35ca1c422f0eecbccc56bc705a0a3da4d994d2981e49b949a8211d84d0f0e44f",
+  "models.yaml": "43ee9ed7db1684f49275a0bd55de79fe358ecf1ae859515d276c382b32aa2bf5",
+  "llm.py": "6e8753ddb300a9f6e5c90b8269e66b21e6e37b3c9046256ef450b0cbcc405794",
+  "phase_b.py": "4f3749316491301418e152a1260e7da345dbccea5db1a03a23d28c213bb5567f",
+  "phase_c.py": "0a32df2e2a634414456492f9c4d8b6b27ab39d56b2e4bc4e67033637c121912e",
+  "order.py": "17d2fe2c603e344a4a1d0897f198a524d836fd7a9bc034b451ad559d3eca3811",
+  "queue.py": "3f05cc32af178b22ab43ab98637138458b3d3cda3a48674e53cd60942f9aaffa",
+  "panel_worker.py": "3801806b98f188a8b14dbd4d1accf538cfe561d4b82328f3a5dd07e62d54c37a",
+  "verify_results.py": "d8558b725cbec13120615a9a5fb8ae0dbd0ebd5f1738b9a84d05d54d55bd5d80",
+  "order_run.py": "f34c667f69caea254de1c857dab256cd7a2b880790d81df340a9c8ab0d20f681",
+  "ORDER.md": "a9e89aa6d9100725aa6a82b83c281e1bd4ef2bbaeaeb5760079a84f01a2bb058"
+ },
+ "models": [
+  "M1",
+  "M2",
+  "M3",
+  "M4",
+  "M5",
+  "M6"
+ ],
+ "conditions": [
+  "shuffled",
+  "aligned",
+  "adjacent",
+  "compact"
+ ],
+ "baselines": [
+  "none",
+  "table"
+ ],
+ "temperature": 0,
+ "policy": {
+  "training_sha256": "2112833994c62a96139dff462bf1d0f655e0ac7d401e5355359515ba7362eff1",
+  "individual": [
+   1,
+   3,
+   1,
+   3,
+   1,
+   5
+  ],
+  "common": 1,
+  "training_accuracy": [
+   [
+    0.3375,
+    0.8625,
+    0.50625,
+    0.75,
+    0.3625,
+    0.84375
+   ],
+   [
+    0.9875,
+    0.99375,
+    0.85625,
+    0.95,
+    0.75625,
+    0.9875
+   ],
+   [
+    0.475,
+    0.94375,
+    0.5125,
+    0.85,
+    0.4625,
+    0.90625
+   ],
+   [
+    0.89375,
+    1.0,
+    0.825,
+    0.9625,
+    0.74375,
+    0.98125
+   ],
+   [
+    0.53125,
+    0.95625,
+    0.49375,
+    0.76875,
+    0.45625,
+    0.95625
+   ],
+   [
+    0.9375,
+    1.0,
+    0.80625,
+    0.9625,
+    0.74375,
+    1.0
+   ]
+  ],
+  "connectors": [
+   " ",
+   " -> ",
+   "-",
+   "->",
+   ":",
+   "→"
+  ]
+ },
+ "records_per_world": 26,
+ "reader_tokens": {
+  "M1": [
+   32,
+   33,
+   34,
+   35
+  ],
+  "M2": [
+   32,
+   33,
+   34,
+   35
+  ],
+  "M3": [
+   1065,
+   1066,
+   1067,
+   1068
+  ],
+  "M4": [
+   1065,
+   1066,
+   1067,
+   1068
+  ],
+  "M5": [
+   32,
+   33,
+   34,
+   35
+  ],
+  "M6": [
+   236776,
+   236799,
+   236780,
+   236796
+  ]
+ },
+ "reader_max_tokens": 1,
+ "repeat_pairs": 50,
+ "protocol": "700037a90d90bc3f4b10a6a6faf8ffd9c9cb44ef75f79e8c685c1e5912bcb583"
+}

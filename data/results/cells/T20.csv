@@ -1,0 +1,91 @@
+row,col,value
+Char n-gram LR | T1 ALF original,Accuracy (%),95.2
+Char n-gram LR | T1 ALF original,Macro-F1,0.95
+Char n-gram LR | T1 ALF original,Recall M1,92.0
+Char n-gram LR | T1 ALF original,Recall M2,91.3
+Char n-gram LR | T1 ALF original,Recall M3,97.7
+Char n-gram LR | T1 ALF original,Recall M4,92.0
+Char n-gram LR | T1 ALF original,Recall M5,98.7
+Char n-gram LR | T1 ALF original,Recall M6,99.7
+Char n-gram LR | T1 ALF original,Most confused pair,M1–M2
+Char n-gram LR | T2 MSQ original,Accuracy (%),74.2
+Char n-gram LR | T2 MSQ original,Macro-F1,0.74
+Char n-gram LR | T2 MSQ original,Recall M1,70.8
+Char n-gram LR | T2 MSQ original,Recall M2,58.0
+Char n-gram LR | T2 MSQ original,Recall M3,59.2
+Char n-gram LR | T2 MSQ original,Recall M4,72.8
+Char n-gram LR | T2 MSQ original,Recall M5,98.0
+Char n-gram LR | T2 MSQ original,Recall M6,86.5
+Char n-gram LR | T2 MSQ original,Most confused pair,M1–M2
+Char n-gram LR | T3 LME original,Accuracy (%),82.7
+Char n-gram LR | T3 LME original,Macro-F1,0.83
+Char n-gram LR | T3 LME original,Recall M1,62.0
+Char n-gram LR | T3 LME original,Recall M2,71.3
+Char n-gram LR | T3 LME original,Recall M3,89.3
+Char n-gram LR | T3 LME original,Recall M4,87.0
+Char n-gram LR | T3 LME original,Recall M5,88.0
+Char n-gram LR | T3 LME original,Recall M6,98.7
+Char n-gram LR | T3 LME original,Most confused pair,M1–M2
+Char n-gram LR | All tasks original,Accuracy (%),80.8
+Char n-gram LR | All tasks original,Macro-F1,0.81
+Char n-gram LR | All tasks original,Recall M1,71.8
+Char n-gram LR | All tasks original,Recall M2,67.9
+Char n-gram LR | All tasks original,Recall M3,76.9
+Char n-gram LR | All tasks original,Recall M4,81.7
+Char n-gram LR | All tasks original,Recall M5,93.7
+Char n-gram LR | All tasks original,Recall M6,93.1
+Char n-gram LR | All tasks original,Most confused pair,M1–M2
+ModernBERT | T1 ALF original,Accuracy (%),97.9
+ModernBERT | T1 ALF original,Macro-F1,0.98
+ModernBERT | T1 ALF original,Recall M1,96.7
+ModernBERT | T1 ALF original,Recall M2,97.0
+ModernBERT | T1 ALF original,Recall M3,99.3
+ModernBERT | T1 ALF original,Recall M4,95.0
+ModernBERT | T1 ALF original,Recall M5,100.0
+ModernBERT | T1 ALF original,Recall M6,99.7
+ModernBERT | T1 ALF original,Most confused pair,M1–M2
+ModernBERT | T2 MSQ original,Accuracy (%),81.5
+ModernBERT | T2 MSQ original,Macro-F1,0.81
+ModernBERT | T2 MSQ original,Recall M1,79.0
+ModernBERT | T2 MSQ original,Recall M2,56.5
+ModernBERT | T2 MSQ original,Recall M3,75.0
+ModernBERT | T2 MSQ original,Recall M4,85.0
+ModernBERT | T2 MSQ original,Recall M5,100.0
+ModernBERT | T2 MSQ original,Recall M6,93.2
+ModernBERT | T2 MSQ original,Most confused pair,M1–M2
+ModernBERT | T3 LME original,Accuracy (%),88.3
+ModernBERT | T3 LME original,Macro-F1,0.88
+ModernBERT | T3 LME original,Recall M1,77.0
+ModernBERT | T3 LME original,Recall M2,67.7
+ModernBERT | T3 LME original,Recall M3,94.7
+ModernBERT | T3 LME original,Recall M4,96.7
+ModernBERT | T3 LME original,Recall M5,95.0
+ModernBERT | T3 LME original,Recall M6,99.0
+ModernBERT | T3 LME original,Most confused pair,M1–M2
+ModernBERT | All tasks original,Accuracy (%),89.0
+ModernBERT | All tasks original,Macro-F1,0.89
+ModernBERT | All tasks original,Recall M1,86.5
+ModernBERT | All tasks original,Recall M2,74.8
+ModernBERT | All tasks original,Recall M3,86.9
+ModernBERT | All tasks original,Recall M4,90.4
+ModernBERT | All tasks original,Recall M5,98.6
+ModernBERT | All tasks original,Recall M6,97.0
+ModernBERT | All tasks original,Most confused pair,M1–M2
+"ModernBERT | All tasks, paraphrased by P1",Accuracy (%),38.1
+"ModernBERT | All tasks, paraphrased by P1",Macro-F1,0.34
+"ModernBERT | All tasks, paraphrased by P1",Recall M1,75.6
+"ModernBERT | All tasks, paraphrased by P1",Recall M2,53.1
+"ModernBERT | All tasks, paraphrased by P1",Recall M3,22.0
+"ModernBERT | All tasks, paraphrased by P1",Recall M4,50.0
+"ModernBERT | All tasks, paraphrased by P1",Recall M5,0.2
+"ModernBERT | All tasks, paraphrased by P1",Recall M6,27.8
+"ModernBERT | All tasks, paraphrased by P1",Most confused pair,M1–M6
+"ModernBERT | All tasks, paraphrased by P2",Accuracy (%),43.5
+"ModernBERT | All tasks, paraphrased by P2",Macro-F1,0.42
+"ModernBERT | All tasks, paraphrased by P2",Recall M1,74.2
+"ModernBERT | All tasks, paraphrased by P2",Recall M2,35.1
+"ModernBERT | All tasks, paraphrased by P2",Recall M3,32.2
+"ModernBERT | All tasks, paraphrased by P2",Recall M4,56.7
+"ModernBERT | All tasks, paraphrased by P2",Recall M5,13.1
+"ModernBERT | All tasks, paraphrased by P2",Recall M6,49.6
+"ModernBERT | All tasks, paraphrased by P2",Most confused pair,M1–M2

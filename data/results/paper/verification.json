@@ -1,0 +1,149 @@
+{
+  "calibration_changes": {
+    "alfworld": {
+      "M4": {
+        "execution_id": [
+          "vllm-0.10.2_torch-2.8.0_bf16_single_seed13_maxseq4",
+          "vllm-0.10.2_torch-2.8.0_bf16_single_seed13"
+        ],
+        "max_num_seqs": [
+          4,
+          null
+        ]
+      },
+      "M5": {
+        "execution_id": [
+          "vllm-0.10.2_torch-2.8.0_bf16_single_seed13_maxseq1",
+          "vllm-0.10.2_torch-2.8.0_bf16_single_seed13_maxseq2"
+        ],
+        "max_num_seqs": [
+          1,
+          2
+        ]
+      },
+      "M6": {
+        "execution_id": [
+          "vllm-0.10.2_torch-2.8.0_bf16_single_seed13_maxseq2",
+          "vllm-0.10.2_torch-2.8.0_bf16_single_seed13_maxseq4"
+        ],
+        "max_num_seqs": [
+          2,
+          4
+        ]
+      }
+    },
+    "longmemeval": {
+      "M4": {
+        "execution_id": [
+          "vllm-0.10.2_torch-2.8.0_bf16_single_seed13_maxseq4",
+          "vllm-0.10.2_torch-2.8.0_bf16_single_seed13"
+        ],
+        "max_num_seqs": [
+          4,
+          null
+        ]
+      },
+      "M5": {
+        "execution_id": [
+          "vllm-0.10.2_torch-2.8.0_bf16_single_seed13_maxseq1",
+          "vllm-0.10.2_torch-2.8.0_bf16_single_seed13_maxseq2"
+        ],
+        "max_num_seqs": [
+          1,
+          2
+        ]
+      },
+      "M6": {
+        "execution_id": [
+          "vllm-0.10.2_torch-2.8.0_bf16_single_seed13_maxseq2",
+          "vllm-0.10.2_torch-2.8.0_bf16_single_seed13_maxseq4"
+        ],
+        "max_num_seqs": [
+          2,
+          4
+        ]
+      }
+    },
+    "musique": {
+      "M4": {
+        "execution_id": [
+          "vllm-0.10.2_torch-2.8.0_bf16_single_seed13_maxseq4",
+          "vllm-0.10.2_torch-2.8.0_bf16_single_seed13"
+        ],
+        "max_num_seqs": [
+          4,
+          null
+        ]
+      },
+      "M5": {
+        "execution_id": [
+          "vllm-0.10.2_torch-2.8.0_bf16_single_seed13_maxseq1",
+          "vllm-0.10.2_torch-2.8.0_bf16_single_seed13_maxseq2"
+        ],
+        "max_num_seqs": [
+          1,
+          2
+        ]
+      },
+      "M6": {
+        "execution_id": [
+          "vllm-0.10.2_torch-2.8.0_bf16_single_seed13_maxseq2",
+          "vllm-0.10.2_torch-2.8.0_bf16_single_seed13_maxseq4"
+        ],
+        "max_num_seqs": [
+          2,
+          4
+        ]
+      }
+    }
+  },
+  "checks": {
+    "checks": {
+      "D": 240,
+      "E1": 36,
+      "E2": 64,
+      "E3": 136,
+      "T09_display": 9,
+      "missing": 9,
+      "notation": 141,
+      "order": 76,
+      "panel": 36,
+      "policy": 90,
+      "swaps": 360,
+      "transfer": 107,
+      "verified_pairs": 2
+    },
+    "compared": 1306,
+    "display_caveat": "T09 checks compare rounded displays. No language model was rerun.",
+    "max_absolute_error": 1.5931700403370996e-12
+  },
+  "files": {
+    "Experiment_Tracker_review.xlsx": "f0eaeeb715f8959008628aedcdef5ef8441565b84ab203c683e1a5423d664a04",
+    "RESULTS.md": "a75a2b6f0415ee94ffe71fc5546a7167023ca73cb4adf9f4ce2d2e7df857d308",
+    "SCORECARD.md": "90953da71788160afcd4fe9d36b20e17d24d7726e7060fdd35195fff63f4051c",
+    "Supplement.zip": "2d068a5a88a0fd06151f32710a2a580e6e087b73b4c94ffaab3125b18d9159f7",
+    "analysis.json": "31586d859263f90e83e9c26aadb4910a968127849f915a3e40035bc5287bd0d1",
+    "mixed.json": "c1f764a68c0c3c1a9ed9393eb0de8050a2432347fdaf0a9a3260d8db392fa6b3",
+    "reconciliation.json": "07dd8c0711e8df1afcad8db2a05b0c0c4e259f9478db337ff0647776f2b529c6"
+  },
+  "historical_archive": "2ac2bf9d6a2a7dfbb85c6d12e207a54c0513ce3ebd888f864d3af4aa909c3b1d",
+  "replay": {
+    "dev": {
+      "answers": 105984,
+      "ballots": 3456,
+      "frame_switches": 464,
+      "paired_frame_endpoints": 3456,
+      "worlds": 24
+    },
+    "notation_answers": 32640,
+    "order_answers": 24960,
+    "test": {
+      "answers": 1059840,
+      "ballots": 34560,
+      "frame_switches": 4104,
+      "paired_frame_endpoints": 34560,
+      "worlds": 240
+    }
+  },
+  "summary_inventory": "90bdeb1d6e7e0da2483f9368569dc4e918ed46e2e0ac91c6de63b16b30ddd495"
+}

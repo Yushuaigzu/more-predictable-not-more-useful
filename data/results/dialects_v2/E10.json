@@ -1,0 +1,64 @@
+{
+ "source": "2ac2bf9d6a2a7dfbb85c6d12e207a54c0513ce3ebd888f864d3af4aa909c3b1d",
+ "status": "exploratory",
+ "reference": {
+  "alfworld": {
+   "T09_full": {
+    "n": 300,
+    "self_pp": -0.3627450980392243
+   },
+   "T27_R1_subset": {
+    "n": 150,
+    "self_pp": 0.7009803921568538
+   },
+   "R2": {
+    "n": 150,
+    "self_pp": -0.8578431372549078
+   }
+  },
+  "musique": {
+   "T09_full": {
+    "n": 400,
+    "self_pp": -1.415441176470618
+   },
+   "T27_R1_subset": {
+    "n": 150,
+    "self_pp": -0.7647058823529742
+   },
+   "R2": {
+    "n": 150,
+    "self_pp": -2.284313725490218
+   }
+  },
+  "longmemeval": {
+   "T09_full": {
+    "n": 282,
+    "self_pp": 0.6961827284104987
+   },
+   "T27_R1_subset": {
+    "n": 143,
+    "self_pp": 0.6735911147675687
+   },
+   "R2": {
+    "n": 143,
+    "self_pp": 0.6735911147675692
+   }
+  }
+ },
+ "x1": {
+  "n": 200,
+  "identical": 194,
+  "gate": false
+ },
+ "e8": {
+  "n": 6392,
+  "agreement_pct": 45.510012515644554,
+  "same_prompt": false
+ },
+ "collinearity": {
+  "r": -0.9957677433472887,
+  "vif": 118.39081346585867
+ },
+ "human": "deferred D1",
+ "framing_v1": "no archived T28 cells"
+}

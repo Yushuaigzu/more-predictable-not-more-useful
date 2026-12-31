@@ -1,0 +1,527 @@
+{
+ "posthoc": true,
+ "cohort": "test-d",
+ "worlds": 240,
+ "protocol": "37a9c14257d39e9c45f91c37d4e4967e81828838cc663e51c8d49013621ca0e0",
+ "score_sha256": "6ea62c6978a65fe87dee7474fdd9c944a1b1dcce4ccc9ca5ec241719c64d0c2e",
+ "transfer_sha256": "3f1b4d1497cb501eef9d6722b267e9f19c76060f6dd81b97be7df2876d0bce49",
+ "plan_sha256": "8c758ce25f67c47897536c76e5de24a1283ab6a6c70db7f5376520e0f6fa7a7f",
+ "code_sha256": "c686892b17ac14cee248fdfda225604d6a42d0abfc4654342670dd6cb7433653",
+ "coverage": {
+  "b50": {
+   "all_notes": {
+    "n": 1440,
+    "all_ids": 1400,
+    "pairs": 318,
+    "chains": 455,
+    "exact_edges": 773
+   },
+   "authors": {
+    "M1": {
+     "n": 240,
+     "all_ids": 238,
+     "pairs": 8,
+     "chains": 4,
+     "exact_edges": 12
+    },
+    "M2": {
+     "n": 240,
+     "all_ids": 240,
+     "pairs": 4,
+     "chains": 228,
+     "exact_edges": 232
+    },
+    "M3": {
+     "n": 240,
+     "all_ids": 238,
+     "pairs": 115,
+     "chains": 5,
+     "exact_edges": 120
+    },
+    "M4": {
+     "n": 240,
+     "all_ids": 227,
+     "pairs": 98,
+     "chains": 114,
+     "exact_edges": 212
+    },
+    "M5": {
+     "n": 240,
+     "all_ids": 221,
+     "pairs": 92,
+     "chains": 0,
+     "exact_edges": 92
+    },
+    "M6": {
+     "n": 240,
+     "all_ids": 236,
+     "pairs": 1,
+     "chains": 104,
+     "exact_edges": 105
+    }
+   },
+   "all_ids_worlds": 201,
+   "exact_worlds": 4
+  },
+  "b30": {
+   "all_notes": {
+    "n": 1440,
+    "all_ids": 1167,
+    "pairs": 191,
+    "chains": 573,
+    "exact_edges": 764
+   },
+   "authors": {
+    "M1": {
+     "n": 240,
+     "all_ids": 233,
+     "pairs": 9,
+     "chains": 101,
+     "exact_edges": 110
+    },
+    "M2": {
+     "n": 240,
+     "all_ids": 239,
+     "pairs": 1,
+     "chains": 235,
+     "exact_edges": 236
+    },
+    "M3": {
+     "n": 240,
+     "all_ids": 16,
+     "pairs": 0,
+     "chains": 16,
+     "exact_edges": 16
+    },
+    "M4": {
+     "n": 240,
+     "all_ids": 224,
+     "pairs": 92,
+     "chains": 93,
+     "exact_edges": 185
+    },
+    "M5": {
+     "n": 240,
+     "all_ids": 221,
+     "pairs": 0,
+     "chains": 1,
+     "exact_edges": 1
+    },
+    "M6": {
+     "n": 240,
+     "all_ids": 234,
+     "pairs": 89,
+     "chains": 127,
+     "exact_edges": 216
+    }
+   },
+   "all_ids_worlds": 14,
+   "exact_worlds": 0
+  },
+  "b20": {
+   "all_notes": {
+    "n": 1440,
+    "all_ids": 917,
+    "pairs": 212,
+    "chains": 664,
+    "exact_edges": 876
+   },
+   "authors": {
+    "M1": {
+     "n": 240,
+     "all_ids": 226,
+     "pairs": 3,
+     "chains": 210,
+     "exact_edges": 213
+    },
+    "M2": {
+     "n": 240,
+     "all_ids": 237,
+     "pairs": 0,
+     "chains": 233,
+     "exact_edges": 233
+    },
+    "M3": {
+     "n": 240,
+     "all_ids": 0,
+     "pairs": 0,
+     "chains": 0,
+     "exact_edges": 0
+    },
+    "M4": {
+     "n": 240,
+     "all_ids": 222,
+     "pairs": 117,
+     "chains": 84,
+     "exact_edges": 201
+    },
+    "M5": {
+     "n": 240,
+     "all_ids": 0,
+     "pairs": 0,
+     "chains": 0,
+     "exact_edges": 0
+    },
+    "M6": {
+     "n": 240,
+     "all_ids": 232,
+     "pairs": 92,
+     "chains": 137,
+     "exact_edges": 229
+    }
+   },
+   "all_ids_worlds": 0,
+   "exact_worlds": 0
+  },
+  "b10": {
+   "all_notes": {
+    "n": 1440,
+    "all_ids": 646,
+    "pairs": 22,
+    "chains": 594,
+    "exact_edges": 616
+   },
+   "authors": {
+    "M1": {
+     "n": 240,
+     "all_ids": 104,
+     "pairs": 0,
+     "chains": 102,
+     "exact_edges": 102
+    },
+    "M2": {
+     "n": 240,
+     "all_ids": 206,
+     "pairs": 0,
+     "chains": 200,
+     "exact_edges": 200
+    },
+    "M3": {
+     "n": 240,
+     "all_ids": 0,
+     "pairs": 0,
+     "chains": 0,
+     "exact_edges": 0
+    },
+    "M4": {
+     "n": 240,
+     "all_ids": 169,
+     "pairs": 22,
+     "chains": 130,
+     "exact_edges": 152
+    },
+    "M5": {
+     "n": 240,
+     "all_ids": 0,
+     "pairs": 0,
+     "chains": 0,
+     "exact_edges": 0
+    },
+    "M6": {
+     "n": 240,
+     "all_ids": 167,
+     "pairs": 0,
+     "chains": 162,
+     "exact_edges": 162
+    }
+   },
+   "all_ids_worlds": 0,
+   "exact_worlds": 0
+  },
+  "b5": {
+   "all_notes": {
+    "n": 1440,
+    "all_ids": 246,
+    "pairs": 35,
+    "chains": 201,
+    "exact_edges": 236
+   },
+   "authors": {
+    "M1": {
+     "n": 240,
+     "all_ids": 0,
+     "pairs": 0,
+     "chains": 0,
+     "exact_edges": 0
+    },
+    "M2": {
+     "n": 240,
+     "all_ids": 97,
+     "pairs": 0,
+     "chains": 95,
+     "exact_edges": 95
+    },
+    "M3": {
+     "n": 240,
+     "all_ids": 0,
+     "pairs": 0,
+     "chains": 0,
+     "exact_edges": 0
+    },
+    "M4": {
+     "n": 240,
+     "all_ids": 137,
+     "pairs": 35,
+     "chains": 94,
+     "exact_edges": 129
+    },
+    "M5": {
+     "n": 240,
+     "all_ids": 0,
+     "pairs": 0,
+     "chains": 0,
+     "exact_edges": 0
+    },
+    "M6": {
+     "n": 240,
+     "all_ids": 12,
+     "pairs": 0,
+     "chains": 12,
+     "exact_edges": 12
+    }
+   },
+   "all_ids_worlds": 0,
+   "exact_worlds": 0
+  }
+ },
+ "subsets": {
+  "all_ids": {
+   "n": 201,
+   "domains": {
+    "meeting": 96,
+    "shipping": 105
+   },
+   "explicit": {
+    "n": 201,
+    "estimate_pp": 0.8532704126426861,
+    "ci95_pp": [
+     0.023233614915534745,
+     1.6833072103698374
+    ]
+   },
+   "b50": {
+    "n": 201,
+    "estimate_pp": 2.6988220661398983,
+    "ci95_pp": [
+     1.5623279235224525,
+     3.8353162087573436
+    ]
+   },
+   "difference": {
+    "n": 201,
+    "estimate_pp": 1.845551653497212,
+    "ci95_pp": [
+     0.48779616023329964,
+     3.2033071467611243
+    ]
+   }
+  },
+  "exact_edges": {
+   "n": 4,
+   "domains": {
+    "meeting": 4,
+    "shipping": 0
+   },
+   "explicit": {
+    "n": 4,
+    "estimate_pp": -0.5974264705882176,
+    "ci95_pp": [
+     -11.731495090989014,
+     10.536642149812579
+    ]
+   },
+   "b50": {
+    "n": 4,
+    "estimate_pp": 7.5367647058823355,
+    "ci95_pp": [
+     2.7423115128227322,
+     12.33121789894194
+    ]
+   },
+   "difference": {
+    "n": 4,
+    "estimate_pp": 8.134191176470553,
+    "ci95_pp": [
+     -6.51513334887705,
+     22.783515701818157
+    ]
+   }
+  },
+  "all": {
+   "n": 240,
+   "domains": {
+    "meeting": 120,
+    "shipping": 120
+   },
+   "explicit": {
+    "n": 240,
+    "estimate_pp": 0.6709558823529574,
+    "ci95_pp": [
+     -0.0894189978467773,
+     1.4313307625526923
+    ]
+   },
+   "b50": {
+    "n": 240,
+    "estimate_pp": 2.706035539215695,
+    "ci95_pp": [
+     1.6725449446865097,
+     3.7395261337448806
+    ]
+   },
+   "difference": {
+    "n": 240,
+    "estimate_pp": 2.035079656862738,
+    "ci95_pp": [
+     0.7677529972205239,
+     3.3024063165049524
+    ]
+   }
+  },
+  "meeting": {
+   "n": 120,
+   "domains": {
+    "meeting": 120,
+    "shipping": 0
+   },
+   "explicit": {
+    "n": 120,
+    "estimate_pp": -0.006127450980382235,
+    "ci95_pp": [
+     -1.1355084724034346,
+     1.12325357044267
+    ]
+   },
+   "b50": {
+    "n": 120,
+    "estimate_pp": -0.9451593137254855,
+    "ci95_pp": [
+     -2.2757889583906046,
+     0.3854703309396334
+    ]
+   },
+   "difference": {
+    "n": 120,
+    "estimate_pp": -0.9390318627451034,
+    "ci95_pp": [
+     -2.66980583547119,
+     0.7917421099809835
+    ]
+   }
+  },
+  "shipping": {
+   "n": 120,
+   "domains": {
+    "meeting": 0,
+    "shipping": 120
+   },
+   "explicit": {
+    "n": 120,
+    "estimate_pp": 1.3480392156862975,
+    "ci95_pp": [
+     0.32788989718941125,
+     2.368188534183184
+    ]
+   },
+   "b50": {
+    "n": 120,
+    "estimate_pp": 6.357230392156876,
+    "ci95_pp": [
+     5.058889876580014,
+     7.655570907733739
+    ]
+   },
+   "difference": {
+    "n": 120,
+    "estimate_pp": 5.00919117647058,
+    "ci95_pp": [
+     3.2946258650676006,
+     6.723756487873558
+    ]
+   }
+  }
+ },
+ "leave_out": {
+  "M1": {
+   "own_pp": {
+    "explicit": 0.8680555555555587,
+    "b50": 5.820707070707074
+   },
+   "slopes_pp": {
+    "pairs": 18,
+    "explicit": -0.21403585941384576,
+    "b50": 2.174782654672481
+   }
+  },
+  "M2": {
+   "own_pp": {
+    "explicit": 0.8680555555555577,
+    "b50": 0.8412247474747522
+   },
+   "slopes_pp": {
+    "pairs": 18,
+    "explicit": 0.6273494496669735,
+    "b50": -0.24794273352211613
+   }
+  },
+  "M3": {
+   "own_pp": {
+    "explicit": 0.43244949494952367,
+    "b50": 2.238005050505103
+   },
+   "slopes_pp": {
+    "pairs": 18,
+    "explicit": 0.48369150455802884,
+    "b50": -0.08922210229577666
+   }
+  },
+  "M4": {
+   "own_pp": {
+    "explicit": 0.9406565656565979,
+    "b50": 3.374368686868741
+   },
+   "slopes_pp": {
+    "pairs": 18,
+    "explicit": 0.46665336423456716,
+    "b50": 0.2655760060104445
+   }
+  },
+  "M5": {
+   "own_pp": {
+    "explicit": 0.4123263888888758,
+    "b50": 1.0489004629629495
+   },
+   "slopes_pp": {
+    "pairs": 16,
+    "explicit": 0.6444824698130259,
+    "b50": 0.235332641830607
+   }
+  },
+  "M6": {
+   "own_pp": {
+    "explicit": 0.539641203703717,
+    "b50": 3.0338541666666727
+   },
+   "slopes_pp": {
+    "pairs": 16,
+    "explicit": -0.9823585412068466,
+    "b50": 3.465756694629244
+   }
+  }
+ },
+ "slope_difference": {
+  "estimate_pp": 0.3037934978882352,
+  "domains_pp": {
+   "meeting": -0.20660522675446963,
+   "shipping": 0.8141922225309399
+  },
+  "ci95_pp": [
+   -0.23254600841404355,
+   0.8646687036401522
+  ],
+  "fixed_ci95_pp": [
+   -0.18594352463599265,
+   0.8048527602812933
+  ]
+ }
+}

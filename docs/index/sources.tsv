@@ -1,0 +1,81 @@
+﻿result	page	label	experiment	manuscript_line	generated	sources	selector	basis
+Table 1	6	tab:benchmark	R02 R09 R10	main.tex:261	results/generated/tab-benchmark.tex	data/results/paper/analysis.json | data/results/paper/mixed.json	legacy.<task>, mixed.<task>	calculation
+Table 2	6	tab:secondary	R29 R30 R31 R32	main.tex:305	results/generated/tab-secondary.tex	data/results/paper/analysis.json	graph.secondary.E5–E8	calculation
+Table 3	7	tab:direction	R06 R10 R28 R30 R35 A2	main.tex:370	results/generated/tab-direction.tex	data/results/paper/analysis.json | data/results/E12/mediation_input.csv | code/analysis/A2_contexts.csv	legacy.pooled / posthoc.swaps / matched,pooled,R|H1|H2	calculation
+Table 4	7	tab:free	R28 R30 R35	main.tex:390	results/generated/tab-free.tex	data/results/paper/analysis.json	graph.arms / domains / posthoc.swaps	calculation
+Table 5	11	tab:models	R01	appendix.tex:19		code/idiolects/configs/models.yaml	models.M1–M6,S,J，revision 前八位	protocol or example
+Table 6	13	tab:pairs	R06 R35	appendix.tex:118	results/generated/tab-pairs.tex	data/results/paper/analysis.json | data/results/E12/mediation_input.csv	posthoc.swaps.b50.pairs / 13 对重抽	calculation
+Table 7	13	tab:directiontask	R06 R10 R35	appendix.tex:134	results/generated/tab-direction-task.tex	data/results/paper/analysis.json | data/results/E12/mediation_input.csv	legacy.<task>.clustered / 对称互换	calculation
+Table 8	14	tab:attribution	R05	appendix.tex:153	results/generated/tab-attribution.tex	data/results/dialects_v2/E1.json	variants.full,format,first12,middle12	calculation
+Table 9	14	tab:within	R04	appendix.tex:172	results/generated/tab-within.tex	results/experiment_record.md	R04 见原记录行索引	record transcription
+Table 10	14	tab:recall	R04	appendix.tex:189	results/generated/tab-recall.tex	results/experiment_record.md	R04 见原记录行索引	record transcription
+Table 11	14	tab:rw-id	R04	appendix.tex:203	results/generated/tab-rw-id.tex	results/experiment_record.md	R04 见原记录行索引	record transcription
+Table 12	15	tab:familiarity	R06 R10	appendix.tex:228	results/generated/tab-familiarity.tex	data/results/paper/analysis.json	legacy.<task>.clustered, *_rank, own_ranks	calculation
+Table 13	15	tab:units	R06	appendix.tex:244	results/generated/tab-units.tex	results/experiment_record.md	R06 见原记录行索引	record transcription
+Table 14	15	tab:reference	R09	appendix.tex:265	results/generated/tab-reference.tex	results/experiment_record.md	R09 见原记录行索引	record transcription
+Table 15	15	tab:pairing	R10	appendix.tex:286	results/generated/tab-pairing.tex	results/experiment_record.md	R10 见原记录行索引	record transcription
+Table 16	16	tab:variance	R10	appendix.tex:300	results/generated/tab-variance.tex	results/experiment_record.md	R10 见原记录行索引	record transcription
+Table 17	16	tab:length	R10	appendix.tex:319	results/generated/tab-length.tex	results/experiment_record.md	R10 见原记录行索引	record transcription
+Table 18	16	tab:probe	R11	appendix.tex:338	results/generated/tab-probe.tex	results/experiment_record.md	R11 见原记录行索引	record transcription
+Table 19	16	tab:alfsub	R11	appendix.tex:352	results/generated/tab-alfsub.tex	results/experiment_record.md	R11 见原记录行索引	record transcription
+Table 20	17	tab:transfer	R08	appendix.tex:379	results/generated/tab-transfer.tex	data/results/paper/analysis.json	transfer.historical	calculation
+Table 21	17	tab:budgets	R13	appendix.tex:392	results/generated/tab-budgets.tex	data/results/paper/analysis.json	legacy.<task>.budgets	calculation
+Table 22	17	tab:family	R12	appendix.tex:417	results/generated/tab-family.tex	results/experiment_record.md	R12 见原记录行索引	record transcription
+Table 23	17	tab:kfr	R16	appendix.tex:437	results/generated/tab-kfr.tex	results/experiment_record.md	R16 见原记录行索引	record transcription
+Table 24	18	tab:content	R16	appendix.tex:453	results/generated/tab-content.tex	results/experiment_record.md	R16 见原记录行索引	record transcription
+Table 25	18	tab:robust	R17 R18 R20 R22	appendix.tex:481	results/generated/tab-robust.tex	results/experiment_record.md	R17 R18 R20 R22 见原记录行索引	record transcription
+Table 26	18	tab:gain	R17 R18 R22	appendix.tex:494	results/generated/tab-robust-gain.tex	results/experiment_record.md	R17 R18 R22 见原记录行索引	record transcription
+Table 27	18	tab:gate	R17	appendix.tex:507	results/generated/tab-gate.tex	results/experiment_record.md	R17 见原记录行索引	record transcription
+Table 28	18	tab:prompts	R22	appendix.tex:523	results/generated/tab-prompts.tex	results/experiment_record.md	R22 见原记录行索引	record transcription
+Table 29	19	tab:groups	R14	appendix.tex:541	results/generated/tab-groups.tex	results/experiment_record.md	R14 见原记录行索引	record transcription
+Table 30	19	tab:readerself	R14	appendix.tex:558	results/generated/tab-readerself.tex	results/experiment_record.md	R14 见原记录行索引	record transcription
+Table 31	20	tab:qtype	R16	appendix.tex:572	results/generated/tab-qtype.tex	results/experiment_record.md	R16 见原记录行索引	record transcription
+Table 32	20	tab:upgrade	R19	appendix.tex:591	results/generated/tab-upgrade.tex	results/experiment_record.md	R19 见原记录行索引	record transcription
+Table 33	20	tab:version	R19	appendix.tex:606	results/generated/tab-version.tex	results/experiment_record.md	R19 见原记录行索引	record transcription
+Table 34	20	tab:style	R07	appendix.tex:627	results/generated/tab-style.tex	results/experiment_record.md	R07 见原记录行索引	record transcription
+Table 35	20	tab:distance	R07	appendix.tex:641	results/generated/tab-distance.tex	results/experiment_record.md	R07 见原记录行索引	record transcription
+Table 36	20	tab:mediation	R07	appendix.tex:659	results/generated/tab-mediation.tex	results/experiment_record.md	R07 见原记录行索引	record transcription
+Table 37	21	tab:errors	R15	appendix.tex:678	results/generated/tab-errors.tex	results/experiment_record.md	R15 见原记录行索引	record transcription
+Table 38	21	tab:answers	R15	appendix.tex:697	results/generated/tab-answers.tex	results/experiment_record.md	R15 见原记录行索引	record transcription
+Table 39	21	tab:intervene	R21	appendix.tex:720	results/generated/tab-intervene.tex	results/experiment_record.md	R21 见原记录行索引	record transcription
+Table 40	21	tab:contrasts	R21	appendix.tex:734	results/generated/tab-contrasts.tex	results/experiment_record.md	R21 见原记录行索引	record transcription
+Table 41	22	tab:suffix	R21	appendix.tex:748	results/generated/tab-suffix.tex	results/experiment_record.md	R21 见原记录行索引	record transcription
+Table 42	22	tab:paths	R28	appendix.tex:826	results/generated/tab-paths.tex	results/experiment_record.md	R28 见原记录行索引	record transcription
+Table 43	22	tab:ctrlreader	R28	appendix.tex:841	results/generated/tab-ctrlreader.tex	results/experiment_record.md	R28 见原记录行索引	record transcription
+Table 44	23	tab:arms	R28 R29 R30 R31 R32	appendix.tex:862	results/generated/tab-arms.tex	data/results/paper/analysis.json	graph.arms / graph.domains	calculation
+Table 45	23	tab:missing	R29	appendix.tex:879	results/generated/tab-missing.tex	results/experiment_record.md	R29 见原记录行索引	record transcription
+Table 46	23	tab:freediag	R30	appendix.tex:898	results/generated/tab-freediag.tex	results/experiment_record.md	R30 见原记录行索引	record transcription
+Table 47	23	tab:similar	R31	appendix.tex:918	results/generated/tab-similar.tex	results/experiment_record.md	R31 见原记录行索引	record transcription
+Table 48	23	tab:switch	R32	appendix.tex:936	results/generated/tab-switch.tex	results/experiment_record.md	R32 见原记录行索引	record transcription
+Table 49	23	tab:slopes	R33 R34	appendix.tex:953	results/generated/tab-slopes.tex	results/experiment_record.md	R33 R34 见原记录行索引	record transcription
+Table 50	24	tab:layout	R36	appendix.tex:979	results/generated/tab-layout.tex	results/experiment_record.md	R36 见原记录行索引	record transcription
+Table 51	24	tab:subsets	R34	appendix.tex:993	results/generated/tab-subsets.tex	results/experiment_record.md	R34 见原记录行索引	record transcription
+Table 52	24	tab:verify	R34	appendix.tex:1007	results/generated/tab-verify.tex	results/experiment_record.md	R34 见原记录行索引	record transcription
+Table 53	24	tab:alldirections	R35	appendix.tex:1025	results/generated/tab-alldirections.tex	results/experiment_record.md	R35 见原记录行索引	record transcription
+Table 54	24	tab:deletions	R33	appendix.tex:1045	results/generated/tab-deletions.tex	data/results/paper/analysis.json	transfer.deletions	calculation
+Table 55	24	tab:readers	R48	appendix.tex:1065	results/generated/tab-readers.tex	results/experiment_record.md	R48 见原记录行索引	record transcription
+Table 56	24	tab:notation	R38	appendix.tex:1085	results/generated/tab-notation.tex	results/experiment_record.md	R38 见原记录行索引	record transcription
+Table 57	25	tab:notationsens	R38	appendix.tex:1102	results/generated/tab-notationsens.tex	results/experiment_record.md	R38 见原记录行索引	record transcription
+Table 58	25	tab:layouts	R39	appendix.tex:1123	results/generated/tab-layouts.tex	results/experiment_record.md	R39 见原记录行索引	record transcription
+Table 59	26	tab:ordertopic	R39	appendix.tex:1137	results/generated/tab-ordertopic.tex	results/experiment_record.md	R39 见原记录行索引	record transcription
+Table 60	26	tab:orderreader	R39	appendix.tex:1151	results/generated/tab-orderreader.tex	results/experiment_record.md	R39 见原记录行索引	record transcription
+Table 61	26	tab:orderconn	R39	appendix.tex:1165	results/generated/tab-orderconn.tex	results/experiment_record.md	R39 见原记录行索引	record transcription
+Table 62	26	tab:connector	R40	appendix.tex:1183	results/generated/tab-connector.tex	results/experiment_record.md	R40 见原记录行索引	record transcription
+Table 63	27	tab:a1	A1 R28 R30	appendix.tex:1232	results/generated/tab-a1.tex	code/analysis/A1_graphs.csv | data/results/paper/analysis.json	arm×context / graph.arms	calculation
+Table 64	27	tab:context	A2	appendix.tex:1248	results/generated/tab-a2-context.tex	code/analysis/A2_contexts.csv	matched,pooled × N,R,H1,H2	calculation
+Table 65	27	tab:judges	A3	appendix.tex:1265	results/generated/tab-a3.tex	code/analysis/A3_judges.csv	rule × longmemeval	calculation
+Table 66	27	tab:bestwriter	A2	appendix.tex:1281	results/generated/tab-a2-best.tex	code/analysis/A2_contexts.csv	matched,pooled × best_for_each_reader,best_writer,best_success_writer	calculation
+Table 67	27	tab:judgehuman	A4	appendix.tex:1329	results/generated/tab-a4-judge.tex	results/human_check/summary.json	judge_metrics[overall]	human aggregates
+Table 68	28	tab:human	A4	appendix.tex:1348	results/generated/tab-a4-writer.tex	results/human_check/summary.json	writer_success	human aggregates
+Table 69	29	tab:writers	R06 R10	appendix.tex:1479	results/generated/tab-writers.tex	data/results/E12/mediation_input.csv	writer × reader × task	calculation
+Table 70	30	tab:policy	R37 R42	appendix.tex:1498	results/generated/tab-policy.tex	data/results/paper/analysis.json	posthoc.policy	calculation
+Table 71	30	tab:picks	R37 R42	appendix.tex:1522	results/generated/tab-picks.tex	results/experiment_record.md	R37 R42 见原记录行索引	record transcription
+Table 72	31	tab:custom	R37 R42	appendix.tex:1536	results/generated/tab-custom.tex	results/experiment_record.md | data/results/paper/analysis.json	R37，50词的精度按 posthoc.policy.b50.gaps.common_self	record transcription
+Table 73	31	tab:matrices	R06 R10 R28 R30	appendix.tex:1564	results/generated/mat-alfworld.tex | results/generated/mat-b50.tex | results/generated/mat-explicit.tex | results/generated/mat-longmemeval.tex | results/generated/mat-musique.tex | results/generated/mat-nll.tex | results/generated/mat-succ.tex	data/results/E12/mediation_input.csv | data/results/dialects_v2/test-d/score.json	E12: xsur,success / arms.explicit,b50	calculation
+Table 74	32	tab:prespec	计划	appendix.tex:1588		code/docs/prereg_v1.md | code/docs/dialects_v2/PLAN_D.md | code/docs/dialects_v2/ORDER.md | code/docs/dialects_v2/NOTATION.md | docs/PLAN_v1_frozen.md	预设日期与状态，文字表	protocol or example
+Table 75	32	tab:index	导航	appendix.tex:1629		docs/index/manual_tables.tsv	app:* 交叉引用，导航表	protocol or example
+Figure 1	2	fig:assign	R06 R10	main.tex:48	results/generated/fig-assign.dat | results/generated/fig-mat-nll.dat | results/generated/fig-mat-succ.dat | results/generated/numbers.tex	data/results/E12/mediation_input.csv	6×6 均值，720 排列含单列绘制的全自读点	calculation
+Figure 2	6	fig:order	R39	main.tex:335	results/generated/fig-order.tex	data/results/paper/analysis.json	order.levels	calculation
+Figure 3	8	fig:swap	R06 R35	main.tex:363	results/generated/fig-nll-same.dat | results/generated/fig-nll-self.dat | results/generated/fig-free-same.dat | results/generated/fig-free-self.dat	data/results/E12/mediation_input.csv | data/results/paper/analysis.json	跨家族 13 对 / posthoc.swaps.b50	calculation
+Figure 4	11	fig:overview	R02 R06 R10	appendix.tex:11	results/generated/numbers.tex	data/results/paper/analysis.json | data/results/E12/mediation_input.csv	设计示意，nllAbs 和最佳作者	calculation
+Figure 5	16	fig:notes	R30	appendix.tex:787		data/results/dialects_v2/test-d/write_M2.json | data/results/dialects_v2/test-d/write_M3.json | data/results/dialects_v2/test-d/write_M5.json	test-d-0001 / notes.b50.note，三段原文	protocol or example

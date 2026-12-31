@@ -8,7 +8,7 @@
 
 在项目根目录的 Bash 下执行 `bash code/analysis/reproduce.sh`。脚本读取本项目已归档的数据并重建本目录的派生数组、CSV、JSON 和 Excel，不启动推理服务。也可只运行 `python -B code/analysis/verify.py` 独立检查本目录的统计结果。运行时请使用已装好依赖的 Python，保持断言开启。
 
-本地环境为 Python 3.12.3、NumPy 2.3.5、SciPy 1.18.1、openpyxl 3.1.5、R 4.5.3、lme4 2.0.6，加载项目代码还用到 PyYAML 等项目依赖。入口脚本会优先使用已有的 machine-idiolects 环境。Excel 文件的创建时间会随复算变化。
+本地环境为 Python 3.12.3、NumPy 2.3.5、SciPy 1.18.1、openpyxl 3.1.5、R 4.5.3、lme4 2.0.6，加载项目代码还用到 PyYAML 等项目依赖。入口脚本使用 PYTHON 环境变量指定的解释器，默认使用 python3。建议在仓库根目录执行 python -B reproduce.py --full，在临时副本中复算。Excel 文件的创建时间会随复算变化。
 
 ## 输入和完整性
 

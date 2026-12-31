@@ -1,0 +1,65 @@
+row,col,value
+M1 Qwen3-8B,Words per sentence,14.06
+M1 Qwen3-8B,Bullet or header lines (%),2.47
+M1 Qwen3-8B,Abbreviations per 100 words,0.73
+M1 Qwen3-8B,Undefined acronyms per 100 words,0.63
+M1 Qwen3-8B,Pronoun-to-noun ratio,0.10
+M1 Qwen3-8B,Numbers per 100 words,2.07
+M1 Qwen3-8B,Type–token ratio,0.72
+M1 Qwen3-8B,Key-value or JSON lines (%),8.40
+M2 Qwen3-14B,Words per sentence,13.98
+M2 Qwen3-14B,Bullet or header lines (%),4.71
+M2 Qwen3-14B,Abbreviations per 100 words,0.98
+M2 Qwen3-14B,Undefined acronyms per 100 words,0.90
+M2 Qwen3-14B,Pronoun-to-noun ratio,0.06
+M2 Qwen3-14B,Numbers per 100 words,3.50
+M2 Qwen3-14B,Type–token ratio,0.75
+M2 Qwen3-14B,Key-value or JSON lines (%),19.30
+M3 Ministral-8B,Words per sentence,9.34
+M3 Ministral-8B,Bullet or header lines (%),59.27
+M3 Ministral-8B,Abbreviations per 100 words,0.99
+M3 Ministral-8B,Undefined acronyms per 100 words,0.78
+M3 Ministral-8B,Pronoun-to-noun ratio,0.02
+M3 Ministral-8B,Numbers per 100 words,5.16
+M3 Ministral-8B,Type–token ratio,0.75
+M3 Ministral-8B,Key-value or JSON lines (%),1.18
+M4 Mistral-NeMo-12B,Words per sentence,8.47
+M4 Mistral-NeMo-12B,Bullet or header lines (%),37.63
+M4 Mistral-NeMo-12B,Abbreviations per 100 words,1.42
+M4 Mistral-NeMo-12B,Undefined acronyms per 100 words,1.10
+M4 Mistral-NeMo-12B,Pronoun-to-noun ratio,0.02
+M4 Mistral-NeMo-12B,Numbers per 100 words,5.45
+M4 Mistral-NeMo-12B,Type–token ratio,0.81
+M4 Mistral-NeMo-12B,Key-value or JSON lines (%),27.54
+M5 Llama-3.1-8B,Words per sentence,10.77
+M5 Llama-3.1-8B,Bullet or header lines (%),84.89
+M5 Llama-3.1-8B,Abbreviations per 100 words,0.81
+M5 Llama-3.1-8B,Undefined acronyms per 100 words,0.68
+M5 Llama-3.1-8B,Pronoun-to-noun ratio,0.03
+M5 Llama-3.1-8B,Numbers per 100 words,5.01
+M5 Llama-3.1-8B,Type–token ratio,0.67
+M5 Llama-3.1-8B,Key-value or JSON lines (%),0.12
+M6 Gemma-3-12B,Words per sentence,11.67
+M6 Gemma-3-12B,Bullet or header lines (%),26.56
+M6 Gemma-3-12B,Abbreviations per 100 words,1.11
+M6 Gemma-3-12B,Undefined acronyms per 100 words,0.69
+M6 Gemma-3-12B,Pronoun-to-noun ratio,0.07
+M6 Gemma-3-12B,Numbers per 100 words,3.34
+M6 Gemma-3-12B,Type–token ratio,0.76
+M6 Gemma-3-12B,Key-value or JSON lines (%),0.74
+"Writer–reader distance effect, logit per SD [95% CI]",Words per sentence,"0.02 [-0.02, 0.06]"
+"Writer–reader distance effect, logit per SD [95% CI]",Bullet or header lines (%),"0.04 [0.00, 0.08]"
+"Writer–reader distance effect, logit per SD [95% CI]",Abbreviations per 100 words,"-0.02 [-0.05, 0.02]"
+"Writer–reader distance effect, logit per SD [95% CI]",Undefined acronyms per 100 words,"-0.02 [-0.05, 0.02]"
+"Writer–reader distance effect, logit per SD [95% CI]",Pronoun-to-noun ratio,"0.05 [0.02, 0.09]"
+"Writer–reader distance effect, logit per SD [95% CI]",Numbers per 100 words,"0.04 [0.00, 0.08]"
+"Writer–reader distance effect, logit per SD [95% CI]",Type–token ratio,"-0.00 [-0.03, 0.03]"
+"Writer–reader distance effect, logit per SD [95% CI]",Key-value or JSON lines (%),"-0.00 [-0.04, 0.04]"
+P1 paraphrases (reference),Words per sentence,12.45
+P1 paraphrases (reference),Bullet or header lines (%),3.02
+P1 paraphrases (reference),Abbreviations per 100 words,0.95
+P1 paraphrases (reference),Undefined acronyms per 100 words,0.80
+P1 paraphrases (reference),Pronoun-to-noun ratio,0.06
+P1 paraphrases (reference),Numbers per 100 words,4.63
+P1 paraphrases (reference),Type–token ratio,0.76
+P1 paraphrases (reference),Key-value or JSON lines (%),4.21

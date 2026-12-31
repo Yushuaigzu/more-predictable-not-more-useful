@@ -1,0 +1,355 @@
+{
+  "strata": [
+    {
+      "writer": "M1",
+      "stratum": "disagree",
+      "N": 96,
+      "n": 20,
+      "positive": 17,
+      "judge1": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 3,
+        "fn": 17
+      },
+      "judge2": {
+        "tp": 17,
+        "fp": 3,
+        "tn": 0,
+        "fn": 0
+      }
+    },
+    {
+      "writer": "M1",
+      "stratum": "both_correct",
+      "N": 672,
+      "n": 15,
+      "positive": 15,
+      "judge1": {
+        "tp": 15,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0
+      },
+      "judge2": {
+        "tp": 15,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0
+      }
+    },
+    {
+      "writer": "M1",
+      "stratum": "both_wrong",
+      "N": 924,
+      "n": 15,
+      "positive": 3,
+      "judge1": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 12,
+        "fn": 3
+      },
+      "judge2": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 12,
+        "fn": 3
+      }
+    },
+    {
+      "writer": "M2",
+      "stratum": "disagree",
+      "N": 88,
+      "n": 20,
+      "positive": 18,
+      "judge1": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 18
+      },
+      "judge2": {
+        "tp": 18,
+        "fp": 2,
+        "tn": 0,
+        "fn": 0
+      }
+    },
+    {
+      "writer": "M2",
+      "stratum": "both_correct",
+      "N": 693,
+      "n": 15,
+      "positive": 15,
+      "judge1": {
+        "tp": 15,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0
+      },
+      "judge2": {
+        "tp": 15,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0
+      }
+    },
+    {
+      "writer": "M2",
+      "stratum": "both_wrong",
+      "N": 911,
+      "n": 15,
+      "positive": 3,
+      "judge1": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 12,
+        "fn": 3
+      },
+      "judge2": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 12,
+        "fn": 3
+      }
+    },
+    {
+      "writer": "M3",
+      "stratum": "disagree",
+      "N": 84,
+      "n": 20,
+      "positive": 18,
+      "judge1": {
+        "tp": 1,
+        "fp": 0,
+        "tn": 2,
+        "fn": 17
+      },
+      "judge2": {
+        "tp": 17,
+        "fp": 2,
+        "tn": 0,
+        "fn": 1
+      }
+    },
+    {
+      "writer": "M3",
+      "stratum": "both_correct",
+      "N": 522,
+      "n": 15,
+      "positive": 15,
+      "judge1": {
+        "tp": 15,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0
+      },
+      "judge2": {
+        "tp": 15,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0
+      }
+    },
+    {
+      "writer": "M3",
+      "stratum": "both_wrong",
+      "N": 1086,
+      "n": 15,
+      "positive": 2,
+      "judge1": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 13,
+        "fn": 2
+      },
+      "judge2": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 13,
+        "fn": 2
+      }
+    },
+    {
+      "writer": "M4",
+      "stratum": "disagree",
+      "N": 72,
+      "n": 20,
+      "positive": 18,
+      "judge1": {
+        "tp": 1,
+        "fp": 0,
+        "tn": 2,
+        "fn": 17
+      },
+      "judge2": {
+        "tp": 17,
+        "fp": 2,
+        "tn": 0,
+        "fn": 1
+      }
+    },
+    {
+      "writer": "M4",
+      "stratum": "both_correct",
+      "N": 643,
+      "n": 15,
+      "positive": 15,
+      "judge1": {
+        "tp": 15,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0
+      },
+      "judge2": {
+        "tp": 15,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0
+      }
+    },
+    {
+      "writer": "M4",
+      "stratum": "both_wrong",
+      "N": 977,
+      "n": 15,
+      "positive": 1,
+      "judge1": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 14,
+        "fn": 1
+      },
+      "judge2": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 14,
+        "fn": 1
+      }
+    },
+    {
+      "writer": "M5",
+      "stratum": "disagree",
+      "N": 50,
+      "n": 20,
+      "positive": 18,
+      "judge1": {
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 16
+      },
+      "judge2": {
+        "tp": 16,
+        "fp": 2,
+        "tn": 0,
+        "fn": 2
+      }
+    },
+    {
+      "writer": "M5",
+      "stratum": "both_correct",
+      "N": 566,
+      "n": 15,
+      "positive": 15,
+      "judge1": {
+        "tp": 15,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0
+      },
+      "judge2": {
+        "tp": 15,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0
+      }
+    },
+    {
+      "writer": "M5",
+      "stratum": "both_wrong",
+      "N": 1076,
+      "n": 15,
+      "positive": 3,
+      "judge1": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 12,
+        "fn": 3
+      },
+      "judge2": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 12,
+        "fn": 3
+      }
+    },
+    {
+      "writer": "M6",
+      "stratum": "disagree",
+      "N": 93,
+      "n": 20,
+      "positive": 18,
+      "judge1": {
+        "tp": 1,
+        "fp": 1,
+        "tn": 1,
+        "fn": 17
+      },
+      "judge2": {
+        "tp": 17,
+        "fp": 1,
+        "tn": 1,
+        "fn": 1
+      }
+    },
+    {
+      "writer": "M6",
+      "stratum": "both_correct",
+      "N": 926,
+      "n": 15,
+      "positive": 15,
+      "judge1": {
+        "tp": 15,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0
+      },
+      "judge2": {
+        "tp": 15,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0
+      }
+    },
+    {
+      "writer": "M6",
+      "stratum": "both_wrong",
+      "N": 673,
+      "n": 15,
+      "positive": 4,
+      "judge1": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 11,
+        "fn": 4
+      },
+      "judge2": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 11,
+        "fn": 4
+      }
+    }
+  ],
+  "negative_weight_squares": {
+    "M1": 45603.84,
+    "M2": 44301.17333333333,
+    "M3": 89145.2,
+    "M4": 59418.83555555555,
+    "M5": 72064.39555555556,
+    "M6": 22603.700555555555,
+    "overall": 391193.83166666667
+  }
+}

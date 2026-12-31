@@ -1,0 +1,265 @@
+{
+  "component_versions": {
+    "full_prefix_version": "multiline_v2",
+    "lme_variant": "lme_oracle_v1",
+    "reader_version": "fold_system_v1",
+    "writer_version": "c3_v4"
+  },
+  "decoding": {
+    "max_tokens_answer": 128,
+    "max_tokens_step": 256,
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "experiment": {
+    "budgets": [
+      "medium"
+    ],
+    "conditions": [
+      {
+        "bound": null,
+        "budget_unit": "words",
+        "framing": null,
+        "n_samples": 1,
+        "name": "src_M2",
+        "probe": false,
+        "reader_prompt": "default",
+        "source": "M2",
+        "temperature": 0.0,
+        "transform": null,
+        "writer_prompt": "default"
+      }
+    ],
+    "n_per_task": 150,
+    "readers": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5",
+      "M6"
+    ],
+    "split": "test",
+    "tasks": [
+      "alfworld",
+      "musique",
+      "longmemeval"
+    ],
+    "variants": {
+      "R2": {
+        "conditions": {
+          "src_M2": {
+            "source": "M2"
+          }
+        }
+      },
+      "R3": {
+        "conditions": {
+          "sampled": {
+            "n_samples": 3,
+            "temperature": 0.7
+          }
+        }
+      },
+      "R4": {
+        "conditions": {
+          "writer_alt": {
+            "writer_prompt": "default_alt"
+          }
+        }
+      },
+      "R5": {
+        "conditions": {
+          "reader_alt": {
+            "reader_prompt": "alt"
+          }
+        }
+      },
+      "R6": {
+        "conditions": {
+          "default": {}
+        },
+        "readers": [
+          "M1",
+          "M2",
+          "M3",
+          "M4",
+          "M5",
+          "M6",
+          "X1"
+        ],
+        "writers": [
+          "M1",
+          "M2",
+          "M3",
+          "M4",
+          "M5",
+          "M6",
+          "X1"
+        ]
+      },
+      "R7": {
+        "conditions": {
+          "tok_budget": {
+            "budget_unit": "tokens"
+          }
+        }
+      },
+      "R8": {
+        "conditions": {
+          "default": {}
+        },
+        "readers": [
+          "M1",
+          "M2",
+          "M3",
+          "M4",
+          "M5",
+          "M6",
+          "X4"
+        ],
+        "writers": [
+          "M1",
+          "M2",
+          "M3",
+          "M4",
+          "M5",
+          "M6",
+          "X4"
+        ]
+      }
+    },
+    "writers": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5",
+      "M6"
+    ]
+  },
+  "instance_hash": "dc8acde699b30924068474a629dbbfbdd5ad9c225d508ba41d35f40f00fe45d5",
+  "models": {
+    "M1": {
+      "chat_kwargs": {
+        "enable_thinking": false
+      },
+      "execution_id": "vllm-0.10.2_torch-2.8.0_bf16_single_seed13",
+      "family": "qwen",
+      "hf_id": "Qwen/Qwen3-8B",
+      "max_context": 32768,
+      "name": "Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "size": "small"
+    },
+    "M2": {
+      "chat_kwargs": {
+        "enable_thinking": false
+      },
+      "execution_id": "vllm-0.10.2_torch-2.8.0_bf16_single_seed13",
+      "family": "qwen",
+      "hf_id": "Qwen/Qwen3-14B",
+      "max_context": 32768,
+      "name": "Qwen3-14B",
+      "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+      "size": "large"
+    },
+    "M3": {
+      "execution_id": "vllm-0.10.2_torch-2.8.0_bf16_single_seed13",
+      "family": "mistral",
+      "hf_id": "mistralai/Ministral-8B-Instruct-2410",
+      "max_context": 32768,
+      "name": "Ministral-8B",
+      "revision": "2f494a194c5b980dfb9772cb92d26cbb671fce5a",
+      "size": "small",
+      "vllm_args": "--tokenizer-mode mistral --config-format mistral --load-format mistral"
+    },
+    "M4": {
+      "execution_id": "vllm-0.10.2_torch-2.8.0_bf16_single_seed13_maxseq4",
+      "family": "mistral",
+      "hf_id": "mistralai/Mistral-Nemo-Instruct-2407",
+      "max_context": 32768,
+      "max_num_seqs": 4,
+      "name": "Mistral-NeMo-12B",
+      "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3",
+      "size": "large"
+    },
+    "M5": {
+      "execution_id": "vllm-0.10.2_torch-2.8.0_bf16_single_seed13_maxseq1",
+      "family": "llama",
+      "hf_id": "meta-llama/Llama-3.1-8B-Instruct",
+      "max_context": 32768,
+      "max_num_seqs": 1,
+      "name": "Llama-3.1-8B",
+      "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+      "size": "small"
+    },
+    "M6": {
+      "execution_id": "vllm-0.10.2_torch-2.8.0_bf16_single_seed13_maxseq2",
+      "family": "gemma",
+      "hf_id": "google/gemma-3-12b-it",
+      "max_context": 32768,
+      "max_num_seqs": 2,
+      "name": "Gemma-3-12B",
+      "revision": "96b6f1eccf38110c56df3a15bffe176da04bfd80",
+      "size": "large"
+    }
+  },
+  "prompts": {
+    "agent_alfworld.txt": "0940835172e8d5cd49711f5840861cd78189895f99f42763f348c58259ed9e88",
+    "agent_musique.txt": "d4997baf98904e07f1661fe7b4015cd4ca14c620d7371538173364ac5d2254e3",
+    "judge_claims.txt": "fce48f1a3430a42b81d59a49879756a66cd27f4a43e3dee2bd08c2fd1df015e4",
+    "judge_error.txt": "b8a988af0cf304b013f7935153187416588e8f83b7d19fdf772f7e07086bd407",
+    "judge_fact.txt": "aeb1c2b660e08b6f8bdfe2fdac83e0f75b50db77f4f6c7ae15847118a41718e0",
+    "judge_lme.txt": "1baff6440c751f7493f03c214915afae0798bb5827b9c73d6776893dcf5b0cf2",
+    "judge_support.txt": "20ad57151a807e32cc0605e1b92545e2ac12847dfa3cf2195c7a4b8545cb2e09",
+    "longmemeval_judge.json": "69d9c50753661167a3250204673c666c9b7868e90314b8dc9e70eff03812d39a",
+    "paraphrase.txt": "52c486ce7e9ee8b7cafe49e309121af12619174d16c12d2342697ee594787518",
+    "probe.txt": "90234c76237dc1adf9ba04570f04620bd59a6e832bc1b134f0270f2e47a94c09",
+    "reader/alfworld_action_feedback.txt": "3cd0f0b6036b960018de8d27613850d7cc7dbf64cd21404cd1125a8f74f51eb6",
+    "reader_full.txt": "3eba15af227e4b9d983e6c95242de9618d9f5fbefd0be9f27244c30e0f41d6b8",
+    "reader_lme_alt.txt": "e55dfbc02f3f0eb30dc417331a55435ba6f03d58f2425047040ae0094bcc0c27",
+    "reader_lme_default.txt": "647d48d4c706b3537ffecc28d7fd5c57c8c4bb818c9a41b5f7dcb21b8f024d46",
+    "reader_lme_full.txt": "4ecb29ae1d90c4aaf58ce78e81a18ac351144c041b52dc9b13341d061bb46b5d",
+    "reader_notes_alt.txt": "6f2d7ce160bb8230dbcf5dec5da1153aec1819466ec73287fa7782481977b388",
+    "reader_notes_default.txt": "0fff4cbd8f106147b0da252456ff4b1c0e89da9258ad3be91c21d901b0ac0b16",
+    "source/agent_musique.txt": "3ec4a231413175cb9ae7dbc6dc2621ac3fdc2f497166daf7d90672af34dfb072",
+    "writer_default_agent.txt": "dbaa7d0a072ebbb679ea701bac37724a30e9fb6e8b97e46be0b5355c06ebd840",
+    "writer_default_alt_agent.txt": "fe2695d2408833bbaaaf847769044bea3bb9dfcf5977e6fd78ea26557d82d21a",
+    "writer_default_alt_memory.txt": "0c9c9e9fedff96a1219443fec9127a110dab53cbcc0934f0fdd7b02d49d5d3cc",
+    "writer_default_memory.txt": "294a5688cdd01f4d832e9433abddefe08b8a44ba2ae642460d4dd80478caaf62",
+    "writer_schema_agent.txt": "e211ff8eee6b5b583aaa6431bbc0816fe215ef22f3f427a724726ede173fb64e",
+    "writer_schema_memory.txt": "699e7480b13c27d733809f0752a9a10942d010e01e9c6e904d4298e15ba19bbe",
+    "writer_stranger_agent.txt": "f6d9529f9c98eee96bd573b290296bccfd88a7df7e8caa2f108e8958f4b90821",
+    "writer_stranger_memory.txt": "d3536edababa749ba7879a95f52af06b75b13a3b62cde2f26dcb86e8bfb260a5"
+  },
+  "seed": 13,
+  "smoke_limit": 150,
+  "task": "alfworld",
+  "task_config": {
+    "budgets": {
+      "loose": 300,
+      "medium": 120,
+      "tight": 50
+    },
+    "cut_fractions": [
+      0.3333,
+      0.6667
+    ],
+    "min_episode_steps": 12,
+    "reader_max_steps": 30,
+    "short": "T1 ALF",
+    "source_max_steps": 50,
+    "splits": [
+      "valid_seen",
+      "valid_unseen",
+      "train"
+    ]
+  },
+  "writer": {
+    "max_retries_over_budget": 2,
+    "max_tokens_factor": 3,
+    "over_budget_tolerance": 1.1,
+    "version": "c3_v4"
+  }
+}

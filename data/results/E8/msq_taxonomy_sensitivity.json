@@ -1,0 +1,814 @@
+{
+  "agreement_pct": 45.510012515644554,
+  "by_group": {
+    "Cross family (26 cells)": {
+      "delta_pp": {
+        "misread-summary": -1.032740057130301,
+        "missing-in-summary": 2.439024390243901,
+        "other": -13.843111404087013,
+        "reader-planning": -1.4282575258185002,
+        "wrong-in-summary": 13.865084596791915
+      },
+      "original": {
+        "counts": {
+          "misread-summary": 1344,
+          "missing-in-summary": 1193,
+          "other": 990,
+          "reader-planning": 535,
+          "wrong-in-summary": 489
+        },
+        "n": 4551,
+        "pct": {
+          "misread-summary": 29.53197099538563,
+          "missing-in-summary": 26.214018896945728,
+          "other": 21.75346077785102,
+          "reader-planning": 11.755658097121511,
+          "wrong-in-summary": 10.74489123269611
+        }
+      },
+      "other_reduction_pp": 13.843111404087013,
+      "other_relative_reduction_pct": 63.63636363636363,
+      "untruncated": {
+        "counts": {
+          "misread-summary": 1297,
+          "missing-in-summary": 1304,
+          "other": 360,
+          "reader-planning": 470,
+          "wrong-in-summary": 1120
+        },
+        "n": 4551,
+        "pct": {
+          "misread-summary": 28.49923093825533,
+          "missing-in-summary": 28.65304328718963,
+          "other": 7.910349373764008,
+          "reader-planning": 10.327400571303011,
+          "wrong-in-summary": 24.609975829488025
+        }
+      }
+    },
+    "Same family (4 cells)": {
+      "delta_pp": {
+        "misread-summary": 0.8021390374331538,
+        "missing-in-summary": 0.9358288770053491,
+        "other": -21.79144385026738,
+        "reader-planning": -2.406417112299465,
+        "wrong-in-summary": 22.459893048128343
+      },
+      "original": {
+        "counts": {
+          "misread-summary": 186,
+          "missing-in-summary": 178,
+          "other": 218,
+          "reader-planning": 79,
+          "wrong-in-summary": 87
+        },
+        "n": 748,
+        "pct": {
+          "misread-summary": 24.86631016042781,
+          "missing-in-summary": 23.796791443850267,
+          "other": 29.144385026737968,
+          "reader-planning": 10.561497326203208,
+          "wrong-in-summary": 11.631016042780749
+        }
+      },
+      "other_reduction_pp": 21.79144385026738,
+      "other_relative_reduction_pct": 74.77064220183487,
+      "untruncated": {
+        "counts": {
+          "misread-summary": 192,
+          "missing-in-summary": 185,
+          "other": 55,
+          "reader-planning": 61,
+          "wrong-in-summary": 255
+        },
+        "n": 748,
+        "pct": {
+          "misread-summary": 25.668449197860962,
+          "missing-in-summary": 24.732620320855617,
+          "other": 7.352941176470588,
+          "reader-planning": 8.155080213903743,
+          "wrong-in-summary": 34.09090909090909
+        }
+      }
+    },
+    "Self (6 cells)": {
+      "delta_pp": {
+        "misread-summary": 1.0978956999085092,
+        "missing-in-summary": 1.3723696248856356,
+        "other": -17.200365965233303,
+        "reader-planning": -0.9149130832570904,
+        "wrong-in-summary": 15.645013723696248
+      },
+      "original": {
+        "counts": {
+          "misread-summary": 283,
+          "missing-in-summary": 286,
+          "other": 280,
+          "reader-planning": 110,
+          "wrong-in-summary": 134
+        },
+        "n": 1093,
+        "pct": {
+          "misread-summary": 25.89204025617566,
+          "missing-in-summary": 26.16651418115279,
+          "other": 25.617566331198535,
+          "reader-planning": 10.064043915827996,
+          "wrong-in-summary": 12.259835315645013
+        }
+      },
+      "other_reduction_pp": 17.200365965233303,
+      "other_relative_reduction_pct": 67.14285714285714,
+      "untruncated": {
+        "counts": {
+          "misread-summary": 295,
+          "missing-in-summary": 301,
+          "other": 92,
+          "reader-planning": 100,
+          "wrong-in-summary": 305
+        },
+        "n": 1093,
+        "pct": {
+          "misread-summary": 26.98993595608417,
+          "missing-in-summary": 27.538883806038427,
+          "other": 8.417200365965233,
+          "reader-planning": 9.149130832570906,
+          "wrong-in-summary": 27.90484903934126
+        }
+      }
+    }
+  },
+  "by_reader": {
+    "M1": {
+      "delta_pp": {
+        "misread-summary": -0.09267840593141763,
+        "missing-in-summary": 4.077849860982393,
+        "other": -24.281742354031508,
+        "reader-planning": -0.8341056533827622,
+        "wrong-in-summary": 21.1306765523633
+      },
+      "original": {
+        "counts": {
+          "misread-summary": 172,
+          "missing-in-summary": 291,
+          "other": 365,
+          "reader-planning": 102,
+          "wrong-in-summary": 149
+        },
+        "n": 1079,
+        "pct": {
+          "misread-summary": 15.940685820203893,
+          "missing-in-summary": 26.96941612604263,
+          "other": 33.82761816496756,
+          "reader-planning": 9.453197405004634,
+          "wrong-in-summary": 13.809082483781278
+        }
+      },
+      "other_reduction_pp": 24.281742354031508,
+      "other_relative_reduction_pct": 71.78082191780821,
+      "untruncated": {
+        "counts": {
+          "misread-summary": 171,
+          "missing-in-summary": 335,
+          "other": 103,
+          "reader-planning": 93,
+          "wrong-in-summary": 377
+        },
+        "n": 1079,
+        "pct": {
+          "misread-summary": 15.848007414272475,
+          "missing-in-summary": 31.047265987025025,
+          "other": 9.545875810936051,
+          "reader-planning": 8.619091751621871,
+          "wrong-in-summary": 34.93975903614458
+        }
+      }
+    },
+    "M2": {
+      "delta_pp": {
+        "misread-summary": -1.9517795637198603,
+        "missing-in-summary": 3.673938002296211,
+        "other": -15.154994259471872,
+        "reader-planning": -1.0332950631458093,
+        "wrong-in-summary": 14.46613088404133
+      },
+      "original": {
+        "counts": {
+          "misread-summary": 170,
+          "missing-in-summary": 254,
+          "other": 222,
+          "reader-planning": 112,
+          "wrong-in-summary": 113
+        },
+        "n": 871,
+        "pct": {
+          "misread-summary": 19.51779563719862,
+          "missing-in-summary": 29.161882893226178,
+          "other": 25.487944890929967,
+          "reader-planning": 12.85878300803674,
+          "wrong-in-summary": 12.973593570608497
+        }
+      },
+      "other_reduction_pp": 15.154994259471872,
+      "other_relative_reduction_pct": 59.45945945945945,
+      "untruncated": {
+        "counts": {
+          "misread-summary": 153,
+          "missing-in-summary": 286,
+          "other": 90,
+          "reader-planning": 103,
+          "wrong-in-summary": 239
+        },
+        "n": 871,
+        "pct": {
+          "misread-summary": 17.56601607347876,
+          "missing-in-summary": 32.83582089552239,
+          "other": 10.332950631458095,
+          "reader-planning": 11.82548794489093,
+          "wrong-in-summary": 27.439724454649827
+        }
+      }
+    },
+    "M3": {
+      "delta_pp": {
+        "misread-summary": -1.8166089965397916,
+        "missing-in-summary": 3.892733564013838,
+        "other": -15.65743944636678,
+        "reader-planning": -3.806228373702421,
+        "wrong-in-summary": 17.387543252595155
+      },
+      "original": {
+        "counts": {
+          "misread-summary": 348,
+          "missing-in-summary": 297,
+          "other": 251,
+          "reader-planning": 146,
+          "wrong-in-summary": 114
+        },
+        "n": 1156,
+        "pct": {
+          "misread-summary": 30.103806228373703,
+          "missing-in-summary": 25.69204152249135,
+          "other": 21.71280276816609,
+          "reader-planning": 12.629757785467127,
+          "wrong-in-summary": 9.86159169550173
+        }
+      },
+      "other_reduction_pp": 15.65743944636678,
+      "other_relative_reduction_pct": 72.11155378486055,
+      "untruncated": {
+        "counts": {
+          "misread-summary": 327,
+          "missing-in-summary": 342,
+          "other": 70,
+          "reader-planning": 102,
+          "wrong-in-summary": 315
+        },
+        "n": 1156,
+        "pct": {
+          "misread-summary": 28.28719723183391,
+          "missing-in-summary": 29.58477508650519,
+          "other": 6.055363321799308,
+          "reader-planning": 8.823529411764707,
+          "wrong-in-summary": 27.249134948096884
+        }
+      }
+    },
+    "M4": {
+      "delta_pp": {
+        "misread-summary": -1.818181818181813,
+        "missing-in-summary": -1.645021645021643,
+        "other": -7.445887445887446,
+        "reader-planning": -0.17316017316017351,
+        "wrong-in-summary": 11.082251082251082
+      },
+      "original": {
+        "counts": {
+          "misread-summary": 464,
+          "missing-in-summary": 285,
+          "other": 169,
+          "reader-planning": 132,
+          "wrong-in-summary": 105
+        },
+        "n": 1155,
+        "pct": {
+          "misread-summary": 40.17316017316017,
+          "missing-in-summary": 24.675324675324674,
+          "other": 14.632034632034632,
+          "reader-planning": 11.428571428571429,
+          "wrong-in-summary": 9.090909090909092
+        }
+      },
+      "other_reduction_pp": 7.445887445887446,
+      "other_relative_reduction_pct": 50.887573964497044,
+      "untruncated": {
+        "counts": {
+          "misread-summary": 443,
+          "missing-in-summary": 266,
+          "other": 83,
+          "reader-planning": 130,
+          "wrong-in-summary": 233
+        },
+        "n": 1155,
+        "pct": {
+          "misread-summary": 38.35497835497836,
+          "missing-in-summary": 23.03030303030303,
+          "other": 7.186147186147186,
+          "reader-planning": 11.255411255411255,
+          "wrong-in-summary": 20.173160173160174
+        }
+      }
+    },
+    "M5": {
+      "delta_pp": {
+        "misread-summary": 2.032520325203251,
+        "missing-in-summary": -0.325203252032523,
+        "other": -11.869918699186993,
+        "reader-planning": -0.48780487804877914,
+        "wrong-in-summary": 10.65040650406504
+      },
+      "original": {
+        "counts": {
+          "misread-summary": 422,
+          "missing-in-summary": 307,
+          "other": 227,
+          "reader-planning": 138,
+          "wrong-in-summary": 136
+        },
+        "n": 1230,
+        "pct": {
+          "misread-summary": 34.3089430894309,
+          "missing-in-summary": 24.959349593495936,
+          "other": 18.45528455284553,
+          "reader-planning": 11.21951219512195,
+          "wrong-in-summary": 11.05691056910569
+        }
+      },
+      "other_reduction_pp": 11.869918699186993,
+      "other_relative_reduction_pct": 64.31718061674009,
+      "untruncated": {
+        "counts": {
+          "misread-summary": 447,
+          "missing-in-summary": 303,
+          "other": 81,
+          "reader-planning": 132,
+          "wrong-in-summary": 267
+        },
+        "n": 1230,
+        "pct": {
+          "misread-summary": 36.34146341463415,
+          "missing-in-summary": 24.634146341463413,
+          "other": 6.585365853658536,
+          "reader-planning": 10.731707317073171,
+          "wrong-in-summary": 21.70731707317073
+        }
+      }
+    },
+    "M6": {
+      "delta_pp": {
+        "misread-summary": 0.6659267480577107,
+        "missing-in-summary": 3.8845726970033283,
+        "other": -19.311875693673695,
+        "reader-planning": -2.5527192008879016,
+        "wrong-in-summary": 17.314095449500556
+      },
+      "original": {
+        "counts": {
+          "misread-summary": 237,
+          "missing-in-summary": 223,
+          "other": 254,
+          "reader-planning": 94,
+          "wrong-in-summary": 93
+        },
+        "n": 901,
+        "pct": {
+          "misread-summary": 26.30410654827969,
+          "missing-in-summary": 24.75027746947836,
+          "other": 28.190899001109877,
+          "reader-planning": 10.432852386237514,
+          "wrong-in-summary": 10.321864594894562
+        }
+      },
+      "other_reduction_pp": 19.311875693673695,
+      "other_relative_reduction_pct": 68.50393700787401,
+      "untruncated": {
+        "counts": {
+          "misread-summary": 243,
+          "missing-in-summary": 258,
+          "other": 80,
+          "reader-planning": 71,
+          "wrong-in-summary": 249
+        },
+        "n": 901,
+        "pct": {
+          "misread-summary": 26.9700332963374,
+          "missing-in-summary": 28.634850166481687,
+          "other": 8.879023307436182,
+          "reader-planning": 7.880133185349612,
+          "wrong-in-summary": 27.635960044395116
+        }
+      }
+    }
+  },
+  "by_writer": {
+    "M1": {
+      "delta_pp": {
+        "misread-summary": -6.053067993366501,
+        "missing-in-summary": 2.072968490878937,
+        "other": -22.388059701492537,
+        "reader-planning": -4.643449419568822,
+        "wrong-in-summary": 31.01160862354892
+      },
+      "original": {
+        "counts": {
+          "misread-summary": 356,
+          "missing-in-summary": 181,
+          "other": 346,
+          "reader-planning": 128,
+          "wrong-in-summary": 195
+        },
+        "n": 1206,
+        "pct": {
+          "misread-summary": 29.519071310116086,
+          "missing-in-summary": 15.008291873963516,
+          "other": 28.68988391376451,
+          "reader-planning": 10.613598673300165,
+          "wrong-in-summary": 16.16915422885572
+        }
+      },
+      "other_reduction_pp": 22.388059701492537,
+      "other_relative_reduction_pct": 78.03468208092485,
+      "untruncated": {
+        "counts": {
+          "misread-summary": 283,
+          "missing-in-summary": 206,
+          "other": 76,
+          "reader-planning": 72,
+          "wrong-in-summary": 569
+        },
+        "n": 1206,
+        "pct": {
+          "misread-summary": 23.466003316749585,
+          "missing-in-summary": 17.081260364842453,
+          "other": 6.301824212271973,
+          "reader-planning": 5.970149253731344,
+          "wrong-in-summary": 47.18076285240464
+        }
+      }
+    },
+    "M2": {
+      "delta_pp": {
+        "misread-summary": -5.964912280701753,
+        "missing-in-summary": 3.157894736842106,
+        "other": -20.087719298245613,
+        "reader-planning": -0.6140350877192979,
+        "wrong-in-summary": 23.50877192982456
+      },
+      "original": {
+        "counts": {
+          "misread-summary": 308,
+          "missing-in-summary": 241,
+          "other": 319,
+          "reader-planning": 109,
+          "wrong-in-summary": 163
+        },
+        "n": 1140,
+        "pct": {
+          "misread-summary": 27.017543859649123,
+          "missing-in-summary": 21.140350877192983,
+          "other": 27.982456140350877,
+          "reader-planning": 9.56140350877193,
+          "wrong-in-summary": 14.298245614035087
+        }
+      },
+      "other_reduction_pp": 20.087719298245613,
+      "other_relative_reduction_pct": 71.78683385579937,
+      "untruncated": {
+        "counts": {
+          "misread-summary": 240,
+          "missing-in-summary": 277,
+          "other": 90,
+          "reader-planning": 102,
+          "wrong-in-summary": 431
+        },
+        "n": 1140,
+        "pct": {
+          "misread-summary": 21.05263157894737,
+          "missing-in-summary": 24.29824561403509,
+          "other": 7.894736842105263,
+          "reader-planning": 8.947368421052632,
+          "wrong-in-summary": 37.80701754385965
+        }
+      }
+    },
+    "M3": {
+      "delta_pp": {
+        "misread-summary": -0.6145741878841093,
+        "missing-in-summary": 3.5996488147497807,
+        "other": -18.788410886742756,
+        "reader-planning": -0.6145741878841093,
+        "wrong-in-summary": 16.417910447761194
+      },
+      "original": {
+        "counts": {
+          "misread-summary": 338,
+          "missing-in-summary": 285,
+          "other": 301,
+          "reader-planning": 97,
+          "wrong-in-summary": 118
+        },
+        "n": 1139,
+        "pct": {
+          "misread-summary": 29.67515364354697,
+          "missing-in-summary": 25.021949078138718,
+          "other": 26.42669007901668,
+          "reader-planning": 8.516242317822652,
+          "wrong-in-summary": 10.359964881474978
+        }
+      },
+      "other_reduction_pp": 18.788410886742756,
+      "other_relative_reduction_pct": 71.09634551495017,
+      "untruncated": {
+        "counts": {
+          "misread-summary": 331,
+          "missing-in-summary": 326,
+          "other": 87,
+          "reader-planning": 90,
+          "wrong-in-summary": 305
+        },
+        "n": 1139,
+        "pct": {
+          "misread-summary": 29.06057945566286,
+          "missing-in-summary": 28.6215978928885,
+          "other": 7.638279192273925,
+          "reader-planning": 7.9016681299385425,
+          "wrong-in-summary": 26.77787532923617
+        }
+      }
+    },
+    "M4": {
+      "delta_pp": {
+        "misread-summary": 2.083333333333332,
+        "missing-in-summary": 2.0833333333333357,
+        "other": -13.690476190476192,
+        "reader-planning": -0.9920634920634921,
+        "wrong-in-summary": 10.515873015873014
+      },
+      "original": {
+        "counts": {
+          "misread-summary": 307,
+          "missing-in-summary": 247,
+          "other": 225,
+          "reader-planning": 136,
+          "wrong-in-summary": 93
+        },
+        "n": 1008,
+        "pct": {
+          "misread-summary": 30.456349206349206,
+          "missing-in-summary": 24.503968253968253,
+          "other": 22.321428571428573,
+          "reader-planning": 13.492063492063492,
+          "wrong-in-summary": 9.226190476190476
+        }
+      },
+      "other_reduction_pp": 13.690476190476192,
+      "other_relative_reduction_pct": 61.333333333333336,
+      "untruncated": {
+        "counts": {
+          "misread-summary": 328,
+          "missing-in-summary": 268,
+          "other": 87,
+          "reader-planning": 126,
+          "wrong-in-summary": 199
+        },
+        "n": 1008,
+        "pct": {
+          "misread-summary": 32.53968253968254,
+          "missing-in-summary": 26.58730158730159,
+          "other": 8.630952380952381,
+          "reader-planning": 12.5,
+          "wrong-in-summary": 19.74206349206349
+        }
+      }
+    },
+    "M5": {
+      "delta_pp": {
+        "misread-summary": 2.492211838006231,
+        "missing-in-summary": 3.6344755970924183,
+        "other": -6.749740394600208,
+        "reader-planning": -1.1422637590861893,
+        "wrong-in-summary": 1.765316718587747
+      },
+      "original": {
+        "counts": {
+          "misread-summary": 278,
+          "missing-in-summary": 335,
+          "other": 152,
+          "reader-planning": 128,
+          "wrong-in-summary": 70
+        },
+        "n": 963,
+        "pct": {
+          "misread-summary": 28.868120456905505,
+          "missing-in-summary": 34.7871235721703,
+          "other": 15.784008307372794,
+          "reader-planning": 13.291796469366563,
+          "wrong-in-summary": 7.268951194184839
+        }
+      },
+      "other_reduction_pp": 6.749740394600208,
+      "other_relative_reduction_pct": 42.76315789473684,
+      "untruncated": {
+        "counts": {
+          "misread-summary": 302,
+          "missing-in-summary": 370,
+          "other": 87,
+          "reader-planning": 117,
+          "wrong-in-summary": 87
+        },
+        "n": 963,
+        "pct": {
+          "misread-summary": 31.360332294911736,
+          "missing-in-summary": 38.42159916926272,
+          "other": 9.034267912772586,
+          "reader-planning": 12.149532710280374,
+          "wrong-in-summary": 9.034267912772586
+        }
+      }
+    },
+    "M6": {
+      "delta_pp": {
+        "misread-summary": 7.905982905982906,
+        "missing-in-summary": -2.6709401709401703,
+        "other": -6.944444444444445,
+        "reader-planning": -0.2136752136752147,
+        "wrong-in-summary": 1.9230769230769234
+      },
+      "original": {
+        "counts": {
+          "misread-summary": 226,
+          "missing-in-summary": 368,
+          "other": 145,
+          "reader-planning": 126,
+          "wrong-in-summary": 71
+        },
+        "n": 936,
+        "pct": {
+          "misread-summary": 24.145299145299145,
+          "missing-in-summary": 39.31623931623932,
+          "other": 15.491452991452991,
+          "reader-planning": 13.461538461538462,
+          "wrong-in-summary": 7.585470085470085
+        }
+      },
+      "other_reduction_pp": 6.944444444444445,
+      "other_relative_reduction_pct": 44.827586206896555,
+      "untruncated": {
+        "counts": {
+          "misread-summary": 300,
+          "missing-in-summary": 343,
+          "other": 80,
+          "reader-planning": 124,
+          "wrong-in-summary": 89
+        },
+        "n": 936,
+        "pct": {
+          "misread-summary": 32.05128205128205,
+          "missing-in-summary": 36.64529914529915,
+          "other": 8.547008547008547,
+          "reader-planning": 13.247863247863247,
+          "wrong-in-summary": 9.508547008547009
+        }
+      }
+    }
+  },
+  "c23_16384_retry_count": 2,
+  "exp": "E8_msq_untruncated_sensitivity",
+  "hold_prompt_fixed": false,
+  "n_expected": 6392,
+  "n_orig_only_dropped": 0,
+  "n_original_raw": 6392,
+  "n_paired": 6392,
+  "n_untrunc_only_dropped": 0,
+  "n_untruncated_raw": 6392,
+  "non_destructive": true,
+  "original_other_redistribution": {
+    "n_orig_other": 1488,
+    "to_label_counts": {
+      "misread-summary": 194,
+      "missing-in-summary": 272,
+      "other": 284,
+      "reader-planning": 149,
+      "wrong-in-summary": 589
+    },
+    "to_label_pct": {
+      "misread-summary": 13.03763440860215,
+      "missing-in-summary": 18.27956989247312,
+      "other": 19.086021505376344,
+      "reader-planning": 10.013440860215054,
+      "wrong-in-summary": 39.58333333333333
+    }
+  },
+  "other_breakdown": {
+    "genuine_other_count": 507,
+    "genuine_other_pct": 7.9317897371714645,
+    "total_other_count": 507,
+    "total_other_pct": 7.9317897371714645,
+    "unparsed_fallback_count": 0,
+    "unparsed_fallback_pct": 0.0
+  },
+  "outputs_written": [
+    "archive/results/E8/errors_msq_untruncated.jsonl",
+    "archive/results/E8/msq_taxonomy_sensitivity.json"
+  ],
+  "overall": {
+    "delta_pp": {
+      "misread-summary": -0.45369211514393015,
+      "missing-in-summary": 2.080725907384231,
+      "other": -15.347309136420527,
+      "reader-planning": -1.4549436795994986,
+      "wrong-in-summary": 15.175219023779727
+    },
+    "original": {
+      "counts": {
+        "misread-summary": 1813,
+        "missing-in-summary": 1657,
+        "other": 1488,
+        "reader-planning": 724,
+        "wrong-in-summary": 710
+      },
+      "n": 6392,
+      "pct": {
+        "misread-summary": 28.363579474342927,
+        "missing-in-summary": 25.923028785982478,
+        "other": 23.27909887359199,
+        "reader-planning": 11.32665832290363,
+        "wrong-in-summary": 11.107634543178973
+      }
+    },
+    "other_reduction_pp": 15.347309136420527,
+    "other_relative_reduction_pct": 65.9274193548387,
+    "untruncated": {
+      "counts": {
+        "misread-summary": 1784,
+        "missing-in-summary": 1790,
+        "other": 507,
+        "reader-planning": 631,
+        "wrong-in-summary": 1680
+      },
+      "n": 6392,
+      "pct": {
+        "misread-summary": 27.909887359198997,
+        "missing-in-summary": 28.00375469336671,
+        "other": 7.9317897371714645,
+        "reader-planning": 9.87171464330413,
+        "wrong-in-summary": 26.2828535669587
+      }
+    }
+  },
+  "parser_version": "strict_label_v2",
+  "prompt_version": "msq_untrunc_v2_gold_thought",
+  "replay_fallback_row_count": 0,
+  "transcript_clipped_count": 0,
+  "transition_matrix_orig_to_untrunc": {
+    "misread-summary": {
+      "misread-summary": 955,
+      "missing-in-summary": 290,
+      "other": 71,
+      "reader-planning": 174,
+      "wrong-in-summary": 323
+    },
+    "missing-in-summary": {
+      "misread-summary": 385,
+      "missing-in-summary": 976,
+      "other": 68,
+      "reader-planning": 141,
+      "wrong-in-summary": 87
+    },
+    "other": {
+      "misread-summary": 194,
+      "missing-in-summary": 272,
+      "other": 284,
+      "reader-planning": 149,
+      "wrong-in-summary": 589
+    },
+    "reader-planning": {
+      "misread-summary": 186,
+      "missing-in-summary": 176,
+      "other": 75,
+      "reader-planning": 150,
+      "wrong-in-summary": 137
+    },
+    "wrong-in-summary": {
+      "misread-summary": 64,
+      "missing-in-summary": 76,
+      "other": 9,
+      "reader-planning": 17,
+      "wrong-in-summary": 544
+    }
+  },
+  "unparsed_fallback": {
+    "count": 0,
+    "rate_pct": 0.0,
+    "total": 6392
+  }
+}

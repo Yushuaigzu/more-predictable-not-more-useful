@@ -1,0 +1,18 @@
+{
+  "dev": {
+    "answers": 105984,
+    "ballots": 3456,
+    "frame_switches": 464,
+    "paired_frame_endpoints": 3456,
+    "worlds": 24
+  },
+  "notation_answers": 32640,
+  "order_answers": 24960,
+  "test": {
+    "answers": 1059840,
+    "ballots": 34560,
+    "frame_switches": 4104,
+    "paired_frame_endpoints": 34560,
+    "worlds": 240
+  }
+}

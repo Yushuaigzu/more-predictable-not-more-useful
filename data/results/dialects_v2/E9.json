@@ -1,0 +1,284 @@
+{
+ "source": "2ac2bf9d6a2a7dfbb85c6d12e207a54c0513ce3ebd888f864d3af4aa909c3b1d",
+ "status": "exploratory",
+ "reserve_n": 106,
+ "runs": 4452,
+ "independent_ids": true,
+ "E18": {
+  "ctrl_stem_only": {
+   "means": [
+    0.5770440251572327,
+    0.03459119496855346,
+    0.09748427672955975
+   ],
+   "vs_stem": {
+    "em": {
+     "estimate": 0.0,
+     "n": 106,
+     "clusters": 106,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "zero_search": {
+     "estimate": 0.0,
+     "n": 106,
+     "clusters": 106,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "copy": {
+     "estimate": 0.0,
+     "n": 106,
+     "clusters": 106,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "ctrl_conjecture": {
+   "means": [
+    0.5141509433962265,
+    0.11006289308176101,
+    0.23113207547169812
+   ],
+   "vs_stem": {
+    "em": {
+     "estimate": -0.06289308176100629,
+     "n": 106,
+     "clusters": 106,
+     "ci95": [
+      -0.11163522012578617,
+      -0.015723270440251572
+     ]
+    },
+    "zero_search": {
+     "estimate": 0.07547169811320754,
+     "n": 106,
+     "clusters": 106,
+     "ci95": [
+      0.05188679245283019,
+      0.09905660377358491
+     ]
+    },
+    "copy": {
+     "estimate": 0.13364779874213836,
+     "n": 106,
+     "clusters": 106,
+     "ci95": [
+      0.09748427672955975,
+      0.17138364779874213
+     ]
+    }
+   }
+  },
+  "ctrl_open": {
+   "means": [
+    0.6242138364779874,
+    0.055031446540880505,
+    0.09119496855345911
+   ],
+   "vs_stem": {
+    "em": {
+     "estimate": 0.047169811320754707,
+     "n": 106,
+     "clusters": 106,
+     "ci95": [
+      0.011006289308176102,
+      0.08647798742138363
+     ]
+    },
+    "zero_search": {
+     "estimate": 0.020440251572327043,
+     "n": 106,
+     "clusters": 106,
+     "ci95": [
+      0.006289308176100629,
+      0.036163522012578615
+     ]
+    },
+    "copy": {
+     "estimate": -0.006289308176100628,
+     "n": 106,
+     "clusters": 106,
+     "ci95": [
+      -0.02358490566037736,
+      0.009473270440251357
+     ]
+    }
+   }
+  }
+ },
+ "E19_arm": "focused_prose",
+ "E19": {
+  "alfworld": {
+   "legacy_item_ci": {
+    "estimate": -0.0051111111111111105,
+    "n": 150,
+    "clusters": 150,
+    "ci95": [
+     -0.023333333333333334,
+     0.012666666666666665
+    ]
+   },
+   "clustered": {
+    "estimate": -0.0051111111111111105,
+    "n": 150,
+    "clusters": 75,
+    "ci95": [
+     -0.024005555555555558,
+     0.012444444444444444
+    ]
+   }
+  },
+  "musique": {
+   "legacy_item_ci": {
+    "estimate": 0.02977777777777777,
+    "n": 150,
+    "clusters": 150,
+    "ci95": [
+     0.0068833333333333325,
+     0.05222777777777774
+    ]
+   },
+   "clustered": {
+    "estimate": 0.02977777777777777,
+    "n": 150,
+    "clusters": 90,
+    "ci95": [
+     0.0008698344929369589,
+     0.058982939632545896
+    ]
+   }
+  },
+  "longmemeval": {
+   "legacy_item_ci": {
+    "estimate": 0.008857808857808857,
+    "n": 143,
+    "clusters": 143,
+    "ci95": [
+     -0.02331585081585081,
+     0.043356643356643354
+    ]
+   },
+   "clustered": {
+    "estimate": 0.008857808857808857,
+    "n": 143,
+    "clusters": 143,
+    "ci95": [
+     -0.02331585081585081,
+     0.043356643356643354
+    ]
+   }
+  }
+ },
+ "E10_paraphrase_gate": [
+  {
+   "task": "alfworld",
+   "paraphraser": "P1",
+   "complete_n150": "True",
+   "paired_instances": "150",
+   "expected_primary_instances": "150",
+   "paired_summaries": "900",
+   "n_kfr_pairs": "900",
+   "kfr_orig_pct": "64.034139009139",
+   "kfr_para_pct": "63.40817299983967",
+   "kfr_delta_pp": "-0.6259660092993427",
+   "kfr_gate_pass_pm3pp": "True",
+   "n_hall_pairs": "900",
+   "hall_orig_pct": "35.616394862313975",
+   "hall_para_pct": "35.879665077498004",
+   "hall_delta_pp": "0.26327021518403254"
+  },
+  {
+   "task": "alfworld",
+   "paraphraser": "P2",
+   "complete_n150": "True",
+   "paired_instances": "150",
+   "expected_primary_instances": "150",
+   "paired_summaries": "900",
+   "n_kfr_pairs": "900",
+   "kfr_orig_pct": "64.034139009139",
+   "kfr_para_pct": "59.56859467692801",
+   "kfr_delta_pp": "-4.465544332210998",
+   "kfr_gate_pass_pm3pp": "False",
+   "n_hall_pairs": "900",
+   "hall_orig_pct": "35.616394862313975",
+   "hall_para_pct": "42.69006496448997",
+   "hall_delta_pp": "7.073670102176011"
+  },
+  {
+   "task": "musique",
+   "paraphraser": "P1",
+   "complete_n150": "True",
+   "paired_instances": "150",
+   "expected_primary_instances": "150",
+   "paired_summaries": "900",
+   "n_kfr_pairs": "900",
+   "kfr_orig_pct": "32.941181657848325",
+   "kfr_para_pct": "32.29567901234568",
+   "kfr_delta_pp": "-0.6455026455026454",
+   "kfr_gate_pass_pm3pp": "True",
+   "n_hall_pairs": "899",
+   "hall_orig_pct": "37.78222858589933",
+   "hall_para_pct": "39.16102066268919",
+   "hall_delta_pp": "1.3787920767898523"
+  },
+  {
+   "task": "musique",
+   "paraphraser": "P2",
+   "complete_n150": "True",
+   "paired_instances": "150",
+   "expected_primary_instances": "150",
+   "paired_summaries": "900",
+   "n_kfr_pairs": "900",
+   "kfr_orig_pct": "32.941181657848325",
+   "kfr_para_pct": "32.23377425044092",
+   "kfr_delta_pp": "-0.7074074074074075",
+   "kfr_gate_pass_pm3pp": "True",
+   "n_hall_pairs": "900",
+   "hall_orig_pct": "37.80374039540707",
+   "hall_para_pct": "47.1266909016909",
+   "hall_delta_pp": "9.32295050628384"
+  },
+  {
+   "task": "longmemeval",
+   "paraphraser": "P1",
+   "complete_n150": "True",
+   "paired_instances": "143",
+   "expected_primary_instances": "143",
+   "paired_summaries": "858",
+   "n_kfr_pairs": "858",
+   "kfr_orig_pct": "47.95066045066045",
+   "kfr_para_pct": "48.08080808080808",
+   "kfr_delta_pp": "0.1301476301476303",
+   "kfr_gate_pass_pm3pp": "True",
+   "n_hall_pairs": "857",
+   "hall_orig_pct": "15.853474289892834",
+   "hall_para_pct": "16.00246898600764",
+   "hall_delta_pp": "0.14899469611480248"
+  },
+  {
+   "task": "longmemeval",
+   "paraphraser": "P2",
+   "complete_n150": "False",
+   "paired_instances": "143",
+   "expected_primary_instances": "143",
+   "paired_summaries": "380",
+   "n_kfr_pairs": "380",
+   "kfr_orig_pct": "46.517543859649116",
+   "kfr_para_pct": "44.10087719298245",
+   "kfr_delta_pp": "-2.416666666666666",
+   "kfr_gate_pass_pm3pp": "True",
+   "n_hall_pairs": "380",
+   "hall_orig_pct": "16.716221418696584",
+   "hall_para_pct": "20.90972267672062",
+   "hall_delta_pp": "4.193501258024035"
+  }
+ ]
+}
